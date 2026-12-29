@@ -71,11 +71,14 @@ Luen publishes free educational content on cardiovascular fitness:
 - Resting Heart Rate While Sleeping: https://luen.app/learn/resting-heart-rate-while-sleeping/
 - Does Sleep Affect Heart Rate: https://luen.app/learn/does-sleep-affect-heart-rate/
 - Apple Watch Cardio Fitness Below Average: https://luen.app/learn/apple-watch-cardio-fitness-below-average/
+- How Apple Watch Estimates VO2 Max: https://luen.app/learn/how-apple-watch-estimates-vo2-max/
+- Apple Watch VO2 Max Not Updating: https://luen.app/learn/apple-watch-vo2-max-not-updating/
 
 ## Free Tools
 
 - VO2 Max Percentile Calculator: https://luen.app/tools/vo2-max-percentile-calculator/
 - Resting Heart Rate Percentile Calculator: https://luen.app/tools/resting-heart-rate-percentile-calculator/
+- Sleeping Heart Rate Calculator: https://luen.app/tools/sleeping-heart-rate-calculator/
 
 ## Contact
 

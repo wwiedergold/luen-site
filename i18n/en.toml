@@ -23,6 +23,12 @@ other = "Track your VO2 Max and Resting Heart Rate with Luen."
 [cta_description]
 other = "See how your daily habits connect to your cardiovascular fitness. No logging. No subscriptions. Just clarity."
 
+[cta_campaign_title]
+other = "Track VO2 Max and heart rate with Luen."
+
+[cta_campaign_description]
+other = "Free on the App Store. No in-app purchases. See how sleep, workouts, and daily habits relate to your Apple Watch numbers."
+
 # Footer
 [copyright]
 other = "All rights reserved."

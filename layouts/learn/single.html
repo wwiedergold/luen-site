@@ -1,6 +1,10 @@
 {{ define "styles" }}
 {{ $articleCSS := resources.Get "css/article.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $articleCSS.RelPermalink }}">
+{{ if .Params.campaignCta }}
+{{ $newCSS := resources.Get "css/new-pages.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $newCSS.RelPermalink }}">
+{{ end }}
 {{ end }}
 
 {{ define "structured-data" }}
@@ -23,11 +27,18 @@
         <div class="article-body">
             {{ .Content }}
 
-            {{ partial "cta-box.html" . }}
+            {{ if .Params.campaignCta }}{{ partial "cta-box-campaign.html" . }}{{ else }}{{ partial "cta-box.html" . }}{{ end }}
 
             {{ partial "faq.html" . }}
         </div>
 
         {{ partial "related.html" . }}
     </div>
+{{ end }}
+
+{{ define "scripts" }}
+{{ if .Params.campaignCta }}
+{{ $js := resources.Get "js/campaign-links.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" data-pt="{{ site.Params.appStoreProviderToken }}" data-ct="{{ .Params.appStoreCampaign }}"></script>
+{{ end }}
 {{ end }}
