@@ -69,7 +69,7 @@ Die Website nutzt Umami Cloud (`cloud.umami.is`), um zu verstehen, welche Seiten
 Umami ist ohne Cookies eingerichtet und erfasst nicht die Inhalte der Rechnerfelder. Erfasst werden nur:
 
 - Seitenaufrufe (URL, Referrer, Browsersprache, Gerätetyp)
-- `app_store_click` (Seitenpfad, Sprache und Platzierung des Download-Links)
+- `app-store-click` (Seitenpfad, Sprache, Kampagne und Platzierung des Download-Links)
 - `calculator_complete` (welcher Rechner genutzt wurde und die Seitensprache)
 
 Es werden kein Name, keine E-Mail, kein Konto und kein Gesundheitswert gesendet. Die Datenschutzhinweise von Umami findest du unter [umami.is/privacy](https://umami.is/privacy). Rechtsgrundlage ist das berechtigte Interesse (Artikel 6 Abs. 1 lit. f DSGVO): die Nutzung der Website und Klicks auf Download-Links zu messen, ohne Besucher zu identifizieren.

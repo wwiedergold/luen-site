@@ -13,7 +13,7 @@
         var link = event.target.closest('a[href*="apps.apple.com"]');
         if (!link) return;
         if (link.getAttribute('data-umami-event')) return;
-        track('app_store_click', {
+        track('app-store-click', {
             placement: link.getAttribute('data-placement') || 'unknown',
             lang: document.documentElement.lang || 'en',
             page: location.pathname

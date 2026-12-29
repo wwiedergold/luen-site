@@ -35,9 +35,6 @@ disableHugoGeneratorInject = true
   # Leave empty until the owner pastes the real token; links still include ct.
   appStoreProviderToken = ""
   ogImage = "/og-image.png"
-  # App Store Connect provider token for campaign links on new pages only.
-  # Fill from Analytics → Campaigns. Leave empty until that token is available.
-  appStoreProviderToken = ""
 
 # Languages
 [languages]

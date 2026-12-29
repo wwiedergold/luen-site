@@ -69,7 +69,7 @@ The website uses Umami Cloud (`cloud.umami.is`) to understand which pages are vi
 Umami is configured without cookies and without collecting the contents of calculator fields. Recorded events are limited to:
 
 - page views (URL, referrer, browser language, device type)
-- `app_store_click` (page path, language, and placement of the download link)
+- `app-store-click` (page path, language, campaign, and placement of the download link)
 - `calculator_complete` (which calculator was used and the page language)
 
 No name, email, account, or health value is sent. Umami's privacy information is available at [umami.is/privacy](https://umami.is/privacy). The legal basis for this processing is legitimate interest (Article 6(1)(f) GDPR): measuring website use and download-link clicks without identifying visitors.

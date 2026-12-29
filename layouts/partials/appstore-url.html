@@ -1,9 +1,0 @@
-{{- $page := .page | default . -}}
-{{- $ct := partial "campaign-token.html" (dict "page" $page) -}}
-{{- $base := printf "https://apps.apple.com/app/apple-store/id%s" site.Params.appID -}}
-{{- $pt := site.Params.appStoreProviderToken | default "" -}}
-{{- if $pt -}}
-{{- printf "%s?pt=%s&ct=%s&mt=8" $base $pt $ct | safeURL -}}
-{{- else -}}
-{{- printf "%s?ct=%s&mt=8" $base $ct | safeURL -}}
-{{- end -}}
