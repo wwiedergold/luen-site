@@ -1,10 +1,10 @@
 ---
-title: "Kardio-Fitness-Level Checker"
-seoTitle: "Kardio-Fitness-Level Checker — Was bedeutet dein Apple Watch Wert? | Luen"
-description: "Gib deinen VO2 Max, dein Alter und Geschlecht ein, um deine Apple Watch Kardio-Fitness-Einstufung zu sehen — Niedrig, Unterdurchschnittlich, Überdurchschnittlich oder Hoch."
-subtitle: "Gib deinen VO2 Max, dein Alter und Geschlecht ein, um deine Apple Watch Kardio-Fitness-Einstufung zu sehen — Niedrig, Unterdurchschnittlich, Überdurchschnittlich oder Hoch — und was sie für deine Gesundheit bedeutet."
+title: "Apple Watch Cardiofitness Checker"
+seoTitle: "Apple Watch Cardiofitness Checker: Niedrig bis Hoch nach Alter"
+description: "Gib VO2 Max, Alter und Geschlecht ein und sieh, ob die Apple Watch deine Cardiofitness als Niedrig, Unterdurchschnittlich, Überdurchschnittlich oder Hoch einstufen würde."
+subtitle: "Sieh deine wahrscheinliche Apple-Watch-Cardiofitness nach Alter und Geschlecht und was die Stufen bedeuten."
 date: 2026-02-20
-lastmod: 2026-02-20
+lastmod: 2026-12-29
 ogTitle: "Kardio-Fitness-Level Checker — Was bedeutet dein Apple Watch Wert?"
 type: tools
 jsonLd: true

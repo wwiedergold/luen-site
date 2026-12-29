@@ -1,11 +1,11 @@
 ---
-title: "Was ist Kardio-Fitness?"
-seoTitle: "Was ist Kardio-Fitness? VO2 Max Stufen erklärt"
-description: "Kardio-Fitness misst, wie gut dein Körper Sauerstoff bei Belastung nutzt. Erfahre, was VO2-Max-Stufen bedeuten und wie du deine auf der Apple Watch prüfst."
-subtitle: "Was sie misst, warum sie für die Langlebigkeit wichtig ist und wie du dein Level auf der Apple Watch überprüfst."
+title: "Was ist Cardiofitness?"
+seoTitle: "Was ist Cardiofitness? Werte und VO2 Max der Apple Watch"
+description: "Cardiofitness beschreibt, wie gut dein Körper Sauerstoff bei Belastung nutzt. Was die Apple-Watch-Werte bedeuten und wie sie mit der VO2 Max zusammenhängen."
+subtitle: "Was Cardiofitness misst, warum sie zählt und wie du deinen Wert auf der Apple Watch prüfst."
 date: 2026-02-20
-lastmod: 2026-02-20
-ogTitle: "Was ist Kardio-Fitness? Eine einfache Erklärung"
+lastmod: 2026-12-29
+ogTitle: "Was ist Cardiofitness? Werte und VO2 Max der Apple Watch"
 sitemap:
   priority: 0.8
   changefreq: monthly
@@ -27,7 +27,7 @@ related:
     url: "/learn/vo2-max-and-longevity/"
 ---
 
-Kardio-Fitness ist die Fähigkeit deines Körpers, während anhaltender körperlicher Aktivität Sauerstoff zu liefern und zu nutzen. Sie wird durch die VO2 Max gemessen, das maximale Sauerstoffvolumen, das du pro Minute im Verhältnis zu deinem Körpergewicht verbrauchen kannst (ml/kg/min). Ein höheres Kardio-Fitness-Level bedeutet, dass dein Herz, deine Lungen und deine Muskeln effizienter zusammenarbeiten. Es ist einer der wichtigsten Marker für die allgemeine Gesundheit.
+Cardiofitness (auch Kardio-Fitness) ist die Fähigkeit deines Körpers, bei längerer Belastung Sauerstoff zu liefern und zu nutzen. Gemessen wird sie über die VO2 Max: das maximale Sauerstoffvolumen pro Minute im Verhältnis zum Körpergewicht (ml/kg/min). Auf der Apple Watch siehst du denselben Wert unter dem Namen Cardiofitness, eingestuft als Niedrig, Unterdurchschnittlich, Überdurchschnittlich oder Hoch.
 
 ## Kardio-Fitness vs. VO2 Max
 

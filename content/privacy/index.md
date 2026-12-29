@@ -1,16 +1,16 @@
 ---
 title: "Privacy Policy"
-description: "Privacy Policy for Luen and Daylight by luen. Your health data never leaves your device. We operate no server, no database, and no account system."
+description: "Privacy Policy for Luen, Daylight, and luen.app. App health data never leaves your device. The website uses privacy-friendly Umami analytics without cookies."
 ogTitle: "Privacy Policy – luen apps"
 jsonLdType: "WebPage"
 ---
 
 ## Privacy Policy — luen apps
 
-<span class="date-badge">Effective date: February 24, 2026</span>
+<span class="date-badge">Effective date: December 29, 2026</span>
 
 Published at: [www.luen.app/privacy](/privacy/)
-Applies to: **Luen** and **Daylight** by luen
+Applies to: **Luen** and **Daylight** by luen, and the website **luen.app**
 
 ### Who we are
 
@@ -21,6 +21,8 @@ For questions, contact us at: [support@luen.app](mailto:support@luen.app)
 ### The short version
 
 Neither app collects personal data on our end. We operate no server, no database, and no account system. We cannot see who you are, where you are, or how you use our apps. All health and fitness data stays on your device. The only outbound network request across both apps is a coordinates-based UV index lookup in Daylight — no user identifier is attached.
+
+The website luen.app uses [Umami](https://umami.is) to count page views and a few anonymous events, such as App Store link clicks. Umami does not use cookies. Calculator events record only that a calculation finished, plus the page language — not the age, heart rate, or VO2 Max you entered.
 
 ### What our apps access and why
 
@@ -60,6 +62,20 @@ Luen makes no outbound network requests whatsoever.
 
 Neither app contains advertising SDKs, analytics frameworks, or crash reporting services.
 
+### Website analytics (luen.app)
+
+The website uses Umami Cloud (`cloud.umami.is`) to understand which pages are visited and whether visitors tap App Store download links. This helps us see which guides and calculators lead people to the free iOS app.
+
+Umami is configured without cookies and without collecting the contents of calculator fields. Recorded events are limited to:
+
+- page views (URL, referrer, browser language, device type)
+- `app_store_click` (page path, language, and placement of the download link)
+- `calculator_complete` (which calculator was used and the page language)
+
+No name, email, account, or health value is sent. Umami's privacy information is available at [umami.is/privacy](https://umami.is/privacy). The legal basis for this processing is legitimate interest (Article 6(1)(f) GDPR): measuring website use and download-link clicks without identifying visitors.
+
+App Store links may include Apple campaign parameters (`ct`, and `pt` when configured) so Apple can attribute downloads to luen.app. Those parameters do not identify you to us.
+
 ### Data retention
 
 We retain no data because we receive no data. All information our apps use — health data, location, settings — exists only on your device and is governed by Apple's iOS data retention policies. Uninstalling either app removes all of its data from your device.
@@ -68,7 +84,7 @@ We retain no data because we receive no data. All information our apps use — h
 
 If you are located in the European Economic Area, you have the following rights under the General Data Protection Regulation:
 
-**Right of access** — You have the right to know what personal data we process about you. As described above, we process no personal data on our systems.
+**Right of access** — You have the right to know what personal data we process about you. The apps send us no personal data. Website analytics are aggregated and are not used to identify you.
 
 **Right to erasure** — You may delete all app data by uninstalling the respective app. All locally stored data is removed upon deletion.
 

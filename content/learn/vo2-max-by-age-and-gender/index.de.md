@@ -1,10 +1,10 @@
 ---
 title: "VO2 Max nach Alter und Geschlecht"
-seoTitle: "VO2 Max nach Alter & Geschlecht: Perzentil-Tabellen für Männer & Frauen"
-description: "Vergleiche deine VO2 Max anhand von Perzentil-Tabellen nach Alter und Geschlecht. Mit ACSM-Normen und was dein Apple-Watch-Wert bedeutet."
+seoTitle: "VO2 Max nach Alter: Perzentil-Tabelle für Männer und Frauen"
+description: "VO2 Max nach Alter und Geschlecht mit Perzentilbereichen von den 20ern bis in die 70er. Vergleiche deinen Apple-Watch-Wert mit einem kostenlosen Rechner."
 subtitle: "Referenztabellen für Männer und Frauen, von den 20ern bis in die 70er und darüber hinaus."
 date: 2026-02-09
-lastmod: 2026-02-15
+lastmod: 2026-12-29
 ogTitle: "VO2 Max nach Alter und Geschlecht: Wo stehst du?"
 sitemap:
   priority: 0.8

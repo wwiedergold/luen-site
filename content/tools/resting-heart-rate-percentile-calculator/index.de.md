@@ -1,8 +1,8 @@
 ---
-title: "Ruheherzfrequenz Perzentil-Rechner"
-seoTitle: "Ruheherzfrequenz Perzentil-Rechner — Prüfe dein Fitnesslevel"
-description: "Finde dein Ruheherzfrequenz-Perzentil nach Alter und Geschlecht. Gib deine RHF ein und sieh, wie deine kardiovaskuläre Fitness im Vergleich zu Gleichaltrigen abschneidet."
-subtitle: "Gib dein Alter, Geschlecht und deine Ruheherzfrequenz ein, um zu sehen, wie deine kardiovaskuläre Fitness im Vergleich zu Gleichaltrigen abschneidet."
+title: "Ruhepuls-Rechner: Perzentil nach Alter und Geschlecht"
+seoTitle: "Ruhepuls-Rechner: Perzentil nach Alter und Geschlecht"
+description: "Gib Alter, Geschlecht und Ruhepuls ein. Der Rechner zeigt dein Perzentil (Ruheherzfrequenz) im Vergleich zu anderen in deiner Altersgruppe."
+subtitle: "Gib Alter, Geschlecht und Ruhepuls ein, um zu sehen, wie deine kardiovaskuläre Fitness im Vergleich zu Gleichaltrigen abschneidet."
 ogTitle: "Ruheherzfrequenz Perzentil-Rechner nach Alter und Geschlecht"
 jsonLd: true
 calculatorJS: "js/rhr-calculator.js"

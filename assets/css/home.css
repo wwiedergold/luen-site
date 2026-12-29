@@ -33,6 +33,11 @@
     margin: 0 auto 40px;
     line-height: 1.6;
 }
+.hero-price {
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
 .hero-cta {
     display: inline-flex;
     align-items: center;

@@ -3,7 +3,7 @@
 other = "Download"
 
 [download_for_ios]
-other = "Download for iOS"
+other = "Get Luen – free"
 
 # Breadcrumb
 [home]
@@ -21,7 +21,16 @@ other = "Related"
 other = "Track your VO2 Max and Resting Heart Rate with Luen."
 
 [cta_description]
-other = "See how your daily habits connect to your cardiovascular fitness. No logging. No subscriptions. Just clarity."
+other = "See how your daily habits connect to your cardiovascular fitness. Free on the App Store. No logging. No subscriptions. Just clarity."
+
+[cta_inline_label]
+other = "Download Luen"
+
+[cta_inline_title]
+other = "See how this number changes over time."
+
+[cta_inline_desc]
+other = "Luen is free on the App Store. It reads VO2 Max and resting heart rate from Apple Watch and shows the habits around them. No logging."
 
 [cta_campaign_title]
 other = "Track VO2 Max and heart rate with Luen."
@@ -170,7 +179,7 @@ other = "Clarity, not motivation."
 other = "Luen doesn't coach you. It doesn't gamify your health. It doesn't nag. It gives you something more durable than motivation: clarity."
 
 [cta_desc_2]
-other = "One-time purchase. No subscriptions. Ever."
+other = "Free on the App Store. No subscriptions. No ads."
 
 # Support section / page
 [support_heading]
@@ -256,19 +265,50 @@ other = "Luen is an iOS app designed specifically for tracking VO2 Max using App
 other = "Is there a privacy-focused health app for iPhone?"
 
 [jsonld_faq6_a]
-other = "Luen is a privacy-first health app where all data processing happens entirely on your iPhone. No data is ever sent to servers, no account is required, there are no analytics or tracking, and the app only has read-only access to Apple Health. It is a one-time purchase with no subscription."
+other = "Luen is a privacy-first health app where all data processing happens entirely on your iPhone. No data is ever sent to servers, no account is required, there are no analytics or tracking in the app, and the app only has read-only access to Apple Health. It is free, with no subscription."
 
 [jsonld_faq7_q]
 other = "How much does Luen cost?"
 
 [jsonld_faq7_a]
-other = "Luen is a one-time purchase from the App Store. There are no subscriptions, no monthly fees, no premium tiers, and no in-app purchases."
+other = "Luen is free on the App Store. There are no subscriptions, no monthly fees, no premium tiers, and no in-app purchases."
 
 [jsonld_faq8_q]
 other = "How does Luen connect daily habits to cardiovascular fitness?"
 
 [jsonld_faq8_a]
 other = "Luen reads your Apple Watch data and analyzes how four daily habits — exercise, sleep, daylight exposure, and stress — correlate with your VO2 Max and Resting Heart Rate over time. It shows patterns from your own personal data rather than generic advice, helping you see which habits have the most impact on your cardiovascular fitness."
+
+# Home page: Tools
+[tools_label]
+other = "Calculators"
+
+[tools_title]
+other = "Check your numbers"
+
+[tool_rhr_title]
+other = "Resting Heart Rate Percentile Calculator"
+
+[tool_rhr_desc]
+other = "Enter your age, sex, and resting heart rate to see how you compare with others your age."
+
+[tool_vo2_title]
+other = "VO2 Max Percentile Calculator"
+
+[tool_vo2_desc]
+other = "Enter your VO2 Max to see your percentile by age and sex, based on ACSM data."
+
+[tool_checker_title]
+other = "Cardio Fitness Level Checker"
+
+[tool_checker_desc]
+other = "See whether Apple Watch would classify your VO2 Max as Low, Below Average, Above Average, or High."
+
+[guide_vo2_drop_title]
+other = "Why Did My Apple Watch VO2 Max Drop?"
+
+[guide_vo2_drop_desc]
+other = "The most common reasons a reading falls, including cooldown walks and watch changes, and what to do next."
 
 # Popular Guides (homepage)
 [guides_label]

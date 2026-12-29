@@ -48,10 +48,10 @@
 
         <div class="rule"></div>
 
-        {{ .Params.calculatorHTML | safeHTML }}
+        {{ partial "calculator-html.html" . }}
 
         <div class="article-body">
-            {{ .Content }}
+            {{ partial "article-content.html" . }}
 
             {{ if .Params.campaignCta }}{{ partial "cta-box-campaign.html" . }}{{ else }}{{ partial "cta-box.html" . }}{{ end }}
 

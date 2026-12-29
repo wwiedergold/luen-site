@@ -1,0 +1,8 @@
+{{- $html := .Params.calculatorHTML | default "" -}}
+{{- $url := partial "appstore-url.html" (dict "page" .) | htmlUnescape | string -}}
+{{- $url = replace $url "&" "&amp;" -}}
+{{- $html = replace $html "https://apps.apple.com/app/luen/id6758587026" $url -}}
+{{- $html = replace $html "Download for iOS" (i18n "download_for_ios") -}}
+{{- $html = replace $html "Für iOS laden" (i18n "download_for_ios") -}}
+{{- $html = replace $html `class="cta-button"` (printf `class="cta-button" data-umami-event="app_store_click" data-umami-event-placement="calc_result" data-umami-event-lang="%s" data-umami-event-page="%s"` .Lang .RelPermalink) -}}
+{{- $html | safeHTML -}}

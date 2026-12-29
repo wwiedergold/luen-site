@@ -22,7 +22,14 @@
         }
     };
 
-    var LEVELS = {
+    var isDe = (document.documentElement.lang || 'en').slice(0, 2) === 'de';
+
+    var LEVELS = isDe ? {
+        low:          { label: 'Niedrig',              color: '#D94F4F', bg: '#F0DEDE', gradient: 'linear-gradient(90deg, #E8A0A0, #D94F4F)' },
+        belowAverage: { label: 'Unterdurchschnittlich', color: '#D98F4F', bg: '#FFF3CD', gradient: 'linear-gradient(90deg, #E8C8A0, #D98F4F)' },
+        aboveAverage: { label: 'Überdurchschnittlich',  color: '#3C763D', bg: '#DFF0D8', gradient: 'linear-gradient(90deg, #A8D4A8, #6AAC6A)' },
+        high:         { label: 'Hoch',                 color: '#3D7A7A', bg: '#D4EDED', gradient: 'linear-gradient(90deg, #8BC08B, #4D8F4D)' }
+    } : {
         low:          { label: 'Low',           color: '#D94F4F', bg: '#F0DEDE', gradient: 'linear-gradient(90deg, #E8A0A0, #D94F4F)' },
         belowAverage: { label: 'Below Average', color: '#D98F4F', bg: '#FFF3CD', gradient: 'linear-gradient(90deg, #E8C8A0, #D98F4F)' },
         aboveAverage: { label: 'Above Average', color: '#3C763D', bg: '#DFF0D8', gradient: 'linear-gradient(90deg, #A8D4A8, #6AAC6A)' },
@@ -83,6 +90,19 @@
     }
 
     function getDescription(level, sex) {
+        if (isDe) {
+            var groupDe = sex === 'female' ? 'Frauen' : 'Männer';
+            switch (level) {
+                case 'low':
+                    return 'Deine Cardiofitness wird für ' + groupDe + ' deines Alters als Niedrig eingestuft. Das entspricht etwa den unteren 20 % der Bevölkerung. Niedrige Cardiofitness ist mit höheren Risiken für Herz-Kreislauf-Erkrankungen und Gesamtmortalität verbunden. Die gute Nachricht: Wer mit einem niedrigeren Ausgangswert startet, sieht mit regelmäßigem Training oft die schnellsten Fortschritte.';
+                case 'belowAverage':
+                    return 'Deine Cardiofitness ist für ' + groupDe + ' deines Alters unterdurchschnittlich und liegt etwa zwischen dem 20. und 40. Perzentil. Regelmäßiges aerobes Training 3–5 Mal pro Woche kann dich innerhalb von 8–12 Wochen in den überdurchschnittlichen Bereich bringen.';
+                case 'aboveAverage':
+                    return 'Deine Cardiofitness ist für ' + groupDe + ' deines Alters überdurchschnittlich und liegt etwa zwischen dem 40. und 60. Perzentil. Du bist fitter als die Mehrheit der Menschen deines Alters. Für die Einstufung Hoch können hochintensive Intervalle helfen.';
+                case 'high':
+                    return 'Deine Cardiofitness wird für ' + groupDe + ' deines Alters als Hoch eingestuft und liegt über etwa dem 60. Perzentil. Dieses Niveau ist mit deutlich niedrigeren Risiken für Herz-Kreislauf-Erkrankungen und Gesamtmortalität verbunden. Regelmäßiges Training hilft, es mit dem Alter zu halten.';
+            }
+        }
         var group = sex === 'female' ? 'women' : 'men';
         switch (level) {
             case 'low':
@@ -97,6 +117,18 @@
     }
 
     function getHealthContext(level) {
+        if (isDe) {
+            switch (level) {
+                case 'low':
+                    return 'Forschung der Cleveland Clinic zeigt, dass niedrige Cardiofitness ein höheres Sterblichkeitsrisiko trägt als Rauchen, Diabetes oder Herzerkrankungen. Schon der Schritt von Niedrig zu Unterdurchschnittlich senkt dieses Risiko deutlich. Eine regelmäßige Trainingsroutine ist die wirksamste Veränderung.';
+                case 'belowAverage':
+                    return 'Der Wechsel von Unterdurchschnittlich zu Überdurchschnittlich ist mit einer spürbaren Senkung des Sterblichkeitsrisikos verbunden. Ein strukturiertes Programm aus Zone-2-Training (3–4 Mal pro Woche) und einer hochintensiven Einheit pro Woche ist der effizienteste Weg.';
+                case 'aboveAverage':
+                    return 'Überdurchschnittliche Fitness ist eine starke Grundlage für langfristige Gesundheit. Weitere Verbesserungen bringen zusätzlichen Nutzen ohne erkennbare Obergrenze. Eine Mischung aus gleichmäßigem Ausdauertraining und Intervallen kann weitere Fortschritte bringen.';
+                case 'high':
+                    return 'Hohe Cardiofitness ist eng mit Langlebigkeit und einem geringeren Risiko für chronische Erkrankungen verbunden. Die Forschung zeigt keine Obergrenze für den gesundheitlichen Nutzen höherer Fitness. Dieses Niveau durch regelmäßiges Training zu halten, gehört zu den wirksamsten Maßnahmen für die langfristige Gesundheit.';
+            }
+        }
         switch (level) {
             case 'low':
                 return 'Research from the Cleveland Clinic shows that low cardio fitness carries a greater mortality risk than smoking, diabetes, or heart disease. However, moving from Low to even Below Average reduces that risk dramatically. Starting a consistent exercise routine is the single most impactful change you can make.';
@@ -110,9 +142,14 @@
     }
 
     function ordinal(n) {
+        if (isDe) return n + '.';
         var s = ['th', 'st', 'nd', 'rd'];
         var v = n % 100;
         return n + (s[(v - 20) % 10] || s[v] || s[0]);
+    }
+
+    function scrollBehavior() {
+        return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     }
 
     var sex = 'male';
@@ -155,7 +192,7 @@
 
         // Percentile badge
         var badgeEl = document.getElementById('result-percentile-badge');
-        badgeEl.textContent = '~' + ordinal(percentile) + ' Percentile';
+        badgeEl.textContent = isDe ? '~' + ordinal(percentile) + ' Perzentil' : '~' + ordinal(percentile) + ' Percentile';
         badgeEl.style.background = info.bg;
         badgeEl.style.color = info.color;
 
@@ -177,20 +214,20 @@
         var thresholdEl = document.getElementById('result-threshold');
         var thresholdLabelEl = document.getElementById('result-threshold-label');
         if (level === 'high') {
-            thresholdEl.textContent = 'Highest Level';
-            thresholdLabelEl.textContent = 'Classification';
+            thresholdEl.textContent = isDe ? 'Höchste Stufe' : 'Highest Level';
+            thresholdLabelEl.textContent = isDe ? 'Einstufung' : 'Classification';
         } else {
             var nextThreshold;
             var nextLabel;
             if (level === 'low') {
                 nextThreshold = thresholds[0];
-                nextLabel = 'Below Avg Starts At';
+                nextLabel = isDe ? 'Unterdurchschnittlich ab' : 'Below Avg Starts At';
             } else if (level === 'belowAverage') {
                 nextThreshold = thresholds[1];
-                nextLabel = 'Above Avg Starts At';
+                nextLabel = isDe ? 'Überdurchschnittlich ab' : 'Above Avg Starts At';
             } else {
                 nextThreshold = thresholds[2];
-                nextLabel = 'High Starts At';
+                nextLabel = isDe ? 'Hoch ab' : 'High Starts At';
             }
             thresholdEl.textContent = nextThreshold.toFixed(1) + ' ml/kg/min';
             thresholdLabelEl.textContent = nextLabel;
@@ -203,7 +240,14 @@
         // Show result
         var resultEl = document.getElementById('result');
         resultEl.classList.add('visible');
-        resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        resultEl.scrollIntoView({ behavior: scrollBehavior(), block: 'nearest' });
+
+        if (window.luenTrack) {
+            window.luenTrack('calculator_complete', {
+                calculator: 'cardio_fitness_checker',
+                lang: document.documentElement.lang || 'en'
+            });
+        }
     });
 
     ['age-input', 'vo2-input'].forEach(function(id) {

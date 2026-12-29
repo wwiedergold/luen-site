@@ -1,16 +1,16 @@
 ---
 title: "Datenschutzerklärung"
-description: "Datenschutzerklärung für Luen und Daylight von luen. Deine Gesundheitsdaten verlassen nie dein Gerät. Wir betreiben keinen Server, keine Datenbank und kein Kontosystem."
+description: "Datenschutzerklärung für Luen, Daylight und luen.app. Gesundheitsdaten der Apps verlassen nie dein Gerät. Die Website nutzt die datenschutzfreundliche Umami-Analyse ohne Cookies."
 ogTitle: "Datenschutzerklärung – luen apps"
 jsonLdType: "WebPage"
 ---
 
 ## Datenschutzerklärung — luen apps
 
-<span class="date-badge">Gültig ab: 24. Februar 2026</span>
+<span class="date-badge">Gültig ab: 29. Dezember 2026</span>
 
 Veröffentlicht unter: [www.luen.app/privacy](/de/privacy/)
-Gilt für: **Luen** und **Daylight** von luen
+Gilt für: **Luen** und **Daylight** von luen sowie die Website **luen.app**
 
 ### Wer wir sind
 
@@ -21,6 +21,8 @@ Bei Fragen kontaktiere uns unter: [support@luen.app](mailto:support@luen.app)
 ### Die Kurzfassung
 
 Keine der beiden Apps erfasst personenbezogene Daten auf unserer Seite. Wir betreiben keinen Server, keine Datenbank und kein Kontosystem. Wir können nicht sehen, wer du bist, wo du bist oder wie du unsere Apps nutzt. Alle Gesundheits- und Fitnessdaten bleiben auf deinem Gerät. Die einzige ausgehende Netzwerkanfrage beider Apps ist eine koordinatenbasierte UV-Index-Abfrage in Daylight — es wird keine Benutzerkennung mitgesendet.
+
+Die Website luen.app nutzt [Umami](https://umami.is), um Seitenaufrufe und einige anonyme Ereignisse zu zählen, etwa Klicks auf App-Store-Links. Umami verwendet keine Cookies. Rechner-Ereignisse speichern nur, dass eine Berechnung abgeschlossen wurde, sowie die Seitensprache — nicht Alter, Herzfrequenz oder VO2 Max, die du eingegeben hast.
 
 ### Worauf unsere Apps zugreifen und warum
 
@@ -60,6 +62,20 @@ Luen stellt keinerlei ausgehende Netzwerkanfragen.
 
 Keine der beiden Apps enthält Werbe-SDKs, Analyse-Frameworks oder Absturzberichtsdienste.
 
+### Website-Analyse (luen.app)
+
+Die Website nutzt Umami Cloud (`cloud.umami.is`), um zu verstehen, welche Seiten aufgerufen werden und ob Besucher Download-Links zum App Store antippen. So sehen wir, welche Ratgeber und Rechner zur kostenlosen iOS-App führen.
+
+Umami ist ohne Cookies eingerichtet und erfasst nicht die Inhalte der Rechnerfelder. Erfasst werden nur:
+
+- Seitenaufrufe (URL, Referrer, Browsersprache, Gerätetyp)
+- `app_store_click` (Seitenpfad, Sprache und Platzierung des Download-Links)
+- `calculator_complete` (welcher Rechner genutzt wurde und die Seitensprache)
+
+Es werden kein Name, keine E-Mail, kein Konto und kein Gesundheitswert gesendet. Die Datenschutzhinweise von Umami findest du unter [umami.is/privacy](https://umami.is/privacy). Rechtsgrundlage ist das berechtigte Interesse (Artikel 6 Abs. 1 lit. f DSGVO): die Nutzung der Website und Klicks auf Download-Links zu messen, ohne Besucher zu identifizieren.
+
+App-Store-Links können Kampagnenparameter von Apple enthalten (`ct`, und `pt`, sobald hinterlegt), damit Apple Downloads luen.app zuordnen kann. Diese Parameter identifizieren dich uns gegenüber nicht.
+
 ### Datenspeicherung
 
 Wir speichern keine Daten, weil wir keine Daten erhalten. Alle Informationen, die unsere Apps verwenden — Gesundheitsdaten, Standort, Einstellungen — existieren nur auf deinem Gerät und unterliegen Apples iOS-Datenspeicherungsrichtlinien. Das Deinstallieren einer der Apps entfernt alle zugehörigen Daten von deinem Gerät.
@@ -68,7 +84,7 @@ Wir speichern keine Daten, weil wir keine Daten erhalten. Alle Informationen, di
 
 Wenn du dich im Europäischen Wirtschaftsraum befindest, hast du die folgenden Rechte gemäß der Datenschutz-Grundverordnung:
 
-**Auskunftsrecht** — Du hast das Recht zu erfahren, welche personenbezogenen Daten wir über dich verarbeiten. Wie oben beschrieben, verarbeiten wir keine personenbezogenen Daten auf unseren Systemen.
+**Auskunftsrecht** — Du hast das Recht zu erfahren, welche personenbezogenen Daten wir über dich verarbeiten. Die Apps senden uns keine personenbezogenen Daten. Die Website-Analyse ist aggregiert und wird nicht genutzt, um dich zu identifizieren.
 
 **Recht auf Löschung** — Du kannst alle App-Daten löschen, indem du die jeweilige App deinstallierst. Alle lokal gespeicherten Daten werden bei der Löschung entfernt.
 

@@ -1,10 +1,10 @@
 ---
 title: "Resting Heart Rate While Sleeping"
-seoTitle: "Resting Heart Rate While Sleeping — Normal Ranges by Age | Luen"
-description: "What's a normal heart rate while sleeping? See ranges by age, how sleeping HR differs from daytime, and what your Apple Watch data actually means."
-subtitle: "How sleeping heart rate differs from daytime resting rate, what is normal by age, and what disrupts it."
+seoTitle: "Heart Rate While Sleeping: Normal BPM by Age"
+description: "A normal sleeping heart rate for most adults is about 40-60 bpm, often 10-20% below daytime resting rate. See ranges by age and what a high night-time reading can mean."
+subtitle: "What a normal sleeping heart rate looks like, how it differs from daytime resting rate, and what disrupts it."
 date: 2026-02-20
-lastmod: 2026-02-20
+lastmod: 2026-12-29
 ogTitle: "Resting Heart Rate While Sleeping: What Is Normal?"
 sitemap:
   priority: 0.8
@@ -31,7 +31,7 @@ related:
     url: "/tools/resting-heart-rate-percentile-calculator/"
 ---
 
-Your heart rate during sleep is typically 10-20% lower than your daytime [resting heart rate](/learn/normal-resting-heart-rate/). If your daytime resting heart rate is 65 bpm, expect your sleeping heart rate to sit around 50-58 bpm. This dip is normal and healthy. It reflects your parasympathetic nervous system taking over during rest, allowing your heart to slow down and your body to focus on recovery.
+A normal heart rate while sleeping is about 40-60 bpm for most adults, typically 10-20% lower than daytime [resting heart rate](/learn/normal-resting-heart-rate/). If your daytime resting rate is 65 bpm, expect roughly 50-58 bpm at night. That dip is healthy: during sleep the parasympathetic nervous system takes over, the heart slows, and the body can recover. Fit people may drop into the high 30s.
 
 ## Sleeping vs Resting Heart Rate
 

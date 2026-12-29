@@ -1,8 +1,8 @@
 ---
-title: "Ruheherzfrequenz nach Alter"
-seoTitle: "Ruheherzfrequenz nach Alter: Normalwerte für Männer & Frauen"
-description: "Normale Ruheherzfrequenz-Bereiche nach Alter für Männer, Frauen und Sportler. Was deine RHF beeinflusst und wie du sie mit der Apple Watch verfolgst."
-subtitle: "Normalbereiche für Männer, Frauen und Sportler, und die Gewohnheiten, die deine Zahl formen."
+title: "Ruhepuls nach Alter"
+seoTitle: "Ruhepuls nach Alter: Normalwerte für Männer und Frauen"
+description: "Normaler Ruhepuls nach Alter für Männer, Frauen und Sportler. Was die Ruheherzfrequenz beeinflusst und wie du sie mit der Apple Watch verfolgst."
+subtitle: "Normalbereiche für Männer, Frauen und Sportler, und die Gewohnheiten, die deinen Ruhepuls formen."
 date: 2026-02-09
 lastmod: 2026-02-15
 ogTitle: "Ruheherzfrequenz nach Alter: Normalwerte für Männer & Frauen"

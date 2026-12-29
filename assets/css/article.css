@@ -125,6 +125,23 @@
     color: var(--color-text);
 }
 
+/* Inline download prompt */
+.cta-inline {
+    background: var(--color-bg-warm);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 20px 22px;
+    margin: 32px 0;
+}
+.cta-inline p {
+    font-size: 15px;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+.cta-inline p:last-of-type { margin-bottom: 16px; }
+.cta-inline .cta-button { padding: 12px 22px; font-size: 14px; }
+
 /* CTA Box */
 .cta-box {
     background: var(--color-bg-warm);

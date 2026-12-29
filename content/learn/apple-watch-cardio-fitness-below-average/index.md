@@ -1,11 +1,11 @@
 ---
-title: "Cardio Fitness Below Average on Apple Watch"
-seoTitle: "Apple Watch Cardio Fitness Below Average? Here's What to Do | Luen"
-description: "Your Apple Watch says your cardio fitness is below average. Here's why the reading might be wrong, what it means if it's accurate, and how to improve it."
-subtitle: "Why your reading might be wrong, what it means if it is accurate, and exactly how to improve it."
+title: "Low Cardio Fitness on Apple Watch: What It Means"
+seoTitle: "Low Cardio Fitness on Apple Watch: Meaning & Next Steps"
+description: "Apple Watch says your cardio fitness is low? See what Low and Below Average mean for your age and sex, when a reading is off, and how to improve it."
+subtitle: "What Low and Below Average mean, why a reading can be off, and what to do next."
 date: 2026-02-20
-lastmod: 2026-02-20
-ogTitle: "Apple Watch Says Cardio Fitness Is Below Average. Now What?"
+lastmod: 2026-12-29
+ogTitle: "Low Cardio Fitness on Apple Watch: Meaning & Next Steps"
 sitemap:
   priority: 0.8
   changefreq: monthly
@@ -29,7 +29,7 @@ related:
     url: "/tools/vo2-max-percentile-calculator/"
 ---
 
-If your Apple Watch is showing "Below Average" or "Low" [cardio fitness](/learn/what-is-cardio-fitness/), do not panic. This is common and often partially explained by how Apple Watch measures VO2 Max rather than your actual fitness level. Use our [Cardio Fitness Level Checker](/learn/cardio-fitness-level-checker/) to see exactly where you rank. Here is what the classification means, why it might be inaccurate, and what you can do about it.
+If your Apple Watch says your [cardio fitness](/learn/what-is-cardio-fitness/) is **Low** or **Below Average**, it means your estimated VO2 Max sits in roughly the bottom 20% or the 20–40% range for your age and sex. That label is common, and it is not always a true picture of your fitness: Apple Watch estimates VO2 Max only from outdoor walks, runs, and hikes. Use the [Cardio Fitness Level Checker](/learn/cardio-fitness-level-checker/) to see where your number falls, then use the checks below to decide whether the reading is reliable.
 
 ## What Below Average Actually Means
 
