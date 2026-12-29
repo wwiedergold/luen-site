@@ -1,5 +1,5 @@
 baseURL = "https://luen.app"
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 title = "Luen — Track VO2 Max & Resting Heart Rate from Apple Watch"
@@ -32,11 +32,15 @@ disableHugoGeneratorInject = true
   appStoreURL = "https://apps.apple.com/app/luen/id6758587026"
   appID = "6758587026"
   ogImage = "/og-image.png"
+  # App Store Connect provider token for campaign links on new pages only.
+  # Fill from Analytics → Campaigns. Leave empty until that token is available.
+  appStoreProviderToken = ""
 
 # Languages
 [languages]
   [languages.en]
-    languageName = "English"
+    label = "English"
+    locale = "en"
     weight = 1
     title = "Luen — Track VO2 Max & Resting Heart Rate from Apple Watch"
 
@@ -83,7 +87,8 @@ disableHugoGeneratorInject = true
       weight = 7
 
   [languages.de]
-    languageName = "Deutsch"
+    label = "Deutsch"
+    locale = "de"
     weight = 2
     title = "Luen — VO2 Max & Ruheherzfrequenz von der Apple Watch verfolgen"
 

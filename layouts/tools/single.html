@@ -3,6 +3,10 @@
 {{ $calcCSS := resources.Get "css/calculator.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $articleCSS.RelPermalink }}">
 <link rel="stylesheet" href="{{ $calcCSS.RelPermalink }}">
+{{ if .Params.campaignCta }}
+{{ $newCSS := resources.Get "css/new-pages.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $newCSS.RelPermalink }}">
+{{ end }}
 {{ end }}
 
 {{ define "structured-data" }}
@@ -49,7 +53,7 @@
         <div class="article-body">
             {{ .Content }}
 
-            {{ partial "cta-box.html" . }}
+            {{ if .Params.campaignCta }}{{ partial "cta-box-campaign.html" . }}{{ else }}{{ partial "cta-box.html" . }}{{ end }}
 
             {{ partial "faq.html" . }}
         </div>
@@ -62,5 +66,9 @@
 {{ with .Params.calculatorJS }}
 {{ $js := resources.Get . | minify | fingerprint }}
 <script src="{{ $js.RelPermalink }}"></script>
+{{ end }}
+{{ if .Params.campaignCta }}
+{{ $campaignJS := resources.Get "js/campaign-links.js" | minify | fingerprint }}
+<script src="{{ $campaignJS.RelPermalink }}" data-pt="{{ site.Params.appStoreProviderToken }}" data-ct="{{ .Params.appStoreCampaign }}"></script>
 {{ end }}
 {{ end }}

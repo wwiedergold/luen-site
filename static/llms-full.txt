@@ -166,6 +166,8 @@ Luen publishes free, in-depth educational articles about cardiovascular fitness:
 - Apple Watch VO2 Max Accuracy — how reliable Apple Watch estimates are: https://luen.app/learn/apple-watch-vo2-max-accuracy/
 - What Is Cardio Fitness — understanding cardiovascular fitness metrics: https://luen.app/learn/what-is-cardio-fitness/
 - Apple Watch Cardio Fitness Below Average — what it means and what to do: https://luen.app/learn/apple-watch-cardio-fitness-below-average/
+- How Apple Watch Estimates VO2 Max — how Cardio Fitness is calculated: https://luen.app/learn/how-apple-watch-estimates-vo2-max/
+- Apple Watch VO2 Max Not Updating — why the reading stalls and how to fix it: https://luen.app/learn/apple-watch-vo2-max-not-updating/
 
 ### Resting Heart Rate Articles
 - Resting Heart Rate by Age — normal ranges and what they mean: https://luen.app/learn/resting-heart-rate-by-age/
@@ -177,6 +179,7 @@ Luen publishes free, in-depth educational articles about cardiovascular fitness:
 ### Free Interactive Tools
 - VO2 Max Percentile Calculator — find where you rank for your age and sex: https://luen.app/tools/vo2-max-percentile-calculator/
 - Resting Heart Rate Percentile Calculator — find your RHR percentile: https://luen.app/tools/resting-heart-rate-percentile-calculator/
+- Sleeping Heart Rate Calculator — compare overnight BPM by age and sex: https://luen.app/tools/sleeping-heart-rate-calculator/
 
 ---
 

@@ -1,0 +1,8 @@
+{{- $id := site.Params.appID -}}
+{{- $ct := . -}}
+{{- $pt := site.Params.appStoreProviderToken | default "" -}}
+{{- if $pt -}}
+https://apps.apple.com/app/apple-store/id{{ $id }}?pt={{ $pt }}&ct={{ $ct }}&mt=8
+{{- else -}}
+https://apps.apple.com/app/apple-store/id{{ $id }}?ct={{ $ct }}&mt=8
+{{- end -}}
