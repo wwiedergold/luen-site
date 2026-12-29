@@ -36,7 +36,7 @@
     box-shadow: var(--shadow-md);
     border-color: var(--color-accent-light);
 }
-.article-card h3 {
+.article-card-title {
     font-size: 17px;
     font-weight: 600;
     color: var(--color-text);

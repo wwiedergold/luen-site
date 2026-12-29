@@ -20,7 +20,7 @@
             <div class="article-list">
                 {{- range .Pages }}
                 <a href="{{ .RelPermalink }}" class="article-card">
-                    <h3>{{ .Title }}</h3>
+                    <h2 class="article-card-title">{{ .Title }}</h2>
                     <p>{{ .Description }}</p>
                 </a>
                 {{- end }}
