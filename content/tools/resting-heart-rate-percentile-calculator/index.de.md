@@ -20,12 +20,12 @@ calculatorHTML: |
       </div>
       <div class="calc-field">
           <label class="calc-label" for="age-input">Alter</label>
-          <input type="number" id="age-input" class="calc-input" placeholder="z.B. 35" min="18" max="99" inputmode="numeric">
+          <input type="number" id="age-input" class="calc-input" placeholder="z. B. 35" min="18" max="99" step="any" inputmode="decimal">
       </div>
       <div class="calc-field">
           <label class="calc-label" for="rhr-input">Ruheherzfrequenz (bpm)</label>
-          <input type="number" id="rhr-input" class="calc-input" placeholder="z.B. 62" min="30" max="120" inputmode="numeric">
-          <p class="calc-hint">Prüfe deine Apple Watch, Garmin oder anderen Fitness-Tracker. Oder miss manuell: Sitz 5 Minuten still, zähle deinen Puls für 30 Sekunden und multipliziere mit 2.</p>
+          <input type="number" id="rhr-input" class="calc-input" placeholder="z. B. 62" min="30" max="120" step="any" inputmode="decimal">
+          <p class="calc-hint">Prüfe deine Apple Watch, Garmin oder einen anderen Fitness-Tracker. Oder miss selbst: Sitz 5 Minuten still, zähle deinen Puls 30 Sekunden lang und verdopple den Wert. Dezimalwerte werden auf den nächsten Schlag gerundet.</p>
       </div>
       <button type="button" class="calc-submit" id="calc-submit">Dein Perzentil anzeigen</button>
   </div>

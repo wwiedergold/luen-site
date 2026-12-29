@@ -23,12 +23,12 @@ calculatorHTML: |
       </div>
       <div class="calc-field">
           <label class="calc-label" for="age-input">Alter</label>
-          <input type="number" id="age-input" class="calc-input" placeholder="z.B. 35" min="20" max="99" inputmode="numeric">
+          <input type="number" id="age-input" class="calc-input" placeholder="z. B. 35" min="20" max="99" step="any" inputmode="decimal">
       </div>
       <div class="calc-field">
           <label class="calc-label" for="vo2-input">VO2 Max (ml/kg/min)</label>
           <input type="number" id="vo2-input" class="calc-input" placeholder="z.B. 42" min="5" max="90" step="0.1" inputmode="decimal">
-          <p class="calc-hint">Apple Watch: Health-App > Entdecken > Herz > Kardio-Fitness. Garmin: Garmin Connect > Leistungsstatistiken. Du kannst auch ein Ergebnis aus einem Labortest eingeben.</p>
+          <p class="calc-hint">Apple Watch: Health-App → Übersicht → Herz → Kardiofitness. Garmin: Garmin Connect → Leistungsstatistiken. Du kannst auch ein Ergebnis aus einem Labortest eingeben. Das Alter wird auf das nächste Jahr gerundet, die VO2 Max auf eine Nachkommastelle.</p>
       </div>
       <button type="button" class="calc-submit" id="calc-submit">Mein Level prüfen</button>
   </div>
@@ -127,7 +127,7 @@ Die konkreten VO2 Max Werte für jede Stufe variieren nach Alter und Geschlecht.
 
 Die Apple Watch schätzt deine VO2 Max anhand von Daten aus Spaziergängen, Läufen und Wanderungen im Freien. Sie kombiniert Herzfrequenz, Tempo, Höhenmeter und persönliche Daten (Alter, Geschlecht, Gewicht, Größe) zu einer Kardio-Fitness-Schätzung. Diese Schätzung wird dann mit Bevölkerungs-Perzentildaten verglichen, um eine Einstufung zuzuweisen.
 
-Die [Genauigkeit der Apple Watch VO2 Max](/learn/apple-watch-vo2-max-accuracy/)-Schätzungen liegt bei den meisten Menschen innerhalb von etwa 1 ml/kg/min des Laborergebnisses. Die Einstufung kann jedoch durch Faktoren wie Spaziergänge nach intensivem Training, ein lockeres Uhrenarmband oder begrenzte Outdoor-Workout-Daten beeinflusst werden.
+Die [Genauigkeit der Apple Watch VO2 Max](/learn/apple-watch-vo2-max-accuracy/)-Schätzungen liegt bei den meisten Menschen innerhalb von etwa 1 ml/kg/min des Laborergebnisses. Die Einstufung kann jedoch durch Faktoren wie Spaziergänge nach intensivem Training, ein lockeres Uhrenarmband oder wenige Workout-Daten aus dem Freien beeinflusst werden.
 
 Wenn dein Wert niedriger als erwartet erscheint, lies unseren Leitfaden [warum deine Apple Watch Kardio-Fitness unterdurchschnittlich sein könnte](/learn/apple-watch-cardio-fitness-below-average/).
 

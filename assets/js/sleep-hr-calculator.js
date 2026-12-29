@@ -44,11 +44,11 @@
             high: 'Deutlich über dem Schnitt',
             veryLow: 'Ungewöhnlich niedrig',
             vsAvg: 'Studiendurchschnitt',
-            descLower: 'Dein nächtlicher Durchschnitt liegt unter dem Apple-Watch-Studienschnitt für dein Alter und Geschlecht. Bei gesunden Erwachsenen hängt eine niedrigere Schlafherzfrequenz oft mit besserer kardiovaskulärer Fitness zusammen. Eine einzelne Nacht kann stark schwanken, deshalb ist ein 7-Nächte-Schnitt aussagekräftiger.',
-            descNear: 'Dein nächtlicher Durchschnitt liegt nahe am Apple-Watch-Studienschnitt für dein Alter und Geschlecht. Vergleiche ihn mit deiner eigenen Basis über mehrere Nächte, statt einer möglichst niedrigen Zahl hinterherzujagen.',
-            descHigher: 'Dein nächtlicher Durchschnitt liegt über dem Apple-Watch-Studienschnitt für dein Alter und Geschlecht. Alkohol, späte Mahlzeiten, Krankheit, Hitze, kurzer Schlaf und harte Trainingstage heben diesen Wert häufig an. Ein anhaltender Anstieg verdient Aufmerksamkeit.',
+            descLower: 'Dein nächtlicher Durchschnitt liegt unter dem Apple-Watch-Studiendurchschnitt für dein Alter und Geschlecht. Bei gesunden Erwachsenen hängt eine niedrigere Schlafherzfrequenz oft mit besserer kardiovaskulärer Fitness zusammen. Eine einzelne Nacht kann stark schwanken, deshalb ist ein Durchschnitt über 7 Nächte aussagekräftiger.',
+            descNear: 'Dein nächtlicher Durchschnitt liegt nahe am Apple-Watch-Studiendurchschnitt für dein Alter und Geschlecht. Vergleiche ihn mit deiner eigenen Basis über mehrere Nächte, statt einer möglichst niedrigen Zahl hinterherzujagen.',
+            descHigher: 'Dein nächtlicher Durchschnitt liegt über dem Apple-Watch-Studiendurchschnitt für dein Alter und Geschlecht. Alkohol, späte Mahlzeiten, Krankheit, Hitze, kurzer Schlaf und harte Trainingstage heben diesen Wert häufig an. Ein anhaltender Anstieg verdient Aufmerksamkeit.',
             descVeryLow: 'Eine Schlafherzfrequenz unter 40 bpm ist für die meisten Erwachsenen ungewöhnlich niedrig. Sehr fitte Menschen erreichen manchmal die hohen 30er, vor allem als nächtlichen Tiefstwert. Wenn du dich unwohl, schwindelig oder ungewöhnlich müde fühlst, lass das ärztlich abklären.',
-            lowestNote: 'Du hast den niedrigsten Nachtwert eingegeben. Das Perzentil bezieht sich weiter auf nächtliche Durchschnitte, deshalb wirkt ein Tiefstwert meist besser als dein Nachtschnitt. Vergleiche immer dieselbe Art von Zahl.',
+            lowestNote: 'Du hast den niedrigsten Nachtwert eingegeben. Das Perzentil bezieht sich weiter auf nächtliche Durchschnitte, deshalb wirkt ein Tiefstwert meist besser als dein Nachtdurchschnitt. Vergleiche immer dieselbe Art von Zahl.',
             errorAge: 'Bitte ein Alter zwischen 18 und 89 eingeben.',
             errorHr: 'Bitte eine Schlafherzfrequenz zwischen 30 und 120 bpm eingeben.'
         }
@@ -93,8 +93,8 @@
     }
 
     function getCategory(pct) {
-        if (pct >= 90) return { label: t.athlete, bg: '#D4EDED', color: '#3D7A7A' };
-        if (pct >= 70) return { label: t.excellent, bg: '#D4EDED', color: '#3D7A7A' };
+        if (pct >= 90) return { label: t.athlete, bg: '#D4EDED', color: '#2F6F6F' };
+        if (pct >= 70) return { label: t.excellent, bg: '#D4EDED', color: '#2F6F6F' };
         if (pct >= 50) return { label: t.good, bg: '#DFF0D8', color: '#3C763D' };
         if (pct >= 30) return { label: t.average, bg: '#FFF3CD', color: '#856404' };
         if (pct >= 10) return { label: t.below, bg: '#F0DEDE', color: '#8B4A4A' };

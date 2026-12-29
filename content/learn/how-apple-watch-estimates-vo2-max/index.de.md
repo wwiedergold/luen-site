@@ -13,12 +13,12 @@ sitemap:
   changefreq: monthly
 faq:
   - question: "Wie berechnet die Apple Watch meine Kardiofitness?"
-    answer: "Die Apple Watch schätzt den VO2 max, indem sie misst, wie stark dein Herz bei Gehen im Freien, Laufen im Freien oder Wandern arbeitet. Sie verbindet die Herzfrequenz mit Tempo und Bewegung und nutzt Alter, Geschlecht, Größe, Gewicht und herzfrequenzwirksame Medikamente aus dem Health-Profil. Das Ergebnis ist eine submaximale Schätzung in ml/kg/min, in Health als Kardiofitness angezeigt."
-  - question: "Wie misst die Apple Watch den VO2 max, wenn ich nie an die Grenze gehe?"
-    answer: "Sie misst den Sauerstoffverbrauch nicht direkt. Sie sagt den VO2 max aus submaximaler Belastung voraus: wie stark die Herzfrequenz bei einem bestimmten Outdoor-Tempo auf relativ flachem Gelände steigt. Du musst deine maximale Herzfrequenz nicht erreichen, die Uhr braucht aber eine brauchbare Schätzung dieses Maximums."
-  - question: "Berechnet die Apple Watch den VO2 max bei Indoor-Workouts?"
-    answer: "Nein. Die Kardiofitness-Schätzung der Apple Watch kommt aus Outdoor Walk, Outdoor Run und Hiking in der Workout-App. Indoor-Gehen, Laufband, Radfahren und Studiotraining erzeugen diese Watch-Schätzung nicht. Neuere iPhones können zusätzlich einen Step Test in der Health-App anbieten."
-  - question: "Welchen VO2-max-Bereich kann die Apple Watch schätzen?"
+    answer: "Die Apple Watch schätzt den VO2 Max, indem sie misst, wie stark dein Herz bei Gehen im Freien, Laufen im Freien oder Wandern arbeitet. Sie verbindet die Herzfrequenz mit Tempo und Bewegung und nutzt Alter, Geschlecht, Größe, Gewicht und herzfrequenzwirksame Medikamente aus dem Health-Profil. Das Ergebnis ist eine submaximale Schätzung in ml/kg/min, in Health als Kardiofitness angezeigt."
+  - question: "Wie misst die Apple Watch den VO2 Max, wenn ich nie an die Grenze gehe?"
+    answer: "Sie misst den Sauerstoffverbrauch nicht direkt. Sie sagt den VO2 Max aus submaximaler Belastung voraus: wie stark die Herzfrequenz bei einem bestimmten Tempo im Freien auf relativ flachem Gelände steigt. Du musst deine maximale Herzfrequenz nicht erreichen, die Uhr braucht aber eine brauchbare Schätzung dieses Maximums."
+  - question: "Berechnet die Apple Watch den VO2 Max bei Workouts in Innenräumen?"
+    answer: "Nein. Die Kardiofitness-Schätzung der Apple Watch kommt aus Gehen im Freien, Laufen im Freien und Wandern in der Workout-App. Gehen in Innenräumen, Laufband, Radfahren und Studiotraining erzeugen diese Schätzung der Uhr nicht. Neuere iPhones können zusätzlich einen Step Test in der Health-App anbieten."
+  - question: "Welchen VO2-Max-Bereich kann die Apple Watch schätzen?"
     answer: "Apple dokumentiert einen unterstützten Bereich von 14–65 ml/kg/min auf der Apple Watch Series 3 oder neuer. Einstufungen der Kardiofitness gibt es für Personen ab 18 Jahren ohne aktive Schwangerschaft im Health-Profil."
 related:
   - title: "Was ist Kardio-Fitness? Eine einfache Erklärung"
@@ -35,17 +35,17 @@ related:
 
 Die Apple Watch misst den Sauerstoffverbrauch nicht direkt. Sie **schätzt** den [VO2 Max](/learn/what-is-cardio-fitness/), in der Health-App als Kardiofitness angezeigt, daraus, wie dein Herz auf Gehen, Laufen oder Wandern im Freien reagiert. Deshalb können zwei Personen mit demselben Tempo unterschiedliche Werte bekommen, und deshalb bleibt ein Laufband-Training oft ohne neuen Wert.
 
-Die Apple Watch schätzt die Kardiofitness aus Herzfrequenz und Outdoor-Tempo, ergänzt um Bewegungssensoren und dein Health-Profil. Die Details unten folgen Apples aktuellen Support-Hinweisen und dem Cardio-Fitness-Whitepaper vom Dezember 2026.
+Die Apple Watch schätzt die Kardiofitness aus Herzfrequenz und Tempo im Freien, ergänzt um Bewegungssensoren und dein Health-Profil. Die Details unten folgen Apples aktuellen Support-Hinweisen und dem Cardio-Fitness-Whitepaper vom Dezember 2026.
 
 ## Was Kardiofitness hier bedeutet
 
-In der Health-App ist **Kardiofitness** Apples Name für den geschätzten VO2 max, angegeben in Millilitern Sauerstoff pro Kilogramm Körpergewicht und Minute (ml/kg/min). Ein höherer Wert heißt: Der Körper kann bei maximaler Belastung mehr Sauerstoff nutzen. Labore messen das mit Maske in einem Maximaltest. Die Apple Watch sagt es aus leichterer Outdoor-Belastung voraus.
+In der Health-App ist **Kardiofitness** Apples Name für den geschätzten VO2 Max, angegeben in Millilitern Sauerstoff pro Kilogramm Körpergewicht und Minute (ml/kg/min). Ein höherer Wert heißt: Der Körper kann bei maximaler Belastung mehr Sauerstoff nutzen. Labore messen das mit Maske in einem Maximaltest. Die Apple Watch sagt ihn aus leichterer Belastung im Freien voraus.
 
 Apple Watch Series 3 oder neuer kann diese Schätzung erfassen. Apple dokumentiert derzeit einen Bereich von **14–65 ml/kg/min**. Einstufungen gelten für Personen ab 18 Jahren ohne aktive Schwangerschaft in Health.
 
 ## Wie die Apple Watch die Schätzung berechnet
 
-Bei einem passenden Outdoor-Workout betrachtet die Uhr das Verhältnis von:
+Bei einem passenden Workout im Freien betrachtet die Uhr das Verhältnis von:
 
 - **Herzfrequenz** über den optischen Sensor
 - **Tempo und Bewegung** über GPS plus Beschleunigungssensor und Gyroskop
@@ -71,17 +71,17 @@ Apples Support-Seite nennt drei Typen in der Workout-App:
 - Laufen im Freien
 - Wandern
 
-Indoor-Workouts, inklusive Laufband und Studiogeräte, zählen nicht für die Watch-Schätzung. Apple weist außerdem darauf hin, dass Push-Workouts nicht unterstützt werden. Ein schwerer Rucksack, Sand oder ein Kinderwagen können die Schätzung seltener oder ungenauer machen, weil die Uhr diese Extra-Arbeit nicht vollständig sieht.
+Workouts in Innenräumen, inklusive Laufband und Studiogeräte, zählen nicht für die Schätzung der Uhr. Apple weist außerdem darauf hin, dass Workouts mit Schiebe- oder Schubbewegungen nicht unterstützt werden. Ein schwerer Rucksack, Sand oder ein Kinderwagen können die Schätzung seltener oder ungenauer machen, weil die Uhr diese Extra-Arbeit nicht vollständig sieht.
 
-Für die erste Schätzung braucht es in der Regel **mindestens einen Tag Tragezeit**, danach mehrere passende Outdoor-Workouts und einige passive Messungen. Apples Whitepaper sagt außerdem, dass das erste solche Workout noch keinen Wert erzeugt.
+Für die erste Schätzung braucht es in der Regel **mindestens einen Tag Tragezeit**, danach mehrere passende Workouts im Freien und einige passive Messungen. Apples Whitepaper sagt außerdem, dass das erste solche Workout noch keinen Wert erzeugt.
 
 ## Was die Zahl nicht ist
 
-Der Kardiofitness-Wert ist eine **submaximale Vorhersage**. Er taugt für den Trend, den Altersvergleich und echte Fitnessänderungen. Er ist nicht dasselbe wie ein Labor-VO2-max, und ein einzelner Wert kann sich durch Hitze, Hügel, Krankheit, ein lockeres Armband oder einen Cool-down nach härterem Training verschieben.
+Der Kardiofitness-Wert ist eine **submaximale Vorhersage**. Er taugt für den Trend, den Altersvergleich und echte Fitnessänderungen. Er ist nicht dasselbe wie ein Labor-VO2-Max, und ein einzelner Wert kann sich durch Hitze, Hügel, Krankheit, ein lockeres Armband oder ein Auslaufen nach härterem Training verschieben.
 
 Zur Abweichung gegenüber Labortests lies [wie genau der Apple Watch VO2 Max ist](/learn/apple-watch-vo2-max-accuracy/). Wenn der Wert stehen bleibt, siehe [warum sich der VO2 Max nicht aktualisiert](/learn/apple-watch-vo2-max-not-updating/). Wie oft ein neuer Wert erscheinen kann, steht unter [wie oft die Apple Watch den VO2 Max aktualisiert](/learn/how-often-apple-watch-updates-vo2-max/).
 
-Auf unterstützten iPhones bietet Apple zusätzlich einen kamerabasierten **Step Test** in der Health-App. Diese Messung kann von der workoutbasierten Kardiofitness abweichen. Behandle sie als eigenen Messweg, nicht als Beweis, dass die Watch-Schätzung falsch ist.
+Auf unterstützten iPhones bietet Apple zusätzlich einen kamerabasierten **Step Test** in der Health-App. Diese Messung kann von der Kardiofitness aus dem Workout abweichen. Behandle sie als eigenen Messweg, nicht als Beweis, dass die Schätzung der Uhr falsch ist.
 
 ## Wo du den Wert findest
 

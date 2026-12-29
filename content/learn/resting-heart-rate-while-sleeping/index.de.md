@@ -1,7 +1,7 @@
 ---
 title: "Puls im Schlaf: Was ist normal?"
 seoTitle: "Puls im Schlaf: normale Herzfrequenz nach Alter"
-description: "Welcher Puls im Schlaf normal ist: oft 40–60 bpm, meist 10–20 % unter dem Tageswert. Normalbereiche nach Alter und wann ein hoher Nachtpuls auffällt."
+description: "In der Apple Heart and Movement Study liegt der nächtliche Durchschnittspuls etwa bei 55–64 bpm. Nachtdurchschnitt, Tiefstwert und wann ein hoher Nachtpuls auffällt."
 subtitle: "Was ein normaler Puls im Schlaf ist, wie er sich vom Ruhepuls am Tag unterscheidet und was ihn stört."
 date: 2026-02-20
 lastmod: 2026-12-29
@@ -12,11 +12,15 @@ sitemap:
 faq:
   - question: "Sollte die Ruheherzfrequenz im Schlaf niedriger sein?"
     answer: "Ja. Ein Abfall von 10-20 % gegenüber deiner Tages-Ruheherzfrequenz im Schlaf ist normal und gesund. Er zeigt, dass dein autonomes Nervensystem gut funktioniert und dein Körper in den richtigen Erholungsmodus eintritt."
+  - question: "Was ist ein normaler Puls im Schlaf?"
+    answer: "In der Apple Heart and Movement Study (Heart Health Trends 2026, Tabelle 7) lag die durchschnittliche Schlafherzfrequenz auf der Apple Watch je nach Alter und Geschlecht zwischen 55,4 und 64,1 bpm. Das ist ein Nachtdurchschnitt. Der nächtliche Tiefstwert liegt oft darunter und kann bei fitten Erwachsenen in den 40ern liegen."
   - question: "Was bedeutet eine hohe Schlaf-Herzfrequenz?"
     answer: "Eine höhere als übliche Schlaf-Herzfrequenz kann auf Stress, schlechte Erholung, Alkoholkonsum, aufkommende Krankheit oder Schlafapnoe hindeuten. Konstant erhöhte Schlaf-Herzfrequenz verdient Aufmerksamkeit und könnte ein Gespräch mit dem Arzt rechtfertigen."
   - question: "Misst die Apple Watch die Herzfrequenz im Schlaf?"
     answer: "Ja. Die Apple Watch überwacht die Herzfrequenz während des Schlafs kontinuierlich mit ihren optischen Sensoren und zeigt deine Schlaf-Herzfrequenz in der Health-App an. Du kannst Trends im Zeitverlauf verfolgen, um Muster zu erkennen."
 related:
+  - title: "Schlafherzfrequenz-Rechner"
+    url: "/tools/sleeping-heart-rate-calculator/"
   - title: "Ruheherzfrequenz nach Alter: Was ist normal für dich?"
     url: "/learn/resting-heart-rate-by-age/"
   - title: "Was ist eine normale Ruheherzfrequenz?"
@@ -29,37 +33,43 @@ related:
     url: "/tools/resting-heart-rate-percentile-calculator/"
 ---
 
-Ein normaler Puls im Schlaf liegt bei den meisten Erwachsenen etwa zwischen 40 und 60 bpm. Das ist typischerweise 10–20 % niedriger als der [Ruhepuls](/learn/normal-resting-heart-rate/) am Tag. Liegt dein Tageswert bei 65 bpm, sind nachts etwa 50–58 bpm zu erwarten. Der Abfall ist gesund: Im Schlaf übernimmt das parasympathische Nervensystem, das Herz wird langsamer und der Körper kann sich erholen.
+In der Apple Heart and Movement Study lag der durchschnittliche nächtliche Puls auf der Apple Watch je nach Alter und Geschlecht zwischen **55,4 und 64,1 bpm**. Das ist ein Nachtdurchschnitt, kein Tiefstwert. Der Puls im Schlaf liegt trotzdem typischerweise 10–20 % niedriger als der [Ruhepuls](/learn/normal-resting-heart-rate/) am Tag. Liegt dein Tageswert bei 65 bpm, sind nachts etwa 50–58 bpm zu erwarten. Der Abfall ist gesund: Im Schlaf übernimmt das parasympathische Nervensystem, das Herz wird langsamer und der Körper kann sich erholen. Fitte Menschen können als nächtlichen Tiefstwert die hohen 30er erreichen.
+
+Quelle: Apple Heart and Movement Study, Heart Health Trends 2026, Tabelle 7. Dieselben Durchschnitte nutzt der [Schlafherzfrequenz-Rechner](/tools/sleeping-heart-rate-calculator/).
 
 ## Schlaf- vs. Ruheherzfrequenz
 
-Die „Ruheherzfrequenz", wie sie von der Apple Watch gemessen wird, ist typischerweise deine niedrigste Herzfrequenz während wacher Phasen der Inaktivität. Deine Schlaf-Herzfrequenz geht noch tiefer. Die Apple Watch erfasst beides. Der tiefste Punkt tritt normalerweise während des Tiefschlafs in der ersten Nachthälfte auf, wenn die parasympathische Aktivität ihren Höhepunkt erreicht.
+Die „Ruheherzfrequenz“, wie sie von der Apple Watch gemessen wird, ist typischerweise deine niedrigste Herzfrequenz während wacher Phasen der Inaktivität. Deine Schlaf-Herzfrequenz geht noch tiefer. Die Apple Watch erfasst beides. Der tiefste Punkt tritt normalerweise während des Tiefschlafs in der ersten Nachthälfte auf, wenn die parasympathische Aktivität ihren Höhepunkt erreicht.
 
-Während des REM-Schlafs kann die Herzfrequenz ansteigen und variabler werden – manchmal nähert sie sich dem Wachniveau an. Das ist normal. Das Gesamtmuster über die Nacht – ein allmählicher Abfall gefolgt von einem leichten Anstieg zum Morgen hin – ist das, was gesunder Schlaf aus der Herzfrequenz-Perspektive ausmacht.
+Während des REM-Schlafs kann die Herzfrequenz ansteigen und variabler werden – manchmal nähert sie sich dem Wachniveau an. Das ist normal. Das Gesamtmuster über die Nacht – ein allmählicher Abfall gefolgt von einem leichten Anstieg zum Morgen hin – ist das, was gesunder Schlaf aus Sicht der Herzfrequenz ausmacht.
 
 ## Was nach Alter normal ist
 
+Das sind mittlere Schlafherzfrequenzen aus der Apple Heart and Movement Study, keine Idealwerte.
+
 <div class="table-wrapper">
-    <table class="data-table" aria-label="Typische Schlaf- und Ruheherzfrequenzen nach Alter">
+    <table class="data-table" aria-label="Durchschnittliche Apple-Watch-Schlafherzfrequenz nach Alter und Geschlecht">
         <thead>
             <tr>
                 <th>Alter</th>
-                <th>Typische Schlaf-HF</th>
-                <th>Typische Ruhe-HF</th>
+                <th>Männer (bpm)</th>
+                <th>Frauen (bpm)</th>
             </tr>
         </thead>
         <tbody>
-            <tr><td>18–25</td><td>45–65 bpm</td><td>55–75 bpm</td></tr>
-            <tr><td>26–35</td><td>45–65 bpm</td><td>58–78 bpm</td></tr>
-            <tr><td>36–45</td><td>48–68 bpm</td><td>60–80 bpm</td></tr>
-            <tr><td>46–55</td><td>48–70 bpm</td><td>62–82 bpm</td></tr>
-            <tr><td>56–65</td><td>50–72 bpm</td><td>60–80 bpm</td></tr>
-            <tr><td>65+</td><td>50–72 bpm</td><td>60–78 bpm</td></tr>
+            <tr><td>18–19</td><td>59,6</td><td>62,2</td></tr>
+            <tr><td>20–29</td><td>56,6</td><td>62,9</td></tr>
+            <tr><td>30–39</td><td>58,1</td><td>63,9</td></tr>
+            <tr><td>40–49</td><td>59,1</td><td>64,1</td></tr>
+            <tr><td>50–59</td><td>59,1</td><td>62,4</td></tr>
+            <tr><td>60–69</td><td>57,4</td><td>60,6</td></tr>
+            <tr><td>70–79</td><td>55,9</td><td>59,4</td></tr>
+            <tr><td>80–89</td><td>55,4</td><td>59,3</td></tr>
         </tbody>
     </table>
 </div>
 
-Dies sind ungefähre Bereiche für die Allgemeinbevölkerung. Sportler und sehr fitte Personen liegen am unteren Ende oder darunter. Detailliertere Bereiche nach Fitnessniveau findest du in der [Ruheherzfrequenz-Tabelle nach Alter](/learn/resting-heart-rate-by-age/).
+Quelle: Apple Heart and Movement Study, Heart Health Trends 2026, Tabelle 7. Die Werte sind Gruppendurchschnitte für den nächtlichen Puls. Der Tiefstwert in der Nacht liegt oft einige Schläge darunter. Fitte, gesunde Erwachsene können darunter liegen; Alkohol, Krankheit und kurzer Schlaf können darüber liegen.
 
 ## Was die Schlaf-Herzfrequenz stört
 

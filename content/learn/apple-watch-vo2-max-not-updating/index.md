@@ -7,6 +7,7 @@ date: 2026-12-29
 lastmod: 2026-12-29
 ogTitle: "Why Is My VO2 Max Not Updating on Apple Watch?"
 campaignCta: true
+ctaAfterIntro: true
 appStoreCampaign: "vo2-not-updating"
 sitemap:
   priority: 0.8
