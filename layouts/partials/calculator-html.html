@@ -1,0 +1,9 @@
+{{- $html := .Params.calculatorHTML | default "" -}}
+{{- $ct := partial "campaign-token.html" (dict "page" .) -}}
+{{- $url := partial "app-store-campaign-url.html" $ct | strings.TrimSpace | htmlUnescape | string -}}
+{{- $url = replace $url "&" "&amp;" -}}
+{{- $html = replace $html "https://apps.apple.com/app/luen/id6758587026" $url -}}
+{{- $html = replace $html "Download for iOS" (i18n "download_for_ios") -}}
+{{- $html = replace $html "Für iOS laden" (i18n "download_for_ios") -}}
+{{- $html = replace $html `class="cta-button"` (printf `class="cta-button" data-umami-event="app-store-click" data-umami-event-placement="calc_result" data-umami-event-lang="%s" data-umami-event-page="%s" data-umami-event-campaign="%s"` .Lang .RelPermalink $ct) -}}
+{{- $html | safeHTML -}}

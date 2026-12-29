@@ -4,7 +4,7 @@ seoTitle: "Warum ist mein VO2 Max auf der Apple Watch gesunken? 7 Gründe | Luen
 description: "Dein VO2 Max ist gesunken und du hast nichts verändert. Hier sind die 7 echten Gründe — von Cooldown-Spaziergängen bis Software-Updates — und was du tun kannst."
 subtitle: "Dein VO2 Max ist gesunken und du hast nichts verändert. Hier erfährst du, was wirklich dahintersteckt — und wann du dir Sorgen machen solltest."
 date: 2026-02-20
-lastmod: 2026-02-20
+lastmod: 2026-12-29
 ogTitle: "Warum ist mein VO2 Max auf der Apple Watch gesunken? 7 Gründe (und was du tun kannst)"
 sitemap:
   priority: 0.8
@@ -33,7 +33,7 @@ related:
     url: "/learn/does-sleep-affect-heart-rate/"
 ---
 
-Du schaust auf deine Apple Watch. Dein VO2 Max ist gesunken. Vielleicht um ein oder zwei Punkte über ein paar Wochen. Vielleicht ist er über Nacht abgestürzt. So oder so fühlt es sich falsch an — besonders wenn du regelmäßig trainiert hast. Du bildest dir das nicht ein, und du bist nicht allein. Das ist eine der häufigsten Frustrationen, die Apple-Watch-Nutzer berichten. Die gute Nachricht: Die meisten VO2-Max-Rückgänge haben eine klare, behebbare Erklärung. Der knifflige Teil ist herauszufinden, welche auf dich zutrifft.
+Wenn deine VO2 Max auf der Apple Watch gesunken ist, ist die häufigste Ursache ein Outdoor-Spaziergang, während die Herzfrequenz nach einem früheren Workout noch hoch war. Die Uhr sieht dann ein langsames Tempo bei hoher Herzfrequenz und wertet das als geringere Fitness. Software-Updates, eine neue Uhr, ein ungenaues Health-Profil, Hitze und Krankheit können den Wert ebenfalls verschieben. Die folgenden Abschnitte gehen die üblichen Gründe durch.
 
 Gehen wir sie durch.
 

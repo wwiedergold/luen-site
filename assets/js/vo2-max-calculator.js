@@ -52,7 +52,18 @@
         return table[Math.floor(table.length / 2)][0];
     }
 
+    var isDe = (document.documentElement.lang || 'en').slice(0, 2) === 'de';
+
     function getCategory(pct) {
+        if (isDe) {
+            if (pct >= 95) return { label: 'Hervorragend', bg: '#D4EDED', color: '#3D7A7A' };
+            if (pct >= 80) return { label: 'Ausgezeichnet', bg: '#D4EDED', color: '#3D7A7A' };
+            if (pct >= 60) return { label: 'Gut', bg: '#DFF0D8', color: '#3C763D' };
+            if (pct >= 40) return { label: 'Überdurchschnittlich', bg: '#DFF0D8', color: '#3C763D' };
+            if (pct >= 20) return { label: 'Durchschnitt', bg: '#FFF3CD', color: '#856404' };
+            if (pct >= 5)  return { label: 'Unterdurchschnittlich', bg: '#F0DEDE', color: '#8B4A4A' };
+            return { label: 'Schlecht', bg: '#F0DEDE', color: '#8B4A4A' };
+        }
         if (pct >= 95) return { label: 'Superior', bg: '#D4EDED', color: '#3D7A7A' };
         if (pct >= 80) return { label: 'Excellent', bg: '#D4EDED', color: '#3D7A7A' };
         if (pct >= 60) return { label: 'Good', bg: '#DFF0D8', color: '#3C763D' };
@@ -63,6 +74,16 @@
     }
 
     function getDescription(pct, sex) {
+        if (isDe) {
+            var groupDe = sex === 'female' ? 'Frauen' : 'Männer';
+            if (pct >= 95) return 'Deine VO2 Max liegt in den oberen 5 % der ' + groupDe + ' deines Alters. Diese Cardiofitness ist typisch für trainierte Ausdauersportler.';
+            if (pct >= 80) return 'Deine VO2 Max spricht für eine ausgezeichnete kardiovaskuläre Fitness. Du bist fitter als etwa ' + pct + ' % der ' + groupDe + ' deines Alters.';
+            if (pct >= 60) return 'Deine VO2 Max liegt über dem Durchschnitt. Du bist fitter als etwa ' + pct + ' % der ' + groupDe + ' deines Alters. Regelmäßiges Training kann sie weiter steigern.';
+            if (pct >= 40) return 'Deine VO2 Max liegt über dem Mittelwert für ' + groupDe + ' deines Alters. Hochintensive Intervalle können weitere Verbesserungen bringen.';
+            if (pct >= 20) return 'Deine VO2 Max liegt im Durchschnittsbereich für ' + groupDe + ' deines Alters. Regelmäßiges aerobes Training kann sie in 6–12 Wochen verbessern.';
+            if (pct >= 5)  return 'Deine VO2 Max ist unterdurchschnittlich für ' + groupDe + ' deines Alters. Eine konstante aerobe Routine 3–5 Mal pro Woche kann einen spürbaren Unterschied machen.';
+            return 'Deine VO2 Max ist niedriger als bei den meisten ' + groupDe + ' deines Alters. Erwäge ein strukturiertes Trainingsprogramm und sprich mit deinem Arzt.';
+        }
         var group = sex === 'female' ? 'women' : 'men';
         if (pct >= 95) return 'Your VO2 Max is in the top 5% of ' + group + ' your age. This level of cardio fitness is typical of trained endurance athletes.';
         if (pct >= 80) return 'Your VO2 Max indicates excellent cardiovascular fitness. You are fitter than roughly ' + pct + '% of ' + group + ' your age.';
@@ -74,9 +95,14 @@
     }
 
     function ordinal(n) {
+        if (isDe) return n + '.';
         var s = ['th','st','nd','rd'];
         var v = n % 100;
         return n + (s[(v - 20) % 10] || s[v] || s[0]);
+    }
+
+    function scrollBehavior() {
+        return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     }
 
     var sex = 'male';
@@ -107,7 +133,9 @@
         var newPct = interpolate(val, currentTable);
         var diff = val - currentVo2;
         var sign = diff > 0 ? '+' : '';
-        whatifResult.innerHTML = 'At <strong>' + val.toFixed(1) + '</strong> ml/kg/min (' + sign + diff.toFixed(1) + '), you would be in the <strong>' + ordinal(newPct) + '</strong> percentile.';
+        whatifResult.innerHTML = isDe
+            ? 'Bei <strong>' + val.toFixed(1) + '</strong> ml/kg/min (' + sign + diff.toFixed(1) + ') lägst du im <strong>' + ordinal(newPct) + '</strong> Perzentil.'
+            : 'At <strong>' + val.toFixed(1) + '</strong> ml/kg/min (' + sign + diff.toFixed(1) + '), you would be in the <strong>' + ordinal(newPct) + '</strong> percentile.';
     });
 
     document.getElementById('calc-submit').addEventListener('click', function() {
@@ -157,11 +185,20 @@
         slider.max = sliderMax;
         slider.value = vo2;
         whatifValue.textContent = vo2.toFixed(1) + ' ml/kg/min';
-        whatifResult.innerHTML = 'Drag the slider to explore how a change in VO2 Max would affect your percentile.';
+        whatifResult.innerHTML = isDe
+            ? 'Ziehe den Schieberegler, um zu sehen, wie eine Änderung der VO2 Max dein Perzentil beeinflussen würde.'
+            : 'Drag the slider to explore how a change in VO2 Max would affect your percentile.';
 
         var resultEl = document.getElementById('result');
         resultEl.classList.add('visible');
-        resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        resultEl.scrollIntoView({ behavior: scrollBehavior(), block: 'nearest' });
+
+        if (window.luenTrack) {
+            window.luenTrack('calculator_complete', {
+                calculator: 'vo2_percentile',
+                lang: document.documentElement.lang || 'en'
+            });
+        }
     });
 
     ['age-input', 'vo2-input'].forEach(function(id) {

@@ -1,9 +1,10 @@
 ---
-title: "Apple Watch Ruheherzfrequenz: Was deine Trends wirklich bedeuten"
-description: "Deine Apple Watch Ruheherzfrequenz ist gestiegen und du weißt nicht warum. Hier erfährst du, was steigende, fallende und springende Trends bedeuten — und wann du aufmerksam werden solltest."
-subtitle: "Deine Ruheherzfrequenz ist gestiegen. Oder gesunken. Oder sie springt herum. So liest du sie — und wann sie dir etwas Wichtiges sagt."
+title: "Apple Watch Ruhepuls: Normalwerte und Veränderungen"
+seoTitle: "Apple Watch Ruhepuls: Normalwerte und Veränderungen"
+description: "Was der Ruhepuls auf der Apple Watch bedeutet, wo du ihn findest und warum er steigt oder fällt. Vergleiche deinen Wert nach Alter und Geschlecht."
+subtitle: "Wo du den Wert findest, was typisch ist und wie du einen Anstieg, Abfall oder unruhigen Verlauf liest."
 date: 2026-02-21
-lastmod: 2026-02-21
+lastmod: 2026-12-29
 ogTitle: "Apple Watch Ruheherzfrequenz: Was deine Trends wirklich bedeuten"
 sitemap:
   priority: 0.8
@@ -30,7 +31,7 @@ related:
     url: "/learn/does-sleep-affect-heart-rate/"
 ---
 
-Deine Apple Watch zeigt dir jeden Tag eine Ruheherzfrequenz an. Aber die Zahl selbst ist weniger wichtig als die Richtung, in die sie sich bewegt. Eine [Ruheherzfrequenz von 65 bpm](/learn/normal-resting-heart-rate/) bedeutet etwas ganz anderes, je nachdem, ob sie letzten Monat bei 60 bpm oder bei 72 bpm lag. Der Trend erzählt die Geschichte. So liest du ihn.
+Der Ruhepuls (Ruheherzfrequenz) auf der Apple Watch ist die niedrigste Herzfrequenz, die sie misst, während du wach und ruhig bist. Für die meisten Erwachsenen gilt etwa 60–100 bpm als üblicher Bereich; viele fitte Erwachsene liegen bei 50–70 bpm. In der Health-App findest du den Wert unter Entdecken → Herz → Ruheherzfrequenz. Ein [Wert von 65 bpm](/learn/normal-resting-heart-rate/) bedeutet etwas anderes, wenn er letzten Monat bei 60 oder 72 lag. Mit dem [Ruhepuls-Rechner](/tools/resting-heart-rate-percentile-calculator/) vergleichst du deinen Wert nach Alter und Geschlecht.
 
 ## Was die Apple Watch tatsächlich misst
 

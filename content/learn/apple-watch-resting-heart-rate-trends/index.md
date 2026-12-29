@@ -1,10 +1,10 @@
 ---
-title: "Apple Watch Resting Heart Rate: What Your Trends Actually Mean"
-seoTitle: "Apple Watch Resting Heart Rate Trends Explained | Luen"
-description: "Your Apple Watch resting heart rate went up and you're not sure why. Here's what rising, falling, and spiking trends mean — and when to pay attention."
-subtitle: "Your resting heart rate went up. Or down. Or it's been bouncing around. Here's how to read it — and when it's telling you something important."
+title: "Apple Watch Resting Heart Rate: Normal Ranges and Changes"
+seoTitle: "Apple Watch Resting Heart Rate: Normal Ranges & Changes"
+description: "See what your Apple Watch resting heart rate means, where to find it, and why it rises or falls. Compare yours by age and sex with a free calculator."
+subtitle: "Where to find the number, what is typical, and how to read a rise, drop, or noisy trend."
 date: 2026-02-21
-lastmod: 2026-02-21
+lastmod: 2026-12-29
 ogTitle: "Apple Watch Resting Heart Rate: What Your Trends Actually Mean"
 sitemap:
   priority: 0.8
@@ -31,7 +31,7 @@ related:
     url: "/learn/does-sleep-affect-heart-rate/"
 ---
 
-Your Apple Watch shows you a resting heart rate number every day. But the number itself is less important than the direction it's moving. A [resting heart rate of 65 bpm](/learn/normal-resting-heart-rate/) means something very different depending on whether it was 60 bpm last month or 72 bpm last month. The trend tells the story. Here's how to read it.
+Your Apple Watch resting heart rate is the lowest heart rate it records while you are awake and still. For most adults, about 60–100 bpm is the conventional range, and many fit adults sit around 50–70 bpm. Open the Health app, tap Browse → Heart → Resting Heart Rate to see today's value and the trend. A [reading of 65 bpm](/learn/normal-resting-heart-rate/) means something different if last month it was 60 or 72. You can compare your number by age and sex with the [resting heart rate percentile calculator](/tools/resting-heart-rate-percentile-calculator/).
 
 ## What Apple Watch actually measures
 

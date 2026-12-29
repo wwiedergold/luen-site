@@ -3,7 +3,7 @@
 other = "Laden"
 
 [download_for_ios]
-other = "Für iOS laden"
+other = "Kostenlos laden"
 
 # Breadcrumb
 [home]
@@ -21,7 +21,16 @@ other = "Verwandte Artikel"
 other = "Verfolge deine VO2 Max und Ruheherzfrequenz mit Luen."
 
 [cta_description]
-other = "Sieh, wie deine täglichen Gewohnheiten mit deiner kardiovaskulären Fitness zusammenhängen. Kein Protokollieren. Keine Abonnements. Nur Klarheit."
+other = "Sieh, wie deine täglichen Gewohnheiten mit deiner kardiovaskulären Fitness zusammenhängen. Kostenlos im App Store. Kein Protokollieren. Keine Abonnements. Nur Klarheit."
+
+[cta_inline_label]
+other = "Luen laden"
+
+[cta_inline_title]
+other = "Sieh, wie sich diese Zahl im Zeitverlauf verändert."
+
+[cta_inline_desc]
+other = "Luen ist kostenlos im App Store. Die App liest VO2 Max und Ruhepuls von der Apple Watch und zeigt die Gewohnheiten drumherum. Ohne Protokollieren."
 
 [cta_campaign_title]
 other = "Verfolge VO2 Max und Herzfrequenz mit Luen."
@@ -170,7 +179,7 @@ other = "Klarheit, nicht Motivation."
 other = "Luen coacht dich nicht. Es gamifiziert deine Gesundheit nicht. Es nervt nicht. Es gibt dir etwas Beständigeres als Motivation: Klarheit."
 
 [cta_desc_2]
-other = "Einmalkauf. Keine Abonnements. Nie."
+other = "Kostenlos im App Store. Keine Abos. Keine Werbung."
 
 # Support section / page
 [support_heading]
@@ -256,19 +265,50 @@ other = "Luen ist eine iOS-App, die speziell für die Verfolgung der VO2 Max mit
 other = "Gibt es eine datenschutzfreundliche Gesundheits-App für das iPhone?"
 
 [jsonld_faq6_a]
-other = "Luen ist eine datenschutzorientierte Gesundheits-App, bei der die gesamte Datenverarbeitung auf deinem iPhone stattfindet. Es werden nie Daten an Server gesendet, kein Konto ist erforderlich, es gibt keine Analysen oder Tracking, und die App hat nur Lesezugriff auf Apple Health. Es ist ein Einmalkauf ohne Abonnement."
+other = "Luen ist eine datenschutzorientierte Gesundheits-App, bei der die gesamte Datenverarbeitung auf deinem iPhone stattfindet. Es werden nie Daten an Server gesendet, kein Konto ist erforderlich, es gibt in der App keine Analysen oder Tracking, und die App hat nur Lesezugriff auf Apple Health. Sie ist kostenlos und ohne Abonnement."
 
 [jsonld_faq7_q]
 other = "Was kostet Luen?"
 
 [jsonld_faq7_a]
-other = "Luen ist ein Einmalkauf im App Store. Es gibt keine Abonnements, keine monatlichen Gebühren, keine Premium-Stufen und keine In-App-Käufe."
+other = "Luen ist kostenlos im App Store. Es gibt keine Abonnements, keine monatlichen Gebühren, keine Premium-Stufen und keine In-App-Käufe."
 
 [jsonld_faq8_q]
 other = "Wie verbindet Luen tägliche Gewohnheiten mit kardiovaskulärer Fitness?"
 
 [jsonld_faq8_a]
 other = "Luen liest deine Apple-Watch-Daten und analysiert, wie vier tägliche Gewohnheiten – Bewegung, Schlaf, Tageslichtexposition und Stress – mit deiner VO2 Max und Ruheherzfrequenz im Zeitverlauf korrelieren. Es zeigt Muster aus deinen persönlichen Daten statt allgemeiner Ratschläge und hilft dir zu erkennen, welche Gewohnheiten den größten Einfluss auf deine kardiovaskuläre Fitness haben."
+
+# Home page: Tools
+[tools_label]
+other = "Rechner"
+
+[tools_title]
+other = "Prüfe deine Werte"
+
+[tool_rhr_title]
+other = "Ruhepuls-Rechner: Perzentil nach Alter"
+
+[tool_rhr_desc]
+other = "Gib Alter, Geschlecht und Ruhepuls ein und sieh, wie du im Vergleich zu Gleichaltrigen stehst."
+
+[tool_vo2_title]
+other = "VO2 Max Perzentil-Rechner"
+
+[tool_vo2_desc]
+other = "Gib deine VO2 Max ein und sieh dein Perzentil nach Alter und Geschlecht, basierend auf ACSM-Daten."
+
+[tool_checker_title]
+other = "Cardiofitness-Checker für die Apple Watch"
+
+[tool_checker_desc]
+other = "Sieh, ob die Apple Watch deine VO2 Max als Niedrig, Unterdurchschnittlich, Überdurchschnittlich oder Hoch einstufen würde."
+
+[guide_vo2_drop_title]
+other = "Warum ist mein VO2 Max auf der Apple Watch gesunken?"
+
+[guide_vo2_drop_desc]
+other = "Die häufigsten Gründe für einen Rückgang, von Cooldown-Spaziergängen bis zum Uhrenwechsel, und was du als Nächstes tun kannst."
 
 # Popular Guides (homepage)
 [guides_label]
@@ -284,16 +324,16 @@ other = "VO2 Max nach Alter: Perzentil-Tabellen"
 other = "Sieh, wo deine VO2 Max im Vergleich zu Gleichaltrigen steht – mit Perzentil-Tabellen für Männer und Frauen."
 
 [guide_rhr_sleep_title]
-other = "Ruheherzfrequenz im Schlaf: Normalbereiche"
+other = "Puls im Schlaf: Normalbereiche"
 
 [guide_rhr_sleep_desc]
 other = "Was nach Alter normal ist für die Schlaf-Herzfrequenz, was sie stört und wann Anlass zur Sorge besteht."
 
 [guide_cardio_title]
-other = "Was ist Kardio-Fitness?"
+other = "Was ist Cardiofitness?"
 
 [guide_cardio_desc]
-other = "Was Kardio-Fitness misst, warum sie für die Langlebigkeit wichtig ist und wie du deine auf der Apple Watch prüfst."
+other = "Was Cardiofitness misst, warum sie für die Langlebigkeit wichtig ist und wie du deine auf der Apple Watch prüfst."
 
 [guide_longevity_title]
 other = "VO2 Max und Langlebigkeit"
@@ -308,7 +348,7 @@ other = "Wie du deine VO2 Max verbesserst"
 other = "Trainingsmethoden, realistische Zeitrahmen und tägliche Gewohnheiten, die echte Kardio-Fitness-Verbesserungen bewirken."
 
 [guide_rhr_age_title]
-other = "Ruheherzfrequenz nach Alter"
+other = "Ruhepuls nach Alter"
 
 [guide_rhr_age_desc]
 other = "Normalbereiche für Männer, Frauen und Sportler, und die Gewohnheiten, die deine Zahl formen."

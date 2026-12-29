@@ -1,10 +1,10 @@
 ---
-title: "Ruheherzfrequenz im Schlaf"
-seoTitle: "Ruheherzfrequenz im Schlaf: Was ist normal nach Alter?"
-description: "Deine Schlaf-Herzfrequenz ist typischerweise 10–20 % niedriger als tagsüber. Sieh Normalbereiche nach Alter, was sie stört und wann Anlass zur Sorge besteht."
-subtitle: "Wie sich die Schlaf-Herzfrequenz von der Tages-Ruheherzfrequenz unterscheidet, was nach Alter normal ist, und was sie stört."
+title: "Puls im Schlaf: Was ist normal?"
+seoTitle: "Puls im Schlaf: normale Herzfrequenz nach Alter"
+description: "Welcher Puls im Schlaf normal ist: oft 40–60 bpm, meist 10–20 % unter dem Tageswert. Normalbereiche nach Alter und wann ein hoher Nachtpuls auffällt."
+subtitle: "Was ein normaler Puls im Schlaf ist, wie er sich vom Ruhepuls am Tag unterscheidet und was ihn stört."
 date: 2026-02-20
-lastmod: 2026-02-20
+lastmod: 2026-12-29
 ogTitle: "Ruheherzfrequenz im Schlaf: Was ist normal?"
 sitemap:
   priority: 0.8
@@ -29,7 +29,7 @@ related:
     url: "/tools/resting-heart-rate-percentile-calculator/"
 ---
 
-Deine Herzfrequenz im Schlaf liegt typischerweise 10–20 % unter deiner [Ruheherzfrequenz](/learn/normal-resting-heart-rate/) am Tag. Wenn deine Tages-Ruheherzfrequenz bei 65 bpm liegt, erwarte eine Schlaf-Herzfrequenz von etwa 50–58 bpm. Dieser Abfall ist normal und gesund. Er spiegelt wider, dass dein parasympathisches Nervensystem während der Ruhe übernimmt, dein Herz verlangsamt und deinem Körper ermöglicht, sich auf die Erholung zu konzentrieren.
+Ein normaler Puls im Schlaf liegt bei den meisten Erwachsenen etwa zwischen 40 und 60 bpm. Das ist typischerweise 10–20 % niedriger als der [Ruhepuls](/learn/normal-resting-heart-rate/) am Tag. Liegt dein Tageswert bei 65 bpm, sind nachts etwa 50–58 bpm zu erwarten. Der Abfall ist gesund: Im Schlaf übernimmt das parasympathische Nervensystem, das Herz wird langsamer und der Körper kann sich erholen.
 
 ## Schlaf- vs. Ruheherzfrequenz
 

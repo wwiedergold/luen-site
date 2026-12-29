@@ -1,10 +1,10 @@
 ---
 title: "VO2 Max by Age and Gender"
-seoTitle: "VO2 Max by Age and Gender — Percentile Charts for Men & Women | Luen"
-description: "See where your VO2 Max ranks. Percentile charts for men and women by age decade, what Apple Watch measures, and how to improve your score. Free calculator included."
-subtitle: "Reference charts for men and women, from your 20s through your 70s and beyond."
+seoTitle: "VO2 Max by Age: Percentile Chart for Men and Women"
+description: "VO2 Max by age and sex, with percentile ranges for men and women from the 20s through the 70s. Compare your Apple Watch number with a free calculator."
+subtitle: "Percentile ranges for men and women, from your 20s through your 70s and beyond."
 date: 2026-02-09
-lastmod: 2026-02-15
+lastmod: 2026-12-29
 ogTitle: "VO2 Max by Age and Gender: Where Do You Stand?"
 sitemap:
   priority: 0.8
@@ -33,7 +33,7 @@ related:
     url: "/tools/vo2-max-percentile-calculator/"
 ---
 
-A good VO2 Max depends on your age and sex. For a 40-year-old male, anything above 39 ml/kg/min is above average. For a 40-year-old female, above 29 ml/kg/min puts you ahead of the midpoint. The tables below give you the full picture: VO2 Max percentile ranges by age group for both men and women, based on data from the American College of Sports Medicine. Use our [VO2 Max percentile calculator](/tools/vo2-max-percentile-calculator/) to see exactly where you stand. See what Apple Watch would classify your VO2 Max as with our [Cardio Fitness Level Checker](/learn/cardio-fitness-level-checker/).
+A good VO2 Max depends on age and sex. For a 40-year-old man, above about 39 ml/kg/min is above average. For a 40-year-old woman, above about 29 ml/kg/min is ahead of the midpoint. The tables below list VO2 Max ranges by age group for men and women, based on ACSM data. For an exact percentile, use the [VO2 Max percentile calculator](/tools/vo2-max-percentile-calculator/). To see Apple Watch's Low to High label, use the [Cardio Fitness Level Checker](/learn/cardio-fitness-level-checker/).
 
 VO2 Max measures the maximum amount of oxygen your body can use during intense exercise, expressed in milliliters per kilogram of body weight per minute (ml/kg/min). It is one of the strongest markers of [cardiovascular fitness](/why) and is closely linked to all-cause mortality. Higher is better, and it declines naturally with age, roughly 1% per year after 30. But that decline is not fixed. Training can slow it, stop it, or reverse it.
 

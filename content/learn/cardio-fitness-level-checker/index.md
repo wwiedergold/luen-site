@@ -1,10 +1,10 @@
 ---
-title: "Cardio Fitness Level Checker"
-seoTitle: "Cardio Fitness Level Checker — What Does Your Apple Watch Score Mean? | Luen"
-description: "Enter your VO2 Max, age, and sex to see your Apple Watch cardio fitness level — Low, Below Average, Above Average, or High — and what to do next."
-subtitle: "Enter your VO2 Max, age, and sex to see your Apple Watch cardio fitness classification — Low, Below Average, Above Average, or High — and what it means for your health."
+title: "Apple Watch Cardio Fitness Checker"
+seoTitle: "Apple Watch Cardio Fitness Checker: Low to High by Age"
+description: "Enter VO2 Max, age, and sex to see if Apple Watch would rate your cardio fitness Low, Below Average, Above Average, or High."
+subtitle: "See your likely Apple Watch cardio fitness level by age and sex, and what Low to High means."
 date: 2026-02-20
-lastmod: 2026-02-20
+lastmod: 2026-12-29
 ogTitle: "Cardio Fitness Level Checker — What Does Your Apple Watch Score Mean?"
 type: tools
 jsonLd: true

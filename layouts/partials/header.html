@@ -4,9 +4,9 @@
             <a href="{{ site.Home.RelPermalink }}" class="logo">luen</a>
             <nav>
                 {{- range site.Menus.main }}
-                <a href="{{ .URL }}">{{ .Name }}</a>
+                <a href="{{ .URL }}"{{ if .Params.hideMobile }} class="nav-hide-mobile"{{ end }}>{{ .Name }}</a>
                 {{- end }}
-                <a href="{{ site.Params.appStoreURL }}" class="nav-cta">{{ i18n "download" }}</a>
+                {{ partial "appstore-link.html" (dict "page" . "class" "nav-cta" "placement" "header" "label" (i18n "download") "icon" false) }}
                 {{- $translations := .Translations }}
                 {{- if $translations }}
                 <span class="lang-switch">

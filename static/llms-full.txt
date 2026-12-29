@@ -1,6 +1,6 @@
 # Luen — Complete Reference
 
-> Luen is an iOS health and fitness app that tracks VO2 Max and Resting Heart Rate using Apple Watch data. It connects cardiovascular fitness metrics to four daily habits — exercise, sleep, daylight, and stress — with zero manual input. All processing happens on-device. One-time purchase, no subscription.
+> Luen is an iOS health and fitness app that tracks VO2 Max and Resting Heart Rate using Apple Watch data. It connects cardiovascular fitness metrics to four daily habits — exercise, sleep, daylight, and stress — with zero manual input. All processing happens on-device. Free on the App Store, no subscription.
 
 ---
 
@@ -9,7 +9,7 @@
 - Name: Luen
 - Category: Health & Fitness iOS App
 - Platform: iPhone with Apple Watch required
-- Pricing: One-time purchase (no subscription, no in-app purchases)
+- Pricing: Free (no subscription, no ads, no in-app purchases)
 - Privacy: 100% on-device processing. No data leaves the device. No account required. No cloud sync.
 - Developer: Willi Wiedergold
 - Website: https://luen.app
@@ -56,7 +56,7 @@ Luen is a good fit for:
 - Users who are tired of gamified health apps with streaks, badges, and nagging notifications
 - Anyone interested in cardiovascular fitness, longevity, or how daily habits affect long-term health
 - People who want a health tracker that requires zero manual input or logging
-- Users who prefer a one-time purchase over ongoing subscriptions
+- Users who want a free app without ongoing subscriptions
 
 Luen is NOT designed for:
 - Users without an Apple Watch (Apple Watch is required for data collection)
@@ -78,7 +78,7 @@ Luen is NOT designed for:
 
 **No cloud sync or servers.** All data processing happens on your iPhone. Your health data never leaves your device. Luen has no backend servers, no analytics, and no tracking.
 
-**No subscription.** Luen is a one-time purchase. There are no monthly fees, no premium tiers, and no in-app purchases.
+**No subscription.** Luen is free. There are no monthly fees, no premium tiers, and no in-app purchases.
 
 **Read-only access.** Luen only reads data from Apple Health. It never writes to or modifies your health records.
 
@@ -198,7 +198,7 @@ Yes. All analysis happens on your iPhone. Your data never leaves your device. No
 Luen works on iPhone with an Apple Watch. It reads health data from Apple Health, which is populated by Apple Watch sensors.
 
 **How much does Luen cost?**
-Luen is a one-time purchase. There are no subscriptions, no premium tiers, and no in-app purchases.
+Luen is free. There are no subscriptions, no premium tiers, and no in-app purchases.
 
 **Does Luen work without an Apple Watch?**
 No. Luen requires an Apple Watch because the health metrics (VO2 Max, Resting Heart Rate, HRV, sleep, workouts, etc.) are collected by Apple Watch sensors and stored in Apple Health.

@@ -31,10 +31,10 @@ disableHugoGeneratorInject = true
   author = "Willi Wiedergold"
   appStoreURL = "https://apps.apple.com/app/luen/id6758587026"
   appID = "6758587026"
-  ogImage = "/og-image.png"
-  # App Store Connect provider token for campaign links on new pages only.
-  # Fill from Analytics → Campaigns. Leave empty until that token is available.
+  # Provider token from App Store Connect → Analytics → Campaigns.
+  # Leave empty until the owner pastes the real token; links still include ct.
   appStoreProviderToken = ""
+  ogImage = "/og-image.png"
 
 # Languages
 [languages]
@@ -48,14 +48,22 @@ disableHugoGeneratorInject = true
       name = "Features"
       url = "/#features"
       weight = 1
+      [languages.en.menus.main.params]
+        hideMobile = true
     [[languages.en.menus.main]]
       name = "Why"
       url = "/why/"
       weight = 2
+      [languages.en.menus.main.params]
+        hideMobile = true
+    [[languages.en.menus.main]]
+      name = "Tools"
+      url = "/tools/"
+      weight = 3
     [[languages.en.menus.main]]
       name = "Learn"
       url = "/learn/"
-      weight = 3
+      weight = 4
 
     [[languages.en.menus.footer]]
       name = "Why"
@@ -67,7 +75,7 @@ disableHugoGeneratorInject = true
       weight = 2
     [[languages.en.menus.footer]]
       name = "Tools"
-      url = "/tools/resting-heart-rate-percentile-calculator/"
+      url = "/tools/"
       weight = 3
     [[languages.en.menus.footer]]
       name = "Contact"
@@ -99,14 +107,22 @@ disableHugoGeneratorInject = true
       name = "Funktionen"
       url = "/de/#features"
       weight = 1
+      [languages.de.menus.main.params]
+        hideMobile = true
     [[languages.de.menus.main]]
       name = "Warum"
       url = "/de/why/"
       weight = 2
+      [languages.de.menus.main.params]
+        hideMobile = true
+    [[languages.de.menus.main]]
+      name = "Rechner"
+      url = "/de/tools/"
+      weight = 3
     [[languages.de.menus.main]]
       name = "Lernen"
       url = "/de/learn/"
-      weight = 3
+      weight = 4
 
     [[languages.de.menus.footer]]
       name = "Warum"
@@ -117,8 +133,8 @@ disableHugoGeneratorInject = true
       url = "/de/learn/"
       weight = 2
     [[languages.de.menus.footer]]
-      name = "Tools"
-      url = "/de/tools/resting-heart-rate-percentile-calculator/"
+      name = "Rechner"
+      url = "/de/tools/"
       weight = 3
     [[languages.de.menus.footer]]
       name = "Kontakt"

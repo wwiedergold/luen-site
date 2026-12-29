@@ -1,10 +1,10 @@
 ---
 title: "What Is Cardio Fitness?"
-seoTitle: "What Is Cardio Fitness on Apple Watch? Levels Explained | Luen"
-description: "What does \"cardio fitness\" mean on your iPhone and Apple Watch? Here's what the levels mean, how they're calculated, and what to do if yours is low."
+seoTitle: "What Is Cardio Fitness on Apple Watch? Low to High Explained"
+description: "Cardio fitness on Apple Watch is your VO2 Max. See what Low, Below Average, Above Average, and High mean, and how the Watch estimates the number."
 subtitle: "What it measures, why it matters for longevity, and how to check your level on Apple Watch."
 date: 2026-02-20
-lastmod: 2026-02-20
+lastmod: 2026-12-29
 ogTitle: "What Is Cardio Fitness? A Simple Explanation"
 sitemap:
   priority: 0.8
@@ -27,7 +27,7 @@ related:
     url: "/learn/vo2-max-and-longevity/"
 ---
 
-Cardio fitness is your body's ability to deliver and use oxygen during sustained physical activity. It is measured by VO2 Max, the maximum volume of oxygen you can consume per minute relative to your body weight (ml/kg/min). A higher cardio fitness level means your heart, lungs, and muscles work more efficiently together. It is one of the most important markers of overall health.
+Cardio fitness is your body's ability to deliver and use oxygen during sustained activity. Apple Watch reports it as VO2 Max, in ml/kg/min, and labels the result Low, Below Average, Above Average, or High for your age and sex. A higher level means your heart, lungs, and muscles work together more efficiently. If your Watch says the level is low, start with [what Low and Below Average mean](/learn/apple-watch-cardio-fitness-below-average/) and check your number in the [Cardio Fitness Level Checker](/learn/cardio-fitness-level-checker/).
 
 ## Cardio Fitness vs VO2 Max
 

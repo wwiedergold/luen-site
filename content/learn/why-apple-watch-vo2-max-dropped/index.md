@@ -4,7 +4,7 @@ seoTitle: "Why Did My Apple Watch VO2 Max Drop? 7 Reasons | Luen"
 description: "Your Apple Watch VO2 Max dropped and you didn't change anything. Here are the 7 real reasons — from cooldown walks to software updates — and what to do."
 subtitle: "Your VO2 Max dropped and you didn't change anything. Here's what's actually going on — and when you should care."
 date: 2026-02-20
-lastmod: 2026-02-20
+lastmod: 2026-12-29
 ogTitle: "Why Did My Apple Watch VO2 Max Drop? 7 Reasons (and What to Do)"
 sitemap:
   priority: 0.8
@@ -33,7 +33,7 @@ related:
     url: "/learn/does-sleep-affect-heart-rate/"
 ---
 
-You check your Apple Watch. Your VO2 Max is down. Maybe it dropped a point or two over a few weeks. Maybe it fell off a cliff overnight. Either way, it feels wrong — especially if you've been exercising consistently. You're not imagining things, and you're not alone. This is one of the most common frustrations Apple Watch users report. The good news: most VO2 Max drops have a clear, fixable explanation. The tricky part is figuring out which one applies to you.
+If your Apple Watch VO2 Max dropped, the most common cause is an outdoor walk recorded while your heart rate was still high from an earlier workout. The Watch then sees a slow pace with a high heart rate and treats that as lower fitness. Software updates, a new Watch, an inaccurate Health profile, heat, and illness can also move the number. Most drops have a specific explanation; the sections below go through the usual ones.
 
 Let's go through them.
 

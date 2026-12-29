@@ -1,13 +1,13 @@
 # Luen
 
-> Luen is an iOS health app that tracks VO2 Max and Resting Heart Rate using Apple Watch data. It connects cardiovascular fitness metrics to four daily habits — exercise, sleep, daylight, and stress — with zero manual input. All processing happens on-device. One-time purchase, no subscription.
+> Luen is an iOS health app that tracks VO2 Max and Resting Heart Rate using Apple Watch data. It connects cardiovascular fitness metrics to four daily habits — exercise, sleep, daylight, and stress — with zero manual input. All processing happens on-device. Free on the App Store, no subscription.
 
 ## Key Facts
 
 - Name: Luen
 - Category: Health & Fitness iOS App
 - Platform: iPhone with Apple Watch
-- Price: One-time purchase (no subscription)
+- Price: Free (no subscription, no ads, no in-app purchases)
 - Privacy: 100% on-device processing, no data leaves the device, no account required
 - Developer: Willi Wiedergold
 - Website: https://luen.app
@@ -53,7 +53,7 @@ Luen is designed for people who want to understand their cardiovascular fitness 
 - Data never leaves the device (no cloud sync, no servers)
 - Read-only access to Apple Health (never writes or modifies)
 - Shows correlations between habits and fitness outcomes from the user's own data
-- One-time purchase — no subscriptions ever
+- Free on the App Store — no subscriptions ever
 
 ## Educational Resources
 

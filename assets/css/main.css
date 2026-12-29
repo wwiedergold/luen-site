@@ -287,8 +287,22 @@ footer a:hover {
 }
 
 /* Mobile adjustments */
-@media (max-width: 600px) {
-    nav { gap: 16px; }
-    .nav-cta { padding: 8px 16px; font-size: 13px; }
-    .lang-switch { display: none; }
+@media (max-width: 720px) {
+    header { padding: 12px 0; }
+    .container { padding: 0 16px; }
+    .logo { font-size: 22px; }
+    nav { gap: 10px; }
+    nav a { font-size: 13px; }
+    .nav-hide-mobile { display: none; }
+    .nav-cta { padding: 8px 12px; font-size: 12px; }
+    .lang-switch { display: inline-flex; align-items: center; font-size: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }

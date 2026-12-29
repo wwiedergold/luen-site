@@ -1,0 +1,14 @@
+{{- $page := .page -}}
+{{- if $page.Params.appStoreCampaign -}}
+{{- $page.Params.appStoreCampaign -}}
+{{- else -}}
+{{- $group := "home" -}}
+{{- if $page.Params.calculatorJS -}}
+  {{- $group = "calc" -}}
+{{- else if eq $page.Section "tools" -}}
+  {{- $group = "calc" -}}
+{{- else if eq $page.Section "learn" -}}
+  {{- $group = "learn" -}}
+{{- end -}}
+{{- printf "web_%s_%s" $page.Lang $group -}}
+{{- end -}}

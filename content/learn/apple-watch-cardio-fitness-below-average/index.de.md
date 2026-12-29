@@ -1,10 +1,11 @@
 ---
-title: "Kardio-Fitness unterdurchschnittlich auf der Apple Watch"
-description: "Die Apple Watch zeigt unterdurchschnittliche Kardio-Fitness? Häufige Gründe, warum dein Wert falsch sein könnte, was er bedeutet wenn er stimmt, und wie du dich verbesserst."
-subtitle: "Warum dein Wert falsch sein könnte, was er bedeutet wenn er stimmt, und genau wie du ihn verbesserst."
+title: "Niedrige Cardiofitness auf der Apple Watch"
+seoTitle: "Niedrige Cardiofitness auf der Apple Watch: Bedeutung"
+description: "Apple Watch zeigt niedrige oder unterdurchschnittliche Cardiofitness? Was die Stufen bedeuten, wann der Wert ungenau ist und wie du ihn verbesserst."
+subtitle: "Was Niedrig und Unterdurchschnittlich bedeuten, warum ein Wert danebenliegen kann und was du als Nächstes tun kannst."
 date: 2026-02-20
-lastmod: 2026-02-20
-ogTitle: "Apple Watch sagt Kardio-Fitness ist unterdurchschnittlich. Was nun?"
+lastmod: 2026-12-29
+ogTitle: "Niedrige Cardiofitness auf der Apple Watch: Bedeutung"
 sitemap:
   priority: 0.8
   changefreq: monthly
@@ -28,9 +29,7 @@ related:
     url: "/tools/vo2-max-percentile-calculator/"
 ---
 
-Du öffnest die Health-App auf deinem iPhone, und da steht es: **Kardio-Fitness – Unterdurchschnittlich**. Vielleicht hast du sogar eine Benachrichtigung bekommen. Das kann beunruhigend sein, besonders wenn du dich für jemanden hältst, der regelmäßig trainiert.
-
-Bevor du in Panik gerätst: Es gibt mehrere Gründe, warum dieser Wert nicht stimmen könnte. Und selbst wenn er stimmt, ist es kein Grund zur Sorge – sondern ein klarer Ausgangspunkt für Verbesserung. Nutze unseren [Kardio-Fitness-Level Checker](/learn/cardio-fitness-level-checker/), um genau zu sehen, wo du stehst.
+Wenn die Apple Watch deine [Cardiofitness](/learn/what-is-cardio-fitness/) als **Niedrig** oder **Unterdurchschnittlich** anzeigt, liegt deine geschätzte VO2 Max etwa in den unteren 20 % oder im Bereich von 20–40 % für dein Alter und Geschlecht. Das kommt häufig vor und ist nicht immer ein genaues Bild deiner Fitness: Die Uhr schätzt die VO2 Max nur bei Gehen, Laufen und Wandern im Freien. Mit dem [Cardiofitness-Checker](/learn/cardio-fitness-level-checker/) siehst du, wo dein Wert liegt. Die folgenden Abschnitte helfen dir zu prüfen, ob die Messung zuverlässig ist.
 
 ## Was unterdurchschnittlich wirklich bedeutet
 
