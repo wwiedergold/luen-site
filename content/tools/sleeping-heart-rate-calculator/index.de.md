@@ -23,8 +23,8 @@ calculatorHTML: |
       <div class="calc-field">
           <label class="calc-label">Art des Werts</label>
           <div class="toggle-group" id="reading-toggle" role="radiogroup" aria-label="Art des Werts">
-              <button type="button" class="toggle-btn active" data-value="average" role="radio" aria-checked="true">Nachtschnitt</button>
-              <button type="button" class="toggle-btn" data-value="lowest" role="radio" aria-checked="false">Tiefstwert nachts</button>
+              <button type="button" class="toggle-btn active" data-value="average" role="radio" aria-checked="true">Nachtdurchschnitt</button>
+              <button type="button" class="toggle-btn" data-value="lowest" role="radio" aria-checked="false">Tiefster Nachtwert</button>
           </div>
       </div>
       <div class="calc-field">
@@ -62,7 +62,7 @@ calculatorHTML: |
               </div>
               <div class="result-detail">
                   <div class="result-detail-value" id="result-median">--</div>
-                  <div class="result-detail-label">Studienschnitt</div>
+                  <div class="result-detail-label">Studiendurchschnitt</div>
               </div>
           </div>
           <div class="result-cta">
@@ -76,9 +76,9 @@ calculatorHTML: |
   </div>
 faq:
   - question: "Was ist eine normale Schlafherzfrequenz?"
-    answer: "In der Apple Heart and Movement Study lag die durchschnittliche Schlafherzfrequenz auf der Apple Watch je nach Alter und Geschlecht meist in den hohen 50ern bis mittleren 60ern. Frauen lagen im Schnitt einige Schläge höher als Männer. Der nächtliche Tiefstwert ist oft niedriger als der Nachtschnitt. Deine eigene Basis über mehrere Nächte zählt mehr als ein einzelner bpm-Wert."
+    answer: "In der Apple Heart and Movement Study lag die durchschnittliche Schlafherzfrequenz auf der Apple Watch je nach Alter und Geschlecht meist in den hohen 50ern bis mittleren 60ern. Frauen lagen im Schnitt einige Schläge höher als Männer. Der nächtliche Tiefstwert ist oft niedriger als der Nachtdurchschnitt. Deine eigene Basis über mehrere Nächte zählt mehr als ein einzelner bpm-Wert."
   - question: "Ist 48 bpm im Schlaf normal?"
-    answer: "48 bpm kann ein nächtlicher Tiefstwert bei fitten Erwachsenen sein und liegt unter den Studiendurchschnitten für den Nachtschnitt. Entscheidend ist, ob du den Tiefstwert oder den Durchschnitt meinst, und ob der Wert zu deiner üblichen Basis passt. Beschwerden wie Schwindel gehören ärztlich abgeklärt."
+    answer: "48 bpm kann ein nächtlicher Tiefstwert bei fitten Erwachsenen sein und liegt unter den Studiendurchschnitten für den Nachtdurchschnitt. Entscheidend ist, ob du den Tiefstwert oder den Durchschnitt meinst, und ob der Wert zu deiner üblichen Basis passt. Beschwerden wie Schwindel gehören ärztlich abgeklärt."
   - question: "Wo finde ich die Schlafherzfrequenz auf der Apple Watch?"
     answer: "Die Apple Watch erfasst die Herzfrequenz im Schlaf, wenn die Schlaferfassung aktiv ist. Auf dem iPhone öffnest du die Health-App und schaust unter Herz oder Schlaf nach der nächtlichen Herzfrequenz. Die Ruheherzfrequenz ist eine andere Kennzahl: Sie wird im Wachzustand in Ruhe gemessen."
   - question: "Ist dieser Rechner eine medizinische Diagnose?"
@@ -100,7 +100,7 @@ related:
 
 Dieses Tool vergleicht deine nächtliche Herzfrequenz mit dem **mittleren Schlafherzfrequenz-Wert** aus der Apple Heart and Movement Study (Update 2026). Die Auswertung nutzte 57.582 Apple-Watch-Nutzer mit mindestens sieben Nächten Schlaf-App-Daten zwischen Januar 2021 und Februar 2025.
 
-Apple hat keine vollständige Perzentiltabelle für die Schlafherzfrequenz veröffentlicht. Das Perzentil auf dieser Seite ist eine **Schätzung**: Es startet bei veröffentlichten nächtlichen EKG-Perzentilen gesunder Erwachsener zwischen 50 und 65 Jahren und verschiebt diese Anker um den Apple-Watch-Studienschnitt für dein Alter und Geschlecht. Nimm das Perzentil als Orientierung, nicht als Laborwert.
+Apple hat keine vollständige Perzentiltabelle für die Schlafherzfrequenz veröffentlicht. Das Perzentil auf dieser Seite ist eine **Schätzung**: Es startet bei veröffentlichten nächtlichen EKG-Perzentilen gesunder Erwachsener zwischen 50 und 65 Jahren und verschiebt diese Anker um den Apple-Watch-Studiendurchschnitt für dein Alter und Geschlecht. Nimm das Perzentil als Orientierung, nicht als Laborwert.
 
 Eine niedrigere Nachtherzfrequenz ergibt hier in der Regel ein höheres Perzentil, dieselbe Richtung wie beim [Ruheherzfrequenz-Perzentil-Rechner](/tools/resting-heart-rate-percentile-calculator/). Schlafherzfrequenz und Ruheherzfrequenz am Tag sind nicht dieselbe Zahl. Den Unterschied erklärt [Ruheherzfrequenz im Schlaf](/learn/resting-heart-rate-while-sleeping/).
 
@@ -132,17 +132,17 @@ Das sind mittlere Schlafherzfrequenzen, keine Idealwerte.
 
 Quelle: Apple Heart and Movement Study, Heart Health Trends 2026, Tabelle 7. Die Werte sind Gruppendurchschnitte. Fitte, gesunde Erwachsene können einige Schläge darunter liegen; Alkohol, Krankheit und kurzer Schlaf einige Schläge darüber.
 
-## Nachtschnitt vs. Tiefstwert
+## Nachtdurchschnitt und Tiefstwert
 
 Oft werden zwei verschiedene Nachtwerte vermischt:
 
-- **Nachtschnitt** — näher an den Studienmitteln oben, oft hohe 50er bis mittlere 60er
+- **Nachtdurchschnitt** — näher an den Studienmitteln oben, oft hohe 50er bis mittlere 60er
 - **Nächtlicher Tiefstwert** — oft niedriger, bei fitten Erwachsenen manchmal in den 40ern
 
-Gib die Art von Wert ein, die du wirklich hast. Wer einen Tiefstwert mit einem Nachtschnitt vergleicht, lässt das Perzentil besser aussehen, als es ist.
+Gib die Art von Wert ein, die du wirklich hast. Wer einen Tiefstwert mit einem Nachtdurchschnitt vergleicht, lässt das Perzentil besser aussehen, als es ist.
 
 ## Was die Schlafherzfrequenz bewegt
 
 Alkohol, späte Mahlzeiten, Hitze, Krankheit, Stress und harte Trainingstage heben die nächtliche Herzfrequenz häufig an. Eine einzelne hohe Nacht sagt wenig aus. Ein Anstieg über eine Woche, besonders mit Beschwerden, verdient mehr Aufmerksamkeit. Schlaf hängt auch mit der [Ruheherzfrequenz](/learn/does-sleep-affect-heart-rate/) und der Erholung zusammen.
 
-Dieser Rechner ersetzt Apple Health nicht. Er hilft nur, eine Zahl einzuordnen. Für Trends über mehrere Nächte nutzt du die Watch-Daten selbst.
+Dieser Rechner ersetzt Apple Health nicht. Er hilft nur, eine Zahl einzuordnen. Für Trends über mehrere Nächte nutzt du die Daten der Uhr selbst.

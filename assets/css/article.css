@@ -6,7 +6,8 @@
 }
 .breadcrumb a {
     color: var(--color-text-muted);
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 2px;
     transition: color 0.2s;
 }
 .breadcrumb a:hover { color: var(--color-text-secondary); }
@@ -64,7 +65,8 @@
 }
 .article-body a {
     color: var(--color-accent);
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 .article-body a:hover { text-decoration: underline; }
 .article-body ul, .article-body ol {
@@ -212,7 +214,8 @@
 .related a {
     display: block;
     color: var(--color-accent);
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 2px;
     font-size: 15px;
     font-weight: 500;
     margin-bottom: 8px;

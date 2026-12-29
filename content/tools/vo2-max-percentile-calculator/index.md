@@ -20,12 +20,12 @@ calculatorHTML: |
       </div>
       <div class="calc-field">
           <label class="calc-label" for="age-input">Age</label>
-          <input type="number" id="age-input" class="calc-input" placeholder="e.g. 35" min="20" max="99" inputmode="numeric">
+          <input type="number" id="age-input" class="calc-input" placeholder="e.g. 35" min="20" max="99" step="any" inputmode="decimal">
       </div>
       <div class="calc-field">
           <label class="calc-label" for="vo2-input">VO2 Max (ml/kg/min)</label>
           <input type="number" id="vo2-input" class="calc-input" placeholder="e.g. 42" min="10" max="90" step="0.1" inputmode="decimal">
-          <p class="calc-hint">Apple Watch: Health app > Browse > Heart > Cardio Fitness. Garmin: Garmin Connect > Performance Stats. You can also enter a result from a lab test.</p>
+          <p class="calc-hint">Apple Watch: Health app > Browse > Heart > Cardio Fitness. Garmin: Garmin Connect > Performance Stats. You can also enter a result from a lab test. Age is rounded to the nearest year; VO2 Max is rounded to one decimal place.</p>
       </div>
       <button type="button" class="calc-submit" id="calc-submit">See Your Percentile</button>
   </div>

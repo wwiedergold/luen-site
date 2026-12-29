@@ -56,15 +56,15 @@
 
     function getCategory(pct) {
         if (isDe) {
-            if (pct >= 90) return { label: 'Sportler', bg: '#D4EDED', color: '#3D7A7A' };
-            if (pct >= 70) return { label: 'Ausgezeichnet', bg: '#D4EDED', color: '#3D7A7A' };
+            if (pct >= 90) return { label: 'Sportler', bg: '#D4EDED', color: '#2F6F6F' };
+            if (pct >= 70) return { label: 'Ausgezeichnet', bg: '#D4EDED', color: '#2F6F6F' };
             if (pct >= 50) return { label: 'Gut', bg: '#DFF0D8', color: '#3C763D' };
             if (pct >= 30) return { label: 'Durchschnitt', bg: '#FFF3CD', color: '#856404' };
             if (pct >= 10) return { label: 'Unterdurchschnittlich', bg: '#F0DEDE', color: '#8B4A4A' };
             return { label: 'Niedrig', bg: '#F0DEDE', color: '#8B4A4A' };
         }
-        if (pct >= 90) return { label: 'Athlete', bg: '#D4EDED', color: '#3D7A7A' };
-        if (pct >= 70) return { label: 'Excellent', bg: '#D4EDED', color: '#3D7A7A' };
+        if (pct >= 90) return { label: 'Athlete', bg: '#D4EDED', color: '#2F6F6F' };
+        if (pct >= 70) return { label: 'Excellent', bg: '#D4EDED', color: '#2F6F6F' };
         if (pct >= 50) return { label: 'Good', bg: '#DFF0D8', color: '#3C763D' };
         if (pct >= 30) return { label: 'Average', bg: '#FFF3CD', color: '#856404' };
         if (pct >= 10) return { label: 'Below Average', bg: '#F0DEDE', color: '#8B4A4A' };
@@ -115,15 +115,42 @@
         });
     });
 
+    function parseRounded(id) {
+        var raw = document.getElementById(id).value;
+        if (raw === '' || raw === null) return NaN;
+        var num = Number(raw);
+        if (!isFinite(num)) return NaN;
+        return Math.round(num);
+    }
+
+    function currentInputsValid() {
+        var age = parseRounded('age-input');
+        var rhr = parseRounded('rhr-input');
+        return age >= 18 && age <= 99 && rhr >= 30 && rhr <= 120;
+    }
+
+    function clearResult() {
+        var resultEl = document.getElementById('result');
+        resultEl.classList.remove('visible');
+        document.getElementById('result-percentile').textContent = '--';
+        document.getElementById('result-rhr').textContent = '--';
+        document.getElementById('result-median').textContent = '--';
+        document.getElementById('result-description').textContent = '';
+        document.getElementById('result-category').textContent = '--';
+        document.getElementById('result-bar-fill').style.width = '0%';
+    }
+
     document.getElementById('calc-submit').addEventListener('click', function() {
-        var age = parseInt(document.getElementById('age-input').value, 10);
-        var rhr = parseInt(document.getElementById('rhr-input').value, 10);
+        var age = parseRounded('age-input');
+        var rhr = parseRounded('rhr-input');
 
         if (!age || age < 18 || age > 99) {
+            clearResult();
             document.getElementById('age-input').focus();
             return;
         }
         if (!rhr || rhr < 30 || rhr > 120) {
+            clearResult();
             document.getElementById('rhr-input').focus();
             return;
         }
@@ -166,9 +193,15 @@
     });
 
     ['age-input', 'rhr-input'].forEach(function(id) {
-        document.getElementById(id).addEventListener('keydown', function(e) {
+        var el = document.getElementById(id);
+        el.addEventListener('keydown', function(e) {
             if (e.key === 'Enter') {
                 document.getElementById('calc-submit').click();
+            }
+        });
+        el.addEventListener('input', function() {
+            if (document.getElementById('result').classList.contains('visible') && !currentInputsValid()) {
+                clearResult();
             }
         });
     });

@@ -31,7 +31,7 @@ articles:
     description: "Wie Kardiofitness aus Gehen, Laufen und Wandern im Freien entsteht — Sensoren, Profildaten und was die Zahl nicht ist."
     url: "/learn/how-apple-watch-estimates-vo2-max/"
   - title: "Apple Watch VO2 Max aktualisiert sich nicht"
-    description: "Warum die Kardiofitness stehen bleiben kann und welche Outdoor-Checks meist eine neue Schätzung bringen."
+    description: "Warum die Kardiofitness stehen bleiben kann und welche Prüfungen im Freien meist eine neue Schätzung bringen."
     url: "/learn/apple-watch-vo2-max-not-updating/"
   - title: "Schlafherzfrequenz-Rechner"
     description: "Gib deine nächtliche Herzfrequenz, Alter und Geschlecht ein und vergleiche sie mit Apple-Watch-Studiendurchschnitten."

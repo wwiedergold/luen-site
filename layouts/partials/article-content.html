@@ -1,6 +1,12 @@
 {{- $html := string .Content -}}
 {{- $chunks := split $html "<h2" -}}
-{{- if ge (len $chunks) 2 -}}
+{{- if .Params.ctaAfterIntro -}}
+  {{- index $chunks 0 | safeHTML -}}
+  {{- partial "cta-inline.html" . -}}
+  {{- range after 1 $chunks }}
+    {{- printf "<h2%s" . | safeHTML -}}
+  {{- end }}
+{{- else if ge (len $chunks) 2 -}}
   {{- index $chunks 0 | safeHTML -}}
   {{- printf "<h2%s" (index $chunks 1) | safeHTML -}}
   {{- partial "cta-inline.html" . -}}

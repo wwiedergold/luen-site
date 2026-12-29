@@ -33,7 +33,8 @@
 }
 .page-content a {
     color: var(--color-accent);
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 .page-content a:hover {
     text-decoration: underline;

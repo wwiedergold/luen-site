@@ -56,16 +56,16 @@
 
     function getCategory(pct) {
         if (isDe) {
-            if (pct >= 95) return { label: 'Hervorragend', bg: '#D4EDED', color: '#3D7A7A' };
-            if (pct >= 80) return { label: 'Ausgezeichnet', bg: '#D4EDED', color: '#3D7A7A' };
+            if (pct >= 95) return { label: 'Hervorragend', bg: '#D4EDED', color: '#2F6F6F' };
+            if (pct >= 80) return { label: 'Ausgezeichnet', bg: '#D4EDED', color: '#2F6F6F' };
             if (pct >= 60) return { label: 'Gut', bg: '#DFF0D8', color: '#3C763D' };
             if (pct >= 40) return { label: 'Überdurchschnittlich', bg: '#DFF0D8', color: '#3C763D' };
             if (pct >= 20) return { label: 'Durchschnitt', bg: '#FFF3CD', color: '#856404' };
             if (pct >= 5)  return { label: 'Unterdurchschnittlich', bg: '#F0DEDE', color: '#8B4A4A' };
             return { label: 'Schlecht', bg: '#F0DEDE', color: '#8B4A4A' };
         }
-        if (pct >= 95) return { label: 'Superior', bg: '#D4EDED', color: '#3D7A7A' };
-        if (pct >= 80) return { label: 'Excellent', bg: '#D4EDED', color: '#3D7A7A' };
+        if (pct >= 95) return { label: 'Superior', bg: '#D4EDED', color: '#2F6F6F' };
+        if (pct >= 80) return { label: 'Excellent', bg: '#D4EDED', color: '#2F6F6F' };
         if (pct >= 60) return { label: 'Good', bg: '#DFF0D8', color: '#3C763D' };
         if (pct >= 40) return { label: 'Above Average', bg: '#DFF0D8', color: '#3C763D' };
         if (pct >= 20) return { label: 'Average', bg: '#FFF3CD', color: '#856404' };
@@ -138,15 +138,54 @@
             : 'At <strong>' + val.toFixed(1) + '</strong> ml/kg/min (' + sign + diff.toFixed(1) + '), you would be in the <strong>' + ordinal(newPct) + '</strong> percentile.';
     });
 
+    function parseRoundedInt(id) {
+        var raw = document.getElementById(id).value;
+        if (raw === '' || raw === null) return NaN;
+        var num = Number(raw);
+        if (!isFinite(num)) return NaN;
+        return Math.round(num);
+    }
+
+    function parseRoundedTenth(id) {
+        var raw = document.getElementById(id).value;
+        if (raw === '' || raw === null) return NaN;
+        var num = Number(raw);
+        if (!isFinite(num)) return NaN;
+        return Math.round(num * 10) / 10;
+    }
+
+    function currentInputsValid() {
+        var age = parseRoundedInt('age-input');
+        var vo2 = parseRoundedTenth('vo2-input');
+        return age >= 20 && age <= 99 && vo2 >= 10 && vo2 <= 90;
+    }
+
+    function clearResult() {
+        var resultEl = document.getElementById('result');
+        resultEl.classList.remove('visible');
+        document.getElementById('result-percentile').textContent = '--';
+        document.getElementById('result-vo2').textContent = '--';
+        document.getElementById('result-median').textContent = '--';
+        document.getElementById('result-description').textContent = '';
+        document.getElementById('result-category').textContent = '--';
+        document.getElementById('result-bar-fill').style.width = '0%';
+        currentTable = null;
+        currentVo2 = null;
+        if (whatifValue) whatifValue.textContent = '';
+        if (whatifResult) whatifResult.textContent = '';
+    }
+
     document.getElementById('calc-submit').addEventListener('click', function() {
-        var age = parseInt(document.getElementById('age-input').value, 10);
-        var vo2 = parseFloat(document.getElementById('vo2-input').value);
+        var age = parseRoundedInt('age-input');
+        var vo2 = parseRoundedTenth('vo2-input');
 
         if (!age || age < 20 || age > 99) {
+            clearResult();
             document.getElementById('age-input').focus();
             return;
         }
         if (!vo2 || vo2 < 10 || vo2 > 90) {
+            clearResult();
             document.getElementById('vo2-input').focus();
             return;
         }
@@ -202,9 +241,15 @@
     });
 
     ['age-input', 'vo2-input'].forEach(function(id) {
-        document.getElementById(id).addEventListener('keydown', function(e) {
+        var el = document.getElementById(id);
+        el.addEventListener('keydown', function(e) {
             if (e.key === 'Enter') {
                 document.getElementById('calc-submit').click();
+            }
+        });
+        el.addEventListener('input', function() {
+            if (document.getElementById('result').classList.contains('visible') && !currentInputsValid()) {
+                clearResult();
             }
         });
     });

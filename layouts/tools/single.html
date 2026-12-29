@@ -65,10 +65,10 @@
 {{ define "scripts" }}
 {{ with .Params.calculatorJS }}
 {{ $js := resources.Get . | minify | fingerprint }}
-<script src="{{ $js.RelPermalink }}"></script>
+<script defer src="{{ $js.RelPermalink }}"></script>
 {{ end }}
 {{ if .Params.campaignCta }}
 {{ $campaignJS := resources.Get "js/campaign-links.js" | minify | fingerprint }}
-<script src="{{ $campaignJS.RelPermalink }}" data-pt="{{ site.Params.appStoreProviderToken }}" data-ct="{{ .Params.appStoreCampaign }}"></script>
+<script defer src="{{ $campaignJS.RelPermalink }}" data-pt="{{ site.Params.appStoreProviderToken }}" data-ct="{{ .Params.appStoreCampaign }}"></script>
 {{ end }}
 {{ end }}

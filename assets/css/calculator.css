@@ -53,7 +53,11 @@
 }
 .calc-input::-webkit-outer-spin-button,
 .calc-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.calc-input:focus { outline: none; border-color: var(--color-accent); }
+.calc-input:focus {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-color: var(--color-accent);
+}
 .calc-input::placeholder { color: var(--color-text-muted); }
 .calc-hint {
     font-size: 12px;

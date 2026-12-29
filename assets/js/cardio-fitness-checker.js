@@ -25,15 +25,15 @@
     var isDe = (document.documentElement.lang || 'en').slice(0, 2) === 'de';
 
     var LEVELS = isDe ? {
-        low:          { label: 'Niedrig',              color: '#D94F4F', bg: '#F0DEDE', gradient: 'linear-gradient(90deg, #E8A0A0, #D94F4F)' },
-        belowAverage: { label: 'Unterdurchschnittlich', color: '#D98F4F', bg: '#FFF3CD', gradient: 'linear-gradient(90deg, #E8C8A0, #D98F4F)' },
+        low:          { label: 'Niedrig',              color: '#8B4A4A', bg: '#F0DEDE', gradient: 'linear-gradient(90deg, #E8A0A0, #8B4A4A)' },
+        belowAverage: { label: 'Unterdurchschnittlich', color: '#856404', bg: '#FFF3CD', gradient: 'linear-gradient(90deg, #E8C8A0, #856404)' },
         aboveAverage: { label: 'Überdurchschnittlich',  color: '#3C763D', bg: '#DFF0D8', gradient: 'linear-gradient(90deg, #A8D4A8, #6AAC6A)' },
-        high:         { label: 'Hoch',                 color: '#3D7A7A', bg: '#D4EDED', gradient: 'linear-gradient(90deg, #8BC08B, #4D8F4D)' }
+        high:         { label: 'Hoch',                 color: '#2F6F6F', bg: '#D4EDED', gradient: 'linear-gradient(90deg, #8BC08B, #2F6F6F)' }
     } : {
-        low:          { label: 'Low',           color: '#D94F4F', bg: '#F0DEDE', gradient: 'linear-gradient(90deg, #E8A0A0, #D94F4F)' },
-        belowAverage: { label: 'Below Average', color: '#D98F4F', bg: '#FFF3CD', gradient: 'linear-gradient(90deg, #E8C8A0, #D98F4F)' },
+        low:          { label: 'Low',           color: '#8B4A4A', bg: '#F0DEDE', gradient: 'linear-gradient(90deg, #E8A0A0, #8B4A4A)' },
+        belowAverage: { label: 'Below Average', color: '#856404', bg: '#FFF3CD', gradient: 'linear-gradient(90deg, #E8C8A0, #856404)' },
         aboveAverage: { label: 'Above Average', color: '#3C763D', bg: '#DFF0D8', gradient: 'linear-gradient(90deg, #A8D4A8, #6AAC6A)' },
-        high:         { label: 'High',          color: '#3D7A7A', bg: '#D4EDED', gradient: 'linear-gradient(90deg, #8BC08B, #4D8F4D)' }
+        high:         { label: 'High',          color: '#2F6F6F', bg: '#D4EDED', gradient: 'linear-gradient(90deg, #8BC08B, #2F6F6F)' }
     };
 
     function getInterpolatedThresholds(age, sex) {
@@ -167,15 +167,51 @@
         });
     });
 
+    function parseRoundedInt(id) {
+        var raw = document.getElementById(id).value;
+        if (raw === '' || raw === null) return NaN;
+        var num = Number(raw);
+        if (!isFinite(num)) return NaN;
+        return Math.round(num);
+    }
+
+    function parseRoundedTenth(id) {
+        var raw = document.getElementById(id).value;
+        if (raw === '' || raw === null) return NaN;
+        var num = Number(raw);
+        if (!isFinite(num)) return NaN;
+        return Math.round(num * 10) / 10;
+    }
+
+    function currentInputsValid() {
+        var age = parseRoundedInt('age-input');
+        var vo2 = parseRoundedTenth('vo2-input');
+        return age >= 20 && age <= 99 && vo2 >= 5 && vo2 <= 90;
+    }
+
+    function clearResult() {
+        var resultEl = document.getElementById('result');
+        resultEl.classList.remove('visible');
+        document.getElementById('result-level').textContent = '--';
+        document.getElementById('result-percentile-badge').textContent = '--';
+        document.getElementById('result-vo2').textContent = '--';
+        document.getElementById('result-threshold').textContent = '--';
+        document.getElementById('result-description').textContent = '';
+        document.getElementById('result-health').textContent = '';
+        document.getElementById('result-bar-fill').style.width = '0%';
+    }
+
     document.getElementById('calc-submit').addEventListener('click', function() {
-        var age = parseInt(document.getElementById('age-input').value, 10);
-        var vo2 = parseFloat(document.getElementById('vo2-input').value);
+        var age = parseRoundedInt('age-input');
+        var vo2 = parseRoundedTenth('vo2-input');
 
         if (!age || age < 20 || age > 99) {
+            clearResult();
             document.getElementById('age-input').focus();
             return;
         }
         if (!vo2 || vo2 < 5 || vo2 > 90) {
+            clearResult();
             document.getElementById('vo2-input').focus();
             return;
         }
@@ -251,9 +287,15 @@
     });
 
     ['age-input', 'vo2-input'].forEach(function(id) {
-        document.getElementById(id).addEventListener('keydown', function(e) {
+        var el = document.getElementById(id);
+        el.addEventListener('keydown', function(e) {
             if (e.key === 'Enter') {
                 document.getElementById('calc-submit').click();
+            }
+        });
+        el.addEventListener('input', function() {
+            if (document.getElementById('result').classList.contains('visible') && !currentInputsValid()) {
+                clearResult();
             }
         });
     });
