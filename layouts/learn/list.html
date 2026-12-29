@@ -16,7 +16,7 @@
             <div class="article-list">
                 {{- range .Params.articles }}
                 <a href="{{ .url | relLangURL }}" class="article-card">
-                    <h3>{{ .title }}</h3>
+                    <h2 class="article-card-title">{{ .title }}</h2>
                     <p>{{ .description }}</p>
                 </a>
                 {{- end }}
