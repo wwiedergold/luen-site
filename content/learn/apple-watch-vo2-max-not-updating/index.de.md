@@ -1,7 +1,7 @@
 ---
 title: "Warum aktualisiert sich mein Apple Watch VO2 Max nicht?"
 seoTitle: "VO2 Max aktualisiert sich nicht auf der Apple Watch? So behebst du es | Luen"
-description: "Apple Watch VO2 Max aktualisiert sich nicht? Prüfe Outdoor-Workout, Gelände, Herzfrequenzsignal, Health-Profil und Stromsparmodus — danach die kurze Fix-Liste."
+description: "Apple Watch VO2 Max aktualisiert sich nicht? Prüfe Outdoor-Workout, Gelände, Herzfrequenzsignal, Health-Profil und Stromsparmodus — danach die kurze Checkliste."
 subtitle: "Eine stehen gebliebene Kardiofitness heißt meist: Die Uhr hat keine passende Outdoor-Messung bekommen. Arbeite die Checks der Reihe nach ab."
 date: 2026-12-29
 lastmod: 2026-12-29
@@ -13,11 +13,11 @@ sitemap:
   changefreq: monthly
 faq:
   - question: "Warum aktualisiert sich mein VO2 Max auf der Apple Watch nicht?"
-    answer: "Die Apple Watch aktualisiert die Kardiofitness nur, wenn sie den VO2 max aus einem passenden Outdoor-Geh-, Lauf- oder Wanderworkout schätzen kann. Indoor-Training, schwaches GPS, lockerer Sitz, zu geringe Anstrengung, steiles Gelände, fehlende Health-Profildaten oder der Stromsparmodus beim Workout können eine neue Messung verhindern. Für die erste Schätzung braucht die Uhr außerdem etwa einen Tag Tragezeit."
+    answer: "Die Apple Watch aktualisiert die Kardiofitness nur, wenn sie den VO2 max aus einem passenden Outdoor-Geh-, Lauf- oder Wanderworkout schätzen kann. Indoor-Training, schwaches GPS, lockerer Sitz, zu geringe Anstrengung, steiles Gelände oder fehlende Health-Profildaten können eine neue Messung verhindern. Im Stromsparmodus misst die Uhr die Herzfrequenz beim Training weiter, weniger GPS-Abfragen und Herzfrequenzmessungen können die Stichprobe aber ausdünnen. Für die erste Schätzung braucht die Uhr außerdem etwa einen Tag Tragezeit."
   - question: "Wie bringe ich die Apple Watch dazu, den VO2 Max zu aktualisieren?"
-    answer: "Trage die Uhr fest, prüfe Alter, Geschlecht, Größe und Gewicht in Health, schalte den Workout-Stromsparmodus aus und zeichne Gehen im Freien, Laufen im Freien oder Wandern auf relativ flachem Gelände mit klarem GPS und genug Anstrengung auf. Wiederhole das einige Male, wenn die Uhr neu ist oder der letzte Wert alt ist."
+    answer: "Trage die Uhr fest, prüfe Alter, Geschlecht, Größe und Gewicht in Health, und lass bei aktivem Stromsparmodus die Option Weniger GPS-Abfragen und Herzfrequenzmessungen aus. Zeichne dann Gehen outdoor, Laufen outdoor oder Wandern auf relativ flachem Gelände mit klarem GPS und genug Anstrengung auf. Wiederhole das einige Male, wenn die Uhr neu ist oder der letzte Wert alt ist."
   - question: "Warum aktualisiert sich der VO2 Max nicht, obwohl ich trainiere?"
-    answer: "Training aktualisiert diese Kennzahl nur, wenn es einer der Outdoor-Fuß-Workouts von Apple ist und die Sensordaten sauber genug sind. Laufband, Indoor-Gehen, Radfahren und Krafttraining können die Fitness verbessern, ohne eine neue Kardiofitness-Messung zu erzeugen."
+    answer: "Training aktualisiert diese Kennzahl nur, wenn es Gehen outdoor, Laufen outdoor oder Wandern ist und die Sensordaten sauber genug sind. Laufband, Indoor-Gehen, Radfahren und Krafttraining können die Fitness verbessern, ohne eine neue Kardiofitness-Messung zu erzeugen."
   - question: "Wie lange soll ich auf einen neuen VO2-Max-Wert warten?"
     answer: "Es gibt keinen Tagesplan. Eine neue Schätzung erscheint nach einem passenden Outdoor-Workout, und nicht jedes Workout erzeugt einen Wert. Ohne Outdoor-Gehen, -Laufen oder -Wandern unter Apples Bedingungen kann der letzte Wert wochenlang stehen bleiben."
 related:
@@ -35,7 +35,7 @@ related:
 
 Wenn sich der Apple Watch VO2 Max nicht aktualisiert, fehlt der Uhr meist eine saubere Outdoor-Messung — sie „vergisst“ deine Fitness nicht. Die Kardiofitness in der Health-App ändert sich, wenn Apple den [VO2 Max](/learn/how-apple-watch-estimates-vo2-max/) aus Gehen im Freien, Laufen im Freien oder Wandern schätzen kann. Bis dahin bleibt der alte Wert stehen.
 
-Diese Seite ist die Fix-Liste. Zur Kalenderfrage — wie oft ein Wert erscheinen kann — siehe [wie oft die Apple Watch den VO2 Max aktualisiert](/learn/how-often-apple-watch-updates-vo2-max/). Wenn der Wert gesunken ist, ist das ein anderes Problem: [warum der Apple Watch VO2 Max gesunken ist](/learn/why-apple-watch-vo2-max-dropped/).
+Diese Seite ist die Checkliste. Wie oft ein Wert erscheinen kann, steht unter [wie oft die Apple Watch den VO2 Max aktualisiert](/learn/how-often-apple-watch-updates-vo2-max/). Wenn der Wert gesunken ist, ist das ein anderes Problem: [warum der Apple Watch VO2 Max gesunken ist](/learn/why-apple-watch-vo2-max-dropped/).
 
 ## In dieser Reihenfolge beheben
 
@@ -51,7 +51,7 @@ Starte das Workout selbst. Automatisch erkannte Spaziergänge sind für diese Ke
 
 ### 3. GPS und Herzfrequenzsensor faire Bedingungen geben
 
-Apples Whitepaper verlangt relativ flaches Gelände (Steigung unter etwa 5 %), brauchbares GPS, sauberes Herzfrequenzsignal und genug Anstrengung. Praktische Checks:
+Apples aktuelles Cardio-Fitness-Whitepaper sagt, dass ein VO2-max-Wert nach Gehen, Laufen oder Wandern im Freien auf relativ flachem Gelände entstehen kann, mit brauchbarem GPS, sauberem Herzfrequenzsignal und genug Anstrengung. Praktische Checks:
 
 - Laufe oder gehe eine flache Runde, keinen steilen Trail, wenn du einen Wert willst
 - Warte draußen auf GPS, bevor du startest
@@ -68,13 +68,13 @@ Apple nennt auf der aktuellen Support-Seite keine harte Mindestdauer. Sehr kurze
 
 ### 5. Stromsparmodus und Health-Profil prüfen
 
-Auf der Apple Watch: Einstellungen → Workout und **Stromsparmodus** ausschalten, wenn du Herzfrequenzdaten in der Einheit willst. Dann auf dem iPhone: Health → Profil → Health-Details und Alter, Geschlecht, Größe und Gewicht prüfen. Ein falsches Gewicht ist ein häufiger Grund für stehen gebliebene oder unplausible Schätzungen.
+Auf aktuellem watchOS: Einstellungen → Training. Der **Stromsparmodus** kann sich automatisch einschalten, wenn ein Training startet. Apple sagt, dass Herzfrequenz und Tempo im Stromsparmodus weiter gemessen werden. Die zusätzliche Option **Weniger GPS-Abfragen und Herzfrequenzmessungen** reduziert diese Werte bei Gehen outdoor, Laufen outdoor und Wandern. Wenn du die dichtesten Daten für eine Kardiofitness-Schätzung willst, lass diese Option aus. Dann auf dem iPhone: Health → Profil → Health-Details und Alter, Geschlecht, Größe und Gewicht prüfen. Ein falsches Gewicht ist ein häufiger Grund für stehen gebliebene oder unplausible Schätzungen.
 
 Wenn du Medikamente nimmst, die die Herzfrequenz begrenzen, vermerke das in den Health-Details. Das betrifft vor allem die Genauigkeit, ein unvollständiges Setup kann aber auch die Kardiofitness-Ansicht verzögern.
 
 ### 6. Nach „Daten aktualisieren“ suchen
 
-Apple bietet unter Kardiofitness manchmal **Aktualisieren** an, wenn ältere Schätzungen neu berechnet werden können. Wenn du diese Steuerung siehst, nutze sie und lies danach den Hinweis zur aktualisierten Kardiofitness. Diese Auffrischung ist etwas anderes als eine neue Workout-Messung.
+Apple bietet unter Kardiofitness manchmal **Aktualisieren** an, wenn ältere Schätzungen neu berechnet werden können. Wenn du diese Option siehst, nutze sie und lies danach den Hinweis zur aktualisierten Kardiofitness. Diese Auffrischung ist etwas anderes als eine neue Workout-Messung.
 
 ## Warum es stehen bleibt, obwohl es früher ging
 

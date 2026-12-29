@@ -33,9 +33,9 @@ related:
     url: "/tools/vo2-max-percentile-calculator/"
 ---
 
-Die Apple Watch setzt dir keine Maske auf und misst keinen Sauerstoff. Sie **schätzt** den [VO2 Max](/learn/what-is-cardio-fitness/) — die Kardiofitness-Zahl in der Health-App — daraus, wie dein Herz auf Gehen, Laufen oder Wandern im Freien reagiert. Deshalb können zwei Personen mit demselben Tempo unterschiedliche Werte bekommen, und deshalb bleibt ein Laufband-Training oft ohne neuen Wert.
+Die Apple Watch misst den Sauerstoffverbrauch nicht direkt. Sie **schätzt** den [VO2 Max](/learn/what-is-cardio-fitness/), in der Health-App als Kardiofitness angezeigt, daraus, wie dein Herz auf Gehen, Laufen oder Wandern im Freien reagiert. Deshalb können zwei Personen mit demselben Tempo unterschiedliche Werte bekommen, und deshalb bleibt ein Laufband-Training oft ohne neuen Wert.
 
-Wer fragt, wie die Apple Watch die Kardiofitness berechnet, bekommt die Kurzfassung: Herzfrequenz gegen Outdoor-Tempo, bereinigt mit Bewegungssensoren und dem Health-Profil. Die längere Fassung folgt, gestützt auf Apples Support-Hinweise und das Cardio-Fitness-Whitepaper.
+Die Apple Watch schätzt die Kardiofitness aus Herzfrequenz und Outdoor-Tempo, ergänzt um Bewegungssensoren und dein Health-Profil. Die Details unten folgen Apples aktuellen Support-Hinweisen und dem Cardio-Fitness-Whitepaper vom Dezember 2026.
 
 ## Was Kardiofitness hier bedeutet
 

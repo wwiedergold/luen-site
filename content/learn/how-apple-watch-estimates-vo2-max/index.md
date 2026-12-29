@@ -33,9 +33,9 @@ related:
     url: "/tools/vo2-max-percentile-calculator/"
 ---
 
-Apple Watch does not put a mask on your face and measure oxygen. It **estimates** [VO2 max](/learn/what-is-cardio-fitness/) — the Cardio Fitness number in the Health app — from how your heart responds to outdoor walking, running, or hiking. That is why two people with the same pace can get different numbers, and why a treadmill session can leave the reading unchanged.
+Apple Watch does not measure oxygen directly. It **estimates** [VO2 max](/learn/what-is-cardio-fitness/), shown as Cardio Fitness in the Health app, from how your heart responds to outdoor walking, running, or hiking. That is why two people with the same pace can get different numbers, and why a treadmill session can leave the reading unchanged.
 
-Searchers often ask how Apple Watch calculates Cardio Fitness. The short answer: heart rate versus outdoor pace, cleaned up with motion sensors and your Health profile. The longer answer is below, based on Apple’s support notes and its Cardio Fitness white paper.
+Apple Watch estimates Cardio Fitness from heart rate versus outdoor pace, using motion sensors and your Health profile. The details below follow Apple’s current support notes and its December 2026 Cardio Fitness white paper.
 
 ## What Cardio Fitness actually is
 

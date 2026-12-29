@@ -29,12 +29,12 @@ calculatorHTML: |
       </div>
       <div class="calc-field">
           <label class="calc-label" for="age-input">Age</label>
-          <input type="number" id="age-input" class="calc-input" placeholder="e.g. 35" min="18" max="89" inputmode="numeric">
+          <input type="number" id="age-input" class="calc-input" placeholder="e.g. 35" min="18" max="89" step="any" inputmode="decimal">
       </div>
       <div class="calc-field">
           <label class="calc-label" for="shr-input">Sleeping heart rate (bpm)</label>
-          <input type="number" id="shr-input" class="calc-input" placeholder="e.g. 58" min="30" max="120" inputmode="numeric">
-          <p class="calc-hint">Apple Watch: Health app → Browse → Heart, or the Sleep view for overnight heart rate. Prefer a 7-night average over a single night. 68 bpm and 72 bpm are common search values — enter yours, not a target.</p>
+          <input type="number" id="shr-input" class="calc-input" placeholder="e.g. 58" min="30" max="120" step="any" inputmode="decimal">
+          <p class="calc-hint">Apple Watch: Health app → Browse → Heart, or the Sleep view for overnight heart rate. Prefer a 7-night average over a single night. Decimal values are rounded to the nearest beat.</p>
       </div>
       <button type="button" class="calc-submit" id="calc-submit">See Your Comparison</button>
   </div>
@@ -134,7 +134,7 @@ Source: Apple Heart and Movement Study, Heart Health Trends 2026, Table 7. Value
 
 ## Overnight average vs lowest reading
 
-Search queries such as “68 bpm sleeping heart rate” or “48 bpm while sleeping” often mix two numbers:
+People often mix two different overnight numbers:
 
 - **Overnight average** — closer to the study means above, often high 50s to mid 60s
 - **Lowest overnight reading** — often lower, sometimes in the 40s for fit adults

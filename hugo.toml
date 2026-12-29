@@ -1,5 +1,5 @@
 baseURL = "https://luen.app"
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 title = "Luen — Track VO2 Max & Resting Heart Rate from Apple Watch"
@@ -39,7 +39,8 @@ disableHugoGeneratorInject = true
 # Languages
 [languages]
   [languages.en]
-    languageName = "English"
+    label = "English"
+    locale = "en"
     weight = 1
     title = "Luen — Track VO2 Max & Resting Heart Rate from Apple Watch"
 
@@ -86,7 +87,8 @@ disableHugoGeneratorInject = true
       weight = 7
 
   [languages.de]
-    languageName = "Deutsch"
+    label = "Deutsch"
+    locale = "de"
     weight = 2
     title = "Luen — VO2 Max & Ruheherzfrequenz von der Apple Watch verfolgen"
 

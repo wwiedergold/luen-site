@@ -25,11 +25,13 @@
             average: 'Typical',
             below: 'Higher overnight',
             high: 'Well above average',
+            veryLow: 'Unusually low',
             vsAvg: 'Study average',
-            descLower: 'Your overnight average is lower than the Apple Watch study average for your age and sex. In healthy adults, a lower sleeping heart rate often tracks with better cardiovascular fitness. One night is noisy — use a 7-night average.',
+            descLower: 'Your overnight average is lower than the Apple Watch study average for your age and sex. In healthy adults, a lower sleeping heart rate often tracks with better cardiovascular fitness. One night can vary a lot, so use a 7-night average.',
             descNear: 'Your overnight average sits close to the Apple Watch study average for your age and sex. Compare it with your own multi-night baseline rather than chasing a lower number.',
             descHigher: 'Your overnight average is higher than the Apple Watch study average for your age and sex. Alcohol, late meals, illness, heat, short sleep, and hard training days commonly raise this number. A persistent rise is worth watching.',
-            lowestNote: 'You entered a lowest overnight reading. The percentile below is still scored against overnight averages, so a lowest-minute value will usually look “better” than your all-night average. Use the same type of number each time you compare.',
+            descVeryLow: 'A sleeping heart rate under 40 bpm is unusually low for most adults. Some very fit people do reach the high 30s, especially as a lowest overnight reading. If you feel unwell, dizzy, or unusually tired, check with a doctor.',
+            lowestNote: 'You entered a lowest overnight reading. The percentile is still scored against overnight averages, so a lowest-minute value will usually look better than your all-night average. Compare the same type of number each time.',
             errorAge: 'Enter an age between 18 and 89.',
             errorHr: 'Enter a sleeping heart rate between 30 and 120 bpm.'
         },
@@ -40,11 +42,13 @@
             average: 'Typisch',
             below: 'Höherer Nachtwert',
             high: 'Deutlich über dem Schnitt',
+            veryLow: 'Ungewöhnlich niedrig',
             vsAvg: 'Studiendurchschnitt',
-            descLower: 'Dein nächtlicher Durchschnitt liegt unter dem Apple-Watch-Studienschnitt für dein Alter und Geschlecht. Bei gesunden Erwachsenen hängt eine niedrigere Schlafherzfrequenz oft mit besserer kardiovaskulärer Fitness zusammen. Eine Nacht ist unruhig — nutze einen 7-Nächte-Schnitt.',
+            descLower: 'Dein nächtlicher Durchschnitt liegt unter dem Apple-Watch-Studienschnitt für dein Alter und Geschlecht. Bei gesunden Erwachsenen hängt eine niedrigere Schlafherzfrequenz oft mit besserer kardiovaskulärer Fitness zusammen. Eine einzelne Nacht kann stark schwanken, deshalb ist ein 7-Nächte-Schnitt aussagekräftiger.',
             descNear: 'Dein nächtlicher Durchschnitt liegt nahe am Apple-Watch-Studienschnitt für dein Alter und Geschlecht. Vergleiche ihn mit deiner eigenen Basis über mehrere Nächte, statt einer möglichst niedrigen Zahl hinterherzujagen.',
             descHigher: 'Dein nächtlicher Durchschnitt liegt über dem Apple-Watch-Studienschnitt für dein Alter und Geschlecht. Alkohol, späte Mahlzeiten, Krankheit, Hitze, kurzer Schlaf und harte Trainingstage heben diesen Wert häufig an. Ein anhaltender Anstieg verdient Aufmerksamkeit.',
-            lowestNote: 'Du hast den niedrigsten Nachtwert eingegeben. Das Perzentil darunter bezieht sich weiter auf nächtliche Durchschnitte, deshalb wirkt ein Tiefstwert meist „besser“ als dein Nachtschnitt. Vergleiche immer dieselbe Art von Zahl.',
+            descVeryLow: 'Eine Schlafherzfrequenz unter 40 bpm ist für die meisten Erwachsenen ungewöhnlich niedrig. Sehr fitte Menschen erreichen manchmal die hohen 30er, vor allem als nächtlichen Tiefstwert. Wenn du dich unwohl, schwindelig oder ungewöhnlich müde fühlst, lass das ärztlich abklären.',
+            lowestNote: 'Du hast den niedrigsten Nachtwert eingegeben. Das Perzentil bezieht sich weiter auf nächtliche Durchschnitte, deshalb wirkt ein Tiefstwert meist besser als dein Nachtschnitt. Vergleiche immer dieselbe Art von Zahl.',
             errorAge: 'Bitte ein Alter zwischen 18 und 89 eingeben.',
             errorHr: 'Bitte eine Schlafherzfrequenz zwischen 30 und 120 bpm eingeben.'
         }
@@ -98,6 +102,7 @@
     }
 
     function getDescription(bpm, mean) {
+        if (bpm < 40) return t.descVeryLow;
         if (bpm <= mean - 4) return t.descLower;
         if (bpm >= mean + 4) return t.descHigher;
         return t.descNear;
@@ -108,6 +113,31 @@
         var s = ['th', 'st', 'nd', 'rd'];
         var v = n % 100;
         return n + (s[(v - 20) % 10] || s[v] || s[0]);
+    }
+
+    function parseRounded(id) {
+        var raw = document.getElementById(id).value;
+        if (raw === '' || raw === null) return NaN;
+        var num = Number(raw);
+        if (!isFinite(num)) return NaN;
+        return Math.round(num);
+    }
+
+    function currentInputsValid() {
+        var age = parseRounded('age-input');
+        var hr = parseRounded('shr-input');
+        return age >= 18 && age <= 89 && hr >= 30 && hr <= 120;
+    }
+
+    function clearResult() {
+        var resultEl = document.getElementById('result');
+        resultEl.classList.remove('visible');
+        document.getElementById('result-percentile').textContent = '--';
+        document.getElementById('result-shr').textContent = '--';
+        document.getElementById('result-median').textContent = '--';
+        document.getElementById('result-description').textContent = '';
+        document.getElementById('result-category').textContent = '--';
+        document.getElementById('result-bar-fill').style.width = '0%';
     }
 
     function bindToggle(selector, onChange) {
@@ -137,14 +167,16 @@
     }
 
     document.getElementById('calc-submit').addEventListener('click', function() {
-        var age = parseInt(document.getElementById('age-input').value, 10);
-        var hr = parseInt(document.getElementById('shr-input').value, 10);
+        var age = parseRounded('age-input');
+        var hr = parseRounded('shr-input');
 
         if (!age || age < 18 || age > 89) {
+            clearResult();
             showError('age-input', t.errorAge);
             return;
         }
         if (!hr || hr < 30 || hr > 120) {
+            clearResult();
             showError('shr-input', t.errorHr);
             return;
         }
@@ -153,7 +185,9 @@
         var mean = MEANS[sex][ageGroup];
         var table = shiftedPoints(sex, ageGroup);
         var percentile = interpolate(hr, table);
-        var category = getCategory(percentile);
+        var category = hr < 40
+            ? { label: t.veryLow, bg: '#FFF3CD', color: '#856404' }
+            : getCategory(percentile);
         var description = getDescription(hr, mean);
         if (readingType === 'lowest') description += ' ' + t.lowestNote;
 
@@ -186,9 +220,15 @@
     });
 
     ['age-input', 'shr-input'].forEach(function(id) {
-        document.getElementById(id).addEventListener('keydown', function(e) {
+        var el = document.getElementById(id);
+        el.addEventListener('keydown', function(e) {
             if (e.key === 'Enter') {
                 document.getElementById('calc-submit').click();
+            }
+        });
+        el.addEventListener('input', function() {
+            if (document.getElementById('result').classList.contains('visible') && !currentInputsValid()) {
+                clearResult();
             }
         });
     });

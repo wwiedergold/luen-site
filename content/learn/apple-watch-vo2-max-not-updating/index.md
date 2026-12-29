@@ -1,7 +1,7 @@
 ---
 title: "Why Isn’t My Apple Watch VO2 Max Updating?"
 seoTitle: "Why Is My VO2 Max Not Updating on Apple Watch? How to Fix It | Luen"
-description: "Apple Watch VO2 max not updating? Check outdoor workout type, terrain, heart-rate signal, Health profile, and Power Saving Mode — then use a simple fix list."
+description: "Apple Watch VO2 max not updating? Check outdoor workout type, terrain, heart-rate signal, Health profile, and Low Power Mode — then use a simple fix list."
 subtitle: "A stuck Cardio Fitness number usually means the Watch did not get a qualifying outdoor sample. Work through the checks below in order."
 date: 2026-12-29
 lastmod: 2026-12-29
@@ -13,9 +13,9 @@ sitemap:
   changefreq: monthly
 faq:
   - question: "Why is my VO2 max not updating on Apple Watch?"
-    answer: "Apple Watch updates Cardio Fitness only when it can estimate VO2 max from a qualifying outdoor walk, run, or hike. Indoor workouts, weak GPS, a loose fit, low effort, steep terrain, missing Health profile data, or Power Saving Mode during workouts can all block a new reading. The Watch also needs about a day of wear before the first estimate."
+    answer: "Apple Watch updates Cardio Fitness only when it can estimate VO2 max from a qualifying outdoor walk, run, or hike. Indoor workouts, weak GPS, a loose fit, low effort, steep terrain, or missing Health profile data can all block a new reading. Low Power Mode still measures workout heart rate, but Fewer GPS and Heart Rate Readings can make the sample thinner. The Watch also needs about a day of wear before the first estimate."
   - question: "How do I get Apple Watch to update VO2 max?"
-    answer: "Wear the Watch snugly, confirm age, sex, height, and weight in Health, turn off Workout Power Saving Mode, then record an Outdoor Walk, Outdoor Run, or Hiking workout on relatively flat ground with a clear GPS signal and enough effort to raise heart rate. Repeat that a few times if the Watch is new or the last reading is old."
+    answer: "Wear the Watch snugly, confirm age, sex, height, and weight in Health, and if you use Low Power Mode, leave Fewer GPS and Heart Rate Readings off. Then record an Outdoor Walk, Outdoor Run, or Hiking workout on relatively flat ground with a clear GPS signal and enough effort to raise heart rate. Repeat that a few times if the Watch is new or the last reading is old."
   - question: "Why is my Apple Watch VO2 max not updating even though I exercise?"
     answer: "Exercise only updates this metric if it is one of Apple’s outdoor pedestrian workout types and the sensor data is clean enough. Treadmill runs, indoor walks, cycling, and strength sessions can improve fitness without producing a new Cardio Fitness sample."
   - question: "How long should I wait for a new VO2 max reading?"
@@ -51,7 +51,7 @@ Start the workout yourself. Auto-detected walks are less reliable for this metri
 
 ### 3. Give GPS and the heart-rate sensor a fair chance
 
-Apple’s white paper requires relatively flat ground (grade under about 5%), adequate GPS, clean heart-rate signal, and enough exertion. Practical checks:
+Apple’s current Cardio Fitness white paper says a VO2 max value may be generated after walking, running, or hiking outdoors on relatively flat ground, with adequate GPS, heart-rate signal quality, and enough exertion. Practical checks:
 
 - Walk or run a flat loop, not a steep trail, if you want a reading
 - Wait for GPS lock outdoors before you start
@@ -66,9 +66,9 @@ The estimate is submaximal, but effort still has to be real. Apple describes rou
 
 Apple does not publish a hard minimum duration on the current support page. Very short workouts often fail to produce a value. A continuous outdoor effort of around 20 minutes is a practical target used by many owners and matches the guidance on our [update-frequency page](/learn/how-often-apple-watch-updates-vo2-max/).
 
-### 5. Check Power Saving Mode and Health profile
+### 5. Check Low Power Mode and Health profile
 
-On Apple Watch, open Settings → Workout and make sure **Power Saving Mode** is off if you want heart-rate data during the session. Then on iPhone, open Health → your profile → Health Details and confirm age, sex, height, and weight. Wrong weight is a common reason estimates look stuck or implausible.
+On current watchOS, open Settings → Workout. **Low Power Mode** can turn on automatically when a workout starts. Apple says heart rate and pace are still measured in Low Power Mode. The extra setting **Fewer GPS and Heart Rate Readings** reduces those samples during Outdoor Walk, Outdoor Run, and Hiking. If you want the densest data for a Cardio Fitness estimate, leave that reduced-readings option off. Then on iPhone, open Health → your profile → Health Details and confirm age, sex, height, and weight. Wrong weight is a common reason estimates look stuck or implausible.
 
 If you take medicine that limits heart rate, note it in Health Details. That mainly affects accuracy, but incomplete setup can also delay a usable Cardio Fitness view.
 
