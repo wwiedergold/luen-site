@@ -22,6 +22,8 @@
     </script>
     {{ block "scripts" . }}{{ end }}
     <script defer src="https://cloud.umami.is/script.js" data-website-id="e32d4696-ff4b-4800-9559-467a7661806b"></script>
+    {{ $waveJS := resources.Get "js/luen-wave.js" | minify | fingerprint }}
+    <script defer src="{{ $waveJS.RelPermalink }}"></script>
     {{ $analyticsJS := resources.Get "js/analytics.js" | minify | fingerprint }}
     <script defer src="{{ $analyticsJS.RelPermalink }}"></script>
 </body>

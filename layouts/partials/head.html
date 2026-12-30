@@ -6,7 +6,9 @@
 <meta name="description" content="{{ .Description | default site.Params.description }}">
 <meta name="author" content="{{ site.Params.author }}">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0A0A0A">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F8F8F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1213" media="(prefers-color-scheme: dark)">
 
 <!-- Apple Smart Banner -->
 {{- $campaign := partial "campaign-token.html" (dict "page" .) | strings.TrimSpace -}}

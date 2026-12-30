@@ -1,7 +1,1 @@
-/* Motion used only on the new content pages */
-@media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .result { animation: none; }
-    .result-bar-fill { transition: none; }
-    .cta-button, .toggle-btn, .calc-submit, .calc-input { transition: none; }
-}
+/* Bewusst leer: reduzierte Bewegung ist jetzt global in main.css geregelt. */
