@@ -1,0 +1,39 @@
+/* Rechner-Übersicht */
+.tools-head{padding:72px 0 56px;text-align:center}
+.tools h1{font-size:clamp(50px,10vw,112px);font-weight:600;letter-spacing:-.055em;line-height:.96}
+.tools-lead{font-size:clamp(18px,2.2vw,22px);line-height:1.5;max-width:620px;margin:24px auto 0;color:var(--color-text-secondary)}
+.tools-trust{font-size:15px;margin-top:12px;color:var(--color-text-secondary)}
+.tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tool{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:36px;padding:40px;border:1px solid var(--color-border);border-radius:var(--radius-lg);background:var(--color-surface);overflow:hidden;transition:border-color .25s,transform .25s,box-shadow .25s}
+.tool:hover,.tool:focus-within{border-color:var(--c);transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.tool-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(32px,6vw,80px)}
+.tool-name{font-size:16px;font-weight:600;color:var(--ct);margin-bottom:10px}
+.tool h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-.04em;line-height:1.06}
+.tool-wide h2{font-size:clamp(30px,4.6vw,56px)}
+.tool-text p:not(.tool-name){font-size:18px;line-height:1.5;color:var(--color-text-secondary);margin:14px 0 26px;max-width:440px}
+.tool-cta{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:100px;background:var(--color-text);color:var(--color-bg);font-size:17px;font-weight:600;line-height:1.2;text-decoration:none}
+.tool-cta::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.tool-cta::before{content:"";order:2;width:8px;height:8px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);transition:transform .2s}
+.tool:hover .tool-cta::before{transform:translateX(4px) rotate(45deg)}
+.tool-cta:focus-visible{outline:none}.tool:has(.tool-cta:focus-visible){outline:2px solid var(--color-text);outline-offset:3px}
+.tool-art{position:relative;min-width:0}
+.tool-dial-num{position:absolute;left:0;right:0;top:33%;text-align:center;font-size:clamp(80px,10vw,122px);line-height:1;font-weight:300;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.tool-dial-num small{display:block;font-size:16px;font-weight:600;letter-spacing:0;margin-top:8px}
+.tool-rhr{display:flex;flex-direction:column;justify-content:flex-end;flex:1}
+.tool-rhr p{position:relative;z-index:1;display:flex;align-items:baseline;gap:8px;font-size:15px;color:var(--color-text-secondary);margin-bottom:14px}
+.tool-rhr b{font-size:88px;line-height:.9;font-weight:300;letter-spacing:-.06em;color:var(--color-text)}
+.tool-rhr span{margin-left:auto;font-weight:600;color:var(--color-text)}
+.tool-night svg{display:block;width:100%;height:auto;overflow:visible}
+.levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end;list-style:none;min-height:240px}
+.levels li{display:flex;flex-direction:column;gap:12px;font-size:14px;line-height:1.3;color:var(--color-text-secondary)}
+.levels span{min-height:2.6em}
+.levels i{height:calc(var(--n)*46px);border-radius:16px;border:1.8px solid var(--tick);transform-origin:bottom}
+.levels .is-you{color:var(--color-text);font-weight:600;position:relative}
+.levels .is-you i{background:var(--c);border-color:var(--c)}
+.levels .is-you::before{content:"";position:absolute;z-index:0;left:50%;top:50%;width:260px;height:260px;margin:-150px 0 0 -130px;background:radial-gradient(closest-side,rgb(var(--glow)),rgb(var(--glow)/.5) 45%,rgb(var(--glow)/0));pointer-events:none}
+.levels i,.levels span{position:relative;z-index:1}
+.tools-example{text-align:center;font-size:14px;margin-top:20px;color:var(--color-text-secondary)}
+.tools-app{padding:120px 0 24px;text-align:center}
+.tools-app h2{font-size:clamp(38px,6.6vw,76px);letter-spacing:-.05em;line-height:1;margin-bottom:20px}
+.tools-app p{font-size:19px;max-width:560px;margin:0 auto 26px}
+@media(max-width:860px){.tools-head{padding:44px 0 36px}.tool-grid,.tool-wide{grid-template-columns:minmax(0,1fr)}.tool{padding:28px 24px;gap:28px}.tool-wide .tool-art{order:-1}.levels{min-height:0;gap:8px}.levels i{height:calc(var(--n)*32px);border-radius:12px}.levels li{font-size:12px}.tools-app{padding-top:84px}}

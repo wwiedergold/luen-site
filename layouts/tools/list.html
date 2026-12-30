@@ -1,6 +1,6 @@
 {{ define "styles" }}
-{{ $hubCSS := resources.Get "css/learn-hub.css" | minify | fingerprint }}
-<link rel="stylesheet" href="{{ $hubCSS.RelPermalink }}">
+{{ $css := resources.Get "css/tools-hub.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
 {{ end }}
 
 {{ define "structured-data" }}
@@ -8,23 +8,76 @@
 {{ end }}
 
 {{ define "main" }}
-    <div class="container-narrow">
-        {{ partial "breadcrumb.html" . }}
-
-        <div class="page-content">
-            <h1>{{ .Title }}</h1>
-            {{ with .Description }}<p class="page-subtitle">{{ . }}</p>{{ end }}
-
-            {{ .Content }}
-
-            <div class="article-list">
-                {{- range .Pages }}
-                <a href="{{ .RelPermalink }}" class="article-card">
-                    <h2 class="article-card-title">{{ .Title }}</h2>
-                    <p>{{ .Description }}</p>
-                </a>
-                {{- end }}
-            </div>
+{{ $c := .Params.cards }}
+    <div class="container tools">
+        <div class="tools-head">
+            <h1>{{ .Params.headline }}</h1>
+            <p class="tools-lead">{{ .Params.lead }}</p>
+            <p class="tools-trust">{{ .Params.trust }}</p>
         </div>
+
+        <div class="tool-grid">
+            <article class="tool tool-wide" style="--c:var(--vo2);--ct:var(--vo2-text)">
+                <div class="tool-text">
+                    <p class="tool-name">{{ $c.vo2.name }}</p>
+                    <h2>{{ $c.vo2.question }}</h2>
+                    <p>{{ $c.vo2.text }}</p>
+                    <a class="tool-cta" href="{{ "/tools/vo2-max-percentile-calculator/" | relLangURL }}">{{ $c.vo2.cta }}</a>
+                </div>
+                <div class="tool-art tool-dial" aria-hidden="true">
+                    <div class="wave" data-wave="arc" data-p="66"></div>
+                    <div class="tool-dial-num"><span data-tool-num>66</span><small>{{ i18n "home_c1_of" }}</small></div>
+                </div>
+            </article>
+
+            <article class="tool" style="--c:var(--rhr);--ct:var(--rhr-text);--wave-color:var(--rhr)">
+                <div class="tool-art tool-rhr" aria-hidden="true">
+                    <p><b>52</b> {{ $c.rhr.unit }}<span>{{ $c.rhr.result }}</span></p>
+                    <div class="wave" data-wave="line" data-p="93" data-height="120" data-width="480"></div>
+                </div>
+                <div class="tool-text">
+                    <p class="tool-name">{{ $c.rhr.name }}</p>
+                    <h2>{{ $c.rhr.question }}</h2>
+                    <p>{{ $c.rhr.text }}</p>
+                    <a class="tool-cta" href="{{ "/tools/resting-heart-rate-percentile-calculator/" | relLangURL }}">{{ $c.rhr.cta }}</a>
+                </div>
+            </article>
+
+            <article class="tool" style="--c:var(--sleep);--ct:var(--sleep-text)">
+                <div class="tool-art tool-night wave" aria-hidden="true">{{ partial "home/night.html" . }}</div>
+                <div class="tool-text">
+                    <p class="tool-name">{{ $c.slp.name }}</p>
+                    <h2>{{ $c.slp.question }}</h2>
+                    <p>{{ $c.slp.text }}</p>
+                    <a class="tool-cta" href="{{ "/tools/sleeping-heart-rate-calculator/" | relLangURL }}">{{ $c.slp.cta }}</a>
+                </div>
+            </article>
+
+            <article class="tool tool-wide tool-level" style="--c:var(--vo2);--ct:var(--vo2-text)">
+                <div class="tool-text">
+                    <p class="tool-name">{{ $c.lvl.name }}</p>
+                    <h2>{{ $c.lvl.question }}</h2>
+                    <p>{{ $c.lvl.text }}</p>
+                    <a class="tool-cta" href="{{ "/learn/cardio-fitness-level-checker/" | relLangURL }}">{{ $c.lvl.cta }}</a>
+                </div>
+                <ol class="tool-art levels" aria-hidden="true">
+                    {{- range $i, $l := $c.lvl.levels }}
+                    <li{{ if eq $i 2 }} class="is-you"{{ end }} style="--n:{{ add $i 1 }}"><i></i><span>{{ $l }}</span></li>
+                    {{- end }}
+                </ol>
+            </article>
+        </div>
+        <p class="tools-example">{{ i18n "home_sample" }}</p>
+
+        <section class="tools-app">
+            <h2>{{ .Params.appTitle }}</h2>
+            <p>{{ .Params.appText }}</p>
+            {{ partial "appstore-link.html" (dict "page" . "class" "hero-cta" "placement" "tools_hub" "icon" true) }}
+        </section>
     </div>
+{{ end }}
+
+{{ define "scripts" }}
+    {{ $js := resources.Get "js/tools-hub.js" | minify | fingerprint }}
+    <script defer src="{{ $js.RelPermalink }}"></script>
 {{ end }}
