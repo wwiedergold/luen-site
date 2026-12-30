@@ -17,6 +17,8 @@ faq:
   - question: "How can I improve my cardio fitness level on Apple Watch?"
     answer: "The most effective approach is consistent aerobic exercise — aim for 150+ minutes per week of moderate activity like brisk walking, cycling, or swimming. Adding 1-2 interval sessions per week accelerates improvement. Most people see their cardio fitness level improve within 8-12 weeks of consistent training."
 related:
+  - title: "Cardio Recovery on Apple Watch"
+    url: "/learn/apple-watch-cardio-recovery/"
   - title: "VO2 Max by Age and Gender: Where Do You Stand?"
     url: "/learn/vo2-max-by-age-and-gender/"
   - title: "How to Improve Your VO2 Max: What Actually Works"

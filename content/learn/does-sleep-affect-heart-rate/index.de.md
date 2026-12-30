@@ -17,6 +17,10 @@ faq:
   - question: "Kann besserer Schlaf meine VO2 Max verbessern?"
     answer: "Indirekt ja. Qualitätsschlaf ermöglicht bessere Erholung vom Training, und genau dann baut dein Körper kardiovaskuläre Fitness auf. Schlechter Schlaf begrenzt die Anpassungsfähigkeit deines Körpers an Training und verlangsamt die VO2-Max-Verbesserung."
 related:
+  - title: "HRV nach Alter: Was ist auf der Apple Watch normal?"
+    url: "/learn/hrv-by-age/"
+  - title: "Zeit im Tageslicht auf der Apple Watch"
+    url: "/learn/apple-watch-time-in-daylight/"
   - title: "Ruheherzfrequenz im Schlaf: Was ist normal?"
     url: "/learn/resting-heart-rate-while-sleeping/"
   - title: "Wie du deine Ruheherzfrequenz senkst"

@@ -17,6 +17,8 @@ faq:
   - question: "Does Apple Watch track VO2 Max improvement over time?"
     answer: "Yes. Apple Watch records VO2 Max estimates after qualifying outdoor workouts and you can view trends in the Health app or in apps like Luen. The estimate updates gradually as your fitness changes."
 related:
+  - title: "Zone 2 Heart Rate on Apple Watch"
+    url: "/learn/zone-2-heart-rate/"
   - title: "VO2 Max by Age and Gender: Where Do You Stand?"
     url: "/learn/vo2-max-by-age-and-gender/"
   - title: "How Accurate Is Apple Watch VO2 Max?"

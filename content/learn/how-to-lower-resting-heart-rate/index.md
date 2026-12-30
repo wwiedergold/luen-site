@@ -17,6 +17,10 @@ faq:
   - question: "Does sleep affect resting heart rate?"
     answer: "Yes, significantly. Poor sleep quality or insufficient sleep duration reliably raises resting heart rate. Even one night of poor sleep can increase your resting heart rate by 3-5 bpm the following day. Chronic sleep deprivation can elevate it persistently. Improving sleep hygiene is one of the fastest non-exercise methods to lower resting heart rate."
 related:
+  - title: "Zone 2 Heart Rate on Apple Watch"
+    url: "/learn/zone-2-heart-rate/"
+  - title: "HRV by Age: What Is Normal on Apple Watch?"
+    url: "/learn/hrv-by-age/"
   - title: "Resting Heart Rate by Age: What's Normal for You?"
     url: "/learn/resting-heart-rate-by-age/"
   - title: "What Is a Normal Resting Heart Rate?"

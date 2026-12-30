@@ -17,6 +17,8 @@ faq:
   - question: "How quickly can you improve your resting heart rate?"
     answer: "With consistent aerobic exercise, 3 to 5 sessions per week, most people see noticeable changes within 4--8 weeks. Those starting from a higher baseline often see the largest initial drops. The improvement plateaus over time as your cardiovascular system adapts, but the benefits of continued training are cumulative."
 related:
+  - title: "HRV by Age: What Is Normal on Apple Watch?"
+    url: "/learn/hrv-by-age/"
   - title: "What Is a Normal Resting Heart Rate?"
     url: "/learn/normal-resting-heart-rate/"
   - title: "How to Lower Your Resting Heart Rate"

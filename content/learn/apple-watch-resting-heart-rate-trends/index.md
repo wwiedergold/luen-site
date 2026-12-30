@@ -19,6 +19,10 @@ faq:
   - question: "Does alcohol raise your resting heart rate?"
     answer: "Yes, significantly. Even moderate alcohol consumption — two glasses of wine — can elevate your resting heart rate by 5-10 bpm the following day. The effect typically lasts 24-48 hours. Alcohol disrupts sleep architecture and stimulates the sympathetic nervous system, both of which increase heart rate."
 related:
+  - title: "HRV by Age: What Is Normal on Apple Watch?"
+    url: "/learn/hrv-by-age/"
+  - title: "Cardio Recovery on Apple Watch"
+    url: "/learn/apple-watch-cardio-recovery/"
   - title: "Resting Heart Rate by Age: What's Normal?"
     url: "/learn/resting-heart-rate-by-age/"
   - title: "How to Lower Your Resting Heart Rate"

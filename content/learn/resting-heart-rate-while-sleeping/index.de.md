@@ -19,6 +19,8 @@ faq:
   - question: "Misst die Apple Watch die Herzfrequenz im Schlaf?"
     answer: "Ja. Die Apple Watch überwacht die Herzfrequenz während des Schlafs kontinuierlich mit ihren optischen Sensoren und zeigt deine Schlaf-Herzfrequenz in der Health-App an. Du kannst Trends im Zeitverlauf verfolgen, um Muster zu erkennen."
 related:
+  - title: "HRV nach Alter: Was ist auf der Apple Watch normal?"
+    url: "/learn/hrv-by-age/"
   - title: "Schlafherzfrequenz-Rechner"
     url: "/tools/sleeping-heart-rate-calculator/"
   - title: "Ruheherzfrequenz nach Alter: Was ist normal für dich?"
