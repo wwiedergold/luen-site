@@ -57,9 +57,8 @@ The practical takeaway is straightforward. Improving your cardio fitness, even m
         <tbody>
             <tr><td>Low</td><td>Below 20th percentile</td><td>Associated with higher health risks</td></tr>
             <tr><td>Below Average</td><td>20th-40th percentile</td><td>Room for meaningful improvement</td></tr>
-            <tr><td>Average</td><td>40th-60th percentile</td><td>Typical for moderately active adults</td></tr>
-            <tr><td>Above Average</td><td>60th-80th percentile</td><td>Good cardiovascular health</td></tr>
-            <tr><td>High</td><td>Above 80th percentile</td><td>Strong fitness, positive health outlook</td></tr>
+            <tr><td>Above Average</td><td>40th-60th percentile</td><td>Good cardiovascular health</td></tr>
+            <tr><td>High</td><td>Above 60th percentile</td><td>Strong fitness, positive health outlook</td></tr>
         </tbody>
     </table>
 </div>

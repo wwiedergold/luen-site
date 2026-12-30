@@ -1,6 +1,11 @@
 /* Startseite: „Dein Platz unter 100“ und einmalige Einblendungen */
 (function () {
   "use strict";
+  // Older app versions open luen.app/#support. The support section now has its own page.
+  if (location.hash === "#support") {
+    location.replace((document.documentElement.lang === "de" ? "/de" : "") + "/support/");
+    return;
+  }
   // FRIEND registry, Kaminsky LA et al., Mayo Clin Proc. 2015;90(11):1515-1523. Same table as the Luen app.
   var NORMS = {
       male: {

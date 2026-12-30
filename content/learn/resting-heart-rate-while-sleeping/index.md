@@ -4,7 +4,7 @@ seoTitle: "Heart Rate While Sleeping: Normal BPM by Age"
 description: "Apple Heart and Movement Study averages for overnight heart rate sit around 55–64 bpm. Compare overnight averages with lowest readings and see what a high night-time value can mean."
 subtitle: "What a normal sleeping heart rate looks like, how it differs from daytime resting rate, and what disrupts it."
 date: 2026-02-20
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 ogTitle: "Resting Heart Rate While Sleeping: What Is Normal?"
 sitemap:
   priority: 0.8
@@ -39,6 +39,42 @@ In the Apple Heart and Movement Study, average overnight heart rate on Apple Wat
 
 Source: Apple Heart and Movement Study, Heart Health Trends 2026, Table 7. The same averages power the [sleeping heart rate calculator](/tools/sleeping-heart-rate-calculator/).
 
+## Is Your Number Normal? 45 to 80 bpm
+
+Find your **average for the whole night** in the first column. The other columns show how many beats it sits above or below the study averages for adults, which run from 55 to 60 bpm for men and 59 to 64 bpm for women.
+
+<div class="table-wrapper">
+    <table class="data-table compact" aria-label="Sleeping heart rates from 45 to 80 bpm compared with study averages">
+        <thead><tr><th>Your rate</th><th>Men</th><th>Women</th></tr></thead>
+        <tbody>
+            <tr><td>45 bpm</td><td>−10 to 15</td><td>−14 to 19</td></tr>
+            <tr><td>48 bpm</td><td>−7 to 12</td><td>−11 to 16</td></tr>
+            <tr><td>50 bpm</td><td>−5 to 10</td><td>−9 to 14</td></tr>
+            <tr><td>55 bpm</td><td>average</td><td>−4 to 9</td></tr>
+            <tr><td>58 bpm</td><td>average</td><td>−1 to 6</td></tr>
+            <tr><td>60 bpm</td><td>average</td><td>average</td></tr>
+            <tr><td>62 bpm</td><td>+2 to 7</td><td>average</td></tr>
+            <tr><td>65 bpm</td><td>+5 to 10</td><td>+1 to 6</td></tr>
+            <tr><td>68 bpm</td><td>+8 to 13</td><td>+4 to 9</td></tr>
+            <tr><td>70 bpm</td><td>+10 to 15</td><td>+6 to 11</td></tr>
+            <tr><td>72 bpm</td><td>+12 to 17</td><td>+8 to 13</td></tr>
+            <tr><td>75 bpm</td><td>+15 to 20</td><td>+11 to 16</td></tr>
+            <tr><td>78 bpm</td><td>+18 to 23</td><td>+14 to 19</td></tr>
+            <tr><td>80 bpm</td><td>+20 to 25</td><td>+16 to 21</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<a class="calc-link" href="/tools/sleeping-heart-rate-calculator/">Check your number for your age</a>
+
+**45 to 50 bpm** is clearly below average. In fit adults that is common, and as the lowest reading of the night it is common in many others too. If you feel dizzy, faint, or unusually exhausted, have it checked.
+
+**65 to 72 bpm** is a little above average for most women and clearly above it for most men. On its own that is not a warning sign. What matters is whether it is usual for you.
+
+**75 to 80 bpm** is well above average for a whole night. After alcohol, a late meal, a fever, or a hot room, that can happen. If it stays there for a week or more without an obvious reason, or you also have symptoms such as chest pain, breathlessness, or fainting, talk to a doctor.
+
+A single spike says little: heart rate rises briefly during REM sleep and when you wake or turn over.
+
 ## Sleeping vs Resting Heart Rate
 
 "Resting heart rate" as measured by Apple Watch is typically your lowest heart rate during waking hours of inactivity. Your sleeping heart rate goes even lower. Apple Watch tracks both. The lowest point usually occurs during deep sleep in the first half of the night, when parasympathetic activity peaks.
@@ -50,7 +86,7 @@ During REM sleep, heart rate can increase and become more variable, sometimes ap
 These are mean sleep heart rates from the Apple Heart and Movement Study, not “ideal” targets.
 
 <div class="table-wrapper">
-    <table class="data-table" aria-label="Average Apple Watch sleep heart rate by age and sex">
+    <table class="data-table compact" aria-label="Average Apple Watch sleep heart rate by age and sex">
         <thead>
             <tr>
                 <th>Age</th>

@@ -4,7 +4,7 @@ seoTitle: "Puls im Schlaf: normale Herzfrequenz nach Alter"
 description: "In der Apple Heart and Movement Study liegt der nächtliche Durchschnittspuls etwa bei 55–64 bpm. Nachtdurchschnitt, Tiefstwert und wann ein hoher Nachtpuls auffällt."
 subtitle: "Was ein normaler Puls im Schlaf ist, wie er sich vom Ruhepuls am Tag unterscheidet und was ihn stört."
 date: 2026-02-20
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 ogTitle: "Ruheherzfrequenz im Schlaf: Was ist normal?"
 sitemap:
   priority: 0.8
@@ -39,6 +39,42 @@ In der Apple Heart and Movement Study lag der durchschnittliche nächtliche Puls
 
 Quelle: Apple Heart and Movement Study, Heart Health Trends 2026, Tabelle 7. Dieselben Durchschnitte nutzt der [Schlafherzfrequenz-Rechner](/tools/sleeping-heart-rate-calculator/).
 
+## Ist dein Wert normal? 45 bis 80 bpm
+
+Such in der ersten Spalte deinen **Durchschnitt über die ganze Nacht**. Die anderen Spalten zeigen, wie viele Schläge er über oder unter dem Studiendurchschnitt für Erwachsene liegt. Der reicht bei Männern von 55 bis 60 bpm und bei Frauen von 59 bis 64 bpm.
+
+<div class="table-wrapper">
+    <table class="data-table compact" aria-label="Puls im Schlaf von 45 bis 80 bpm im Vergleich zum Studiendurchschnitt">
+        <thead><tr><th>Dein Puls</th><th>Männer</th><th>Frauen</th></tr></thead>
+        <tbody>
+            <tr><td>45 bpm</td><td>−10 bis 15</td><td>−14 bis 19</td></tr>
+            <tr><td>48 bpm</td><td>−7 bis 12</td><td>−11 bis 16</td></tr>
+            <tr><td>50 bpm</td><td>−5 bis 10</td><td>−9 bis 14</td></tr>
+            <tr><td>55 bpm</td><td>im Schnitt</td><td>−4 bis 9</td></tr>
+            <tr><td>58 bpm</td><td>im Schnitt</td><td>−1 bis 6</td></tr>
+            <tr><td>60 bpm</td><td>im Schnitt</td><td>im Schnitt</td></tr>
+            <tr><td>62 bpm</td><td>+2 bis 7</td><td>im Schnitt</td></tr>
+            <tr><td>65 bpm</td><td>+5 bis 10</td><td>+1 bis 6</td></tr>
+            <tr><td>68 bpm</td><td>+8 bis 13</td><td>+4 bis 9</td></tr>
+            <tr><td>70 bpm</td><td>+10 bis 15</td><td>+6 bis 11</td></tr>
+            <tr><td>72 bpm</td><td>+12 bis 17</td><td>+8 bis 13</td></tr>
+            <tr><td>75 bpm</td><td>+15 bis 20</td><td>+11 bis 16</td></tr>
+            <tr><td>78 bpm</td><td>+18 bis 23</td><td>+14 bis 19</td></tr>
+            <tr><td>80 bpm</td><td>+20 bis 25</td><td>+16 bis 21</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<a class="calc-link" href="/tools/sleeping-heart-rate-calculator/">Wert für dein Alter prüfen</a>
+
+**45 bis 50 bpm** liegen deutlich unter dem Durchschnitt. Bei fitten Erwachsenen ist das häufig, und als tiefster Wert der Nacht kommt es auch bei vielen anderen vor. Wenn dir schwindelig ist, du ohnmächtig wirst oder ungewöhnlich erschöpft bist, lass es abklären.
+
+**65 bis 72 bpm** liegen bei den meisten Frauen etwas und bei den meisten Männern deutlich über dem Durchschnitt. Für sich genommen ist das kein Warnzeichen. Entscheidend ist, ob der Wert für dich üblich ist.
+
+**75 bis 80 bpm** sind für eine ganze Nacht deutlich überdurchschnittlich. Nach Alkohol, spätem Essen, bei Fieber oder in einem warmen Zimmer kann das vorkommen. Bleibt es eine Woche oder länger so, ohne dass du den Grund kennst, oder kommen Brustschmerzen, Atemnot oder Ohnmacht dazu, sprich mit einer Ärztin oder einem Arzt.
+
+Eine einzelne Spitze sagt wenig aus: Im REM-Schlaf, beim Aufwachen oder beim Umdrehen steigt der Puls kurz an.
+
 ## Schlaf- vs. Ruheherzfrequenz
 
 Die „Ruheherzfrequenz“, wie sie von der Apple Watch gemessen wird, ist typischerweise deine niedrigste Herzfrequenz während wacher Phasen der Inaktivität. Deine Schlaf-Herzfrequenz geht noch tiefer. Die Apple Watch erfasst beides. Der tiefste Punkt tritt normalerweise während des Tiefschlafs in der ersten Nachthälfte auf, wenn die parasympathische Aktivität ihren Höhepunkt erreicht.
@@ -50,7 +86,7 @@ Während des REM-Schlafs kann die Herzfrequenz ansteigen und variabler werden �
 Das sind mittlere Schlafherzfrequenzen aus der Apple Heart and Movement Study, keine Idealwerte.
 
 <div class="table-wrapper">
-    <table class="data-table" aria-label="Durchschnittliche Apple-Watch-Schlafherzfrequenz nach Alter und Geschlecht">
+    <table class="data-table compact" aria-label="Durchschnittliche Apple-Watch-Schlafherzfrequenz nach Alter und Geschlecht">
         <thead>
             <tr>
                 <th>Alter</th>

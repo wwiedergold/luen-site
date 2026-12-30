@@ -57,9 +57,8 @@ Die praktische Schlussfolgerung ist einfach. Deine Kardio-Fitness zu verbessern,
         <tbody>
             <tr><td>Niedrig</td><td>Unter der 20. Perzentile</td><td>Verbunden mit höheren Gesundheitsrisiken</td></tr>
             <tr><td>Unterdurchschnittlich</td><td>20.–40. Perzentile</td><td>Raum für bedeutende Verbesserung</td></tr>
-            <tr><td>Durchschnittlich</td><td>40.–60. Perzentile</td><td>Typisch für mäßig aktive Erwachsene</td></tr>
-            <tr><td>Überdurchschnittlich</td><td>60.–80. Perzentile</td><td>Gute kardiovaskuläre Gesundheit</td></tr>
-            <tr><td>Hoch</td><td>Über der 80. Perzentile</td><td>Starke Fitness, positive Gesundheitsaussichten</td></tr>
+            <tr><td>Überdurchschnittlich</td><td>40.–60. Perzentile</td><td>Gute kardiovaskuläre Gesundheit</td></tr>
+            <tr><td>Hoch</td><td>Über der 60. Perzentile</td><td>Starke Fitness, positive Gesundheitsaussichten</td></tr>
         </tbody>
     </table>
 </div>

@@ -1,6 +1,10 @@
 {{ define "styles" }}
 {{ $articleCSS := resources.Get "css/article.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $articleCSS.RelPermalink }}">
+{{ if .Params.calculatorFrom }}
+{{ $calcCSS := resources.Get "css/calculator.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $calcCSS.RelPermalink }}">
+{{ end }}
 {{ if .Params.campaignCta }}
 {{ $newCSS := resources.Get "css/new-pages.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $newCSS.RelPermalink }}">
@@ -24,6 +28,13 @@
 
         <div class="rule"></div>
 
+        {{ if .Params.calculatorFrom }}
+        <section class="embedded-calc" aria-labelledby="embedded-calc-title">
+            <h2 id="embedded-calc-title">{{ .Params.calculatorTitle }}</h2>
+            {{ partial "calculator-html.html" . }}
+        </section>
+        {{ end }}
+
         <div class="article-body">
             {{ partial "article-content.html" . }}
 
@@ -37,6 +48,12 @@
 {{ end }}
 
 {{ define "scripts" }}
+{{ with .Params.calculatorFrom }}
+{{ with site.GetPage . }}
+{{ $calcJS := resources.Get .Params.calculatorJS | minify | fingerprint }}
+<script defer src="{{ $calcJS.RelPermalink }}"></script>
+{{ end }}
+{{ end }}
 {{ if .Params.campaignCta }}
 {{ $js := resources.Get "js/campaign-links.js" | minify | fingerprint }}
 <script defer src="{{ $js.RelPermalink }}" data-pt="{{ site.Params.appStoreProviderToken }}" data-ct="{{ .Params.appStoreCampaign }}"></script>

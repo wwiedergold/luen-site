@@ -1,4 +1,10 @@
-{{- $html := .Params.calculatorHTML | default "" -}}
+{{- /* An article can embed another page's calculator with calculatorFrom: "/learn/…". */ -}}
+{{- $src := . -}}
+{{- with .Params.calculatorFrom -}}
+  {{- $src = site.GetPage . -}}
+  {{- if not $src -}}{{- errorf "calculatorFrom: page %q not found" . -}}{{- end -}}
+{{- end -}}
+{{- $html := $src.Params.calculatorHTML | default "" -}}
 {{- $ct := partial "campaign-token.html" (dict "page" .) -}}
 {{- $url := partial "app-store-campaign-url.html" $ct | strings.TrimSpace | htmlUnescape | string -}}
 {{- $url = replace $url "&" "&amp;" -}}

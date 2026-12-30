@@ -224,7 +224,7 @@
         // Classification
         var levelEl = document.getElementById('result-level');
         levelEl.textContent = info.label;
-        levelEl.style.color = info.color;
+        levelEl.classList.toggle('is-long', info.label.length > 14);
 
         // Percentile badge
         var badgeEl = document.getElementById('result-percentile-badge');
