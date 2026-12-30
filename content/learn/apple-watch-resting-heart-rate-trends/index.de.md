@@ -19,6 +19,10 @@ faq:
   - question: "Erhöht Alkohol die Ruheherzfrequenz?"
     answer: "Ja, erheblich. Selbst moderater Alkoholkonsum — zwei Gläser Wein — kann die Ruheherzfrequenz am nächsten Tag um 5-10 bpm erhöhen. Der Effekt hält typischerweise 24-48 Stunden an. Alkohol stört die Schlafarchitektur und stimuliert das sympathische Nervensystem."
 related:
+  - title: "HRV nach Alter: Was ist auf der Apple Watch normal?"
+    url: "/learn/hrv-by-age/"
+  - title: "Cardioerholung auf der Apple Watch"
+    url: "/learn/apple-watch-cardio-recovery/"
   - title: "Ruheherzfrequenz nach Alter"
     url: "/learn/resting-heart-rate-by-age/"
   - title: "Wie du deine Ruheherzfrequenz senkst"

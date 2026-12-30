@@ -17,6 +17,10 @@ faq:
   - question: "Erhöht Koffein die Ruheherzfrequenz dauerhaft?"
     answer: "Nein. Koffein verursacht einen vorübergehenden Anstieg, der typischerweise innerhalb von 3-6 Stunden nachlässt. Allerdings kann starker täglicher Koffeinkonsum den Ausgangswert leicht erhöht halten. Wenn deine Ruheherzfrequenz höher als erwartet ist, ist eine Reduzierung des Koffeins einen Versuch wert."
 related:
+  - title: "Zone-2-Puls auf der Apple Watch"
+    url: "/learn/zone-2-heart-rate/"
+  - title: "HRV nach Alter: Was ist auf der Apple Watch normal?"
+    url: "/learn/hrv-by-age/"
   - title: "Ruheherzfrequenz nach Alter: Was ist normal für dich?"
     url: "/learn/resting-heart-rate-by-age/"
   - title: "Was ist eine normale Ruheherzfrequenz?"

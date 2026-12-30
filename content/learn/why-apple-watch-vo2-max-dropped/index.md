@@ -21,6 +21,8 @@ faq:
   - question: "Can sleep and stress lower my VO2 Max on Apple Watch?"
     answer: "Yes. Poor sleep, chronic stress, illness, and overtraining can genuinely reduce cardiovascular efficiency, which your Apple Watch may detect as a VO2 Max decline. If your reading has been dropping gradually over several weeks alongside lifestyle changes, the Watch may be reflecting a real change in your fitness."
 related:
+  - title: "Cardio Recovery on Apple Watch"
+    url: "/learn/apple-watch-cardio-recovery/"
   - title: "How Accurate Is Apple Watch VO2 Max?"
     url: "/learn/apple-watch-vo2-max-accuracy/"
   - title: "How to Improve Your VO2 Max: What Actually Works"

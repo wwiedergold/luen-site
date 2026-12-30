@@ -67,6 +67,10 @@ Luen publishes free educational content on cardiovascular fitness:
 - Apple Watch VO2 Max Accuracy: https://luen.app/learn/apple-watch-vo2-max-accuracy/
 - What Is Cardio Fitness: https://luen.app/learn/what-is-cardio-fitness/
 - Resting Heart Rate by Age: https://luen.app/learn/resting-heart-rate-by-age/
+- HRV by Age: What Is Normal on Apple Watch?: https://luen.app/learn/hrv-by-age/
+- Cardio Recovery on Apple Watch: https://luen.app/learn/apple-watch-cardio-recovery/
+- Zone 2 Heart Rate on Apple Watch: https://luen.app/learn/zone-2-heart-rate/
+- Time in Daylight on Apple Watch: https://luen.app/learn/apple-watch-time-in-daylight/
 - Normal Resting Heart Rate: https://luen.app/learn/normal-resting-heart-rate/
 - How to Lower Resting Heart Rate: https://luen.app/learn/how-to-lower-resting-heart-rate/
 - Resting Heart Rate While Sleeping: https://luen.app/learn/resting-heart-rate-while-sleeping/

@@ -17,6 +17,8 @@ faq:
   - question: "What is the fastest way to improve VO2 Max without running?"
     answer: "High-intensity interval training on a bike or rowing machine, combined with longer Zone 2 sessions 2-3 times per week. Most people see meaningful improvement within 6-8 weeks of consistent training."
 related:
+  - title: "Zone 2 Heart Rate on Apple Watch"
+    url: "/learn/zone-2-heart-rate/"
   - title: "How to Improve Your VO2 Max: What Actually Works"
     url: "/learn/how-to-improve-vo2-max/"
   - title: "VO2 Max by Age and Gender: Where Do You Stand?"

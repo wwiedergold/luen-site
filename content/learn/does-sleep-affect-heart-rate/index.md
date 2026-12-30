@@ -17,6 +17,10 @@ faq:
   - question: "Can better sleep improve my VO2 Max?"
     answer: "Indirectly, yes. Quality sleep enables better recovery from exercise, which is when your body actually builds cardiovascular fitness. Poor sleep limits your body's ability to adapt to training, slowing VO2 Max improvement."
 related:
+  - title: "HRV by Age: What Is Normal on Apple Watch?"
+    url: "/learn/hrv-by-age/"
+  - title: "Time in Daylight on Apple Watch"
+    url: "/learn/apple-watch-time-in-daylight/"
   - title: "Resting Heart Rate While Sleeping: What Is Normal?"
     url: "/learn/resting-heart-rate-while-sleeping/"
   - title: "How to Lower Your Resting Heart Rate"

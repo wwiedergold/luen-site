@@ -19,6 +19,8 @@ faq:
   - question: "What does Apple Watch resting heart rate measure?"
     answer: "Apple Watch calculates resting heart rate from the lowest sedentary readings throughout the day while you're awake — it's not the same as sleeping heart rate. It uses background measurements when the accelerometer detects you're still. Your resting heart rate value may change during the day as more measurements are collected."
 related:
+  - title: "HRV by Age: What Is Normal on Apple Watch?"
+    url: "/learn/hrv-by-age/"
   - title: "Sleeping Heart Rate Calculator"
     url: "/tools/sleeping-heart-rate-calculator/"
   - title: "Resting Heart Rate by Age: What's Normal for You?"

@@ -17,6 +17,8 @@ faq:
   - question: "Wie schnell kann man seine Ruheherzfrequenz verbessern?"
     answer: "Mit konsequentem aeroben Training, 3 bis 5 Einheiten pro Woche, bemerken die meisten innerhalb von 4–8 Wochen spürbare Veränderungen. Wer von einem höheren Ausgangswert startet, sieht oft die größten anfänglichen Rückgänge. Die Verbesserung flacht mit der Zeit ab, aber die Vorteile des fortgesetzten Trainings sind kumulativ."
 related:
+  - title: "HRV nach Alter: Was ist auf der Apple Watch normal?"
+    url: "/learn/hrv-by-age/"
   - title: "Was ist eine normale Ruheherzfrequenz?"
     url: "/learn/normal-resting-heart-rate/"
   - title: "Wie du deine Ruheherzfrequenz senkst"

@@ -17,6 +17,8 @@ faq:
   - question: "Verfolgt die Apple Watch die VO2 Max Verbesserung im Zeitverlauf?"
     answer: "Ja. Die Apple Watch zeichnet VO2 Max Schätzungen nach qualifizierenden Outdoor-Workouts auf und du kannst Trends in der Health-App oder in Apps wie Luen einsehen. Die Schätzung wird schrittweise aktualisiert, wenn sich deine Fitness verändert."
 related:
+  - title: "Zone-2-Puls auf der Apple Watch"
+    url: "/learn/zone-2-heart-rate/"
   - title: "VO2 Max nach Alter und Geschlecht: Wo stehst du?"
     url: "/learn/vo2-max-by-age-and-gender/"
   - title: "Wie genau ist die VO2 Max der Apple Watch?"

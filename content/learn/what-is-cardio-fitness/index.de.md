@@ -17,6 +17,8 @@ faq:
   - question: "Kann man die Kardio-Fitness in jedem Alter verbessern?"
     answer: "Ja. Forschungsergebnisse zeigen, dass bedeutende Verbesserungen in jedem Alter durch regelmäßiges aerobes Training möglich sind. Anfänger sehen die schnellsten Fortschritte, aber auch fitte Personen in ihren 60ern und 70ern können mit regelmäßigem Training Fortschritte erzielen."
 related:
+  - title: "Cardioerholung auf der Apple Watch"
+    url: "/learn/apple-watch-cardio-recovery/"
   - title: "VO2 Max nach Alter und Geschlecht: Wo stehst du?"
     url: "/learn/vo2-max-by-age-and-gender/"
   - title: "Wie du deine VO2 Max verbesserst: Was wirklich funktioniert"
