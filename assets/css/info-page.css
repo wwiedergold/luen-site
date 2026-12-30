@@ -1,41 +1,7 @@
-/* Content for info pages (privacy, support, imprint) */
-.page-content {
-    padding: 64px 0 80px;
-}
-.page-content h2 {
-    font-size: 28px;
-    font-weight: 700;
-    letter-spacing: -0.5px;
-    margin-bottom: 24px;
-    color: var(--color-text);
-}
-.page-content h3 {
-    font-size: 16px;
-    font-weight: 600;
-    margin: 32px 0 12px;
-    color: var(--color-text);
-}
-.page-content h3:first-of-type {
-    margin-top: 0;
-}
-.page-content p, .page-content li {
-    font-size: 15px;
-    color: var(--color-text-secondary);
-    margin-bottom: 12px;
-    line-height: 1.7;
-}
-.page-content ul {
-    padding-left: 20px;
-    margin-bottom: 12px;
-}
-.page-content li {
-    margin-bottom: 6px;
-}
-.page-content a {
-    color: var(--color-accent);
-    text-decoration: underline;
-    text-underline-offset: 2px;
-}
-.page-content a:hover {
-    text-decoration: underline;
-}
+/* Datenschutz, Impressum, Support */
+.page-content{padding:64px 0 0}
+.page-content h1{font-size:clamp(36px,6vw,50px);font-weight:600;letter-spacing:-.04em;line-height:1.06;margin-bottom:20px}
+.page-content h2{font-size:clamp(26px,4vw,34px);font-weight:600;letter-spacing:-.03em;line-height:1.15;margin-bottom:20px}
+.page-content h3{font-size:19px;font-weight:600;letter-spacing:-.01em;margin:34px 0 10px}.page-content h3:first-of-type{margin-top:0}
+.page-content p,.page-content li{font-size:17px;color:var(--color-text-secondary);margin-bottom:14px;line-height:1.65}
+.page-content ul{padding-left:20px;margin-bottom:14px}.page-content li{margin-bottom:6px}
