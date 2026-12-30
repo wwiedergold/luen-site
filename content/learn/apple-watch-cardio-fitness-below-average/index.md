@@ -4,7 +4,9 @@ seoTitle: "Low Cardio Fitness on Apple Watch: Meaning & Next Steps"
 description: "Apple Watch says your cardio fitness is low? See what Low and Below Average mean for your age and sex, when a reading is off, and how to improve it."
 subtitle: "What Low and Below Average mean, why a reading can be off, and what to do next."
 date: 2026-02-20
-lastmod: 2026-12-29
+lastmod: 2026-12-30
+calculatorFrom: "/learn/cardio-fitness-level-checker"
+calculatorTitle: "Check your number"
 ogTitle: "Low Cardio Fitness on Apple Watch: Meaning & Next Steps"
 sitemap:
   priority: 0.8
@@ -29,17 +31,33 @@ related:
     url: "/tools/vo2-max-percentile-calculator/"
 ---
 
-If your Apple Watch says your [cardio fitness](/learn/what-is-cardio-fitness/) is **Low** or **Below Average**, it means your estimated VO2 Max sits in roughly the bottom 20% or the 20–40% range for your age and sex. That label is common, and it is not always a true picture of your fitness: Apple Watch estimates VO2 Max only from outdoor walks, runs, and hikes. Use the [Cardio Fitness Level Checker](/learn/cardio-fitness-level-checker/) to see where your number falls, then use the checks below to decide whether the reading is reliable.
+If your Apple Watch says your [cardio fitness](/learn/what-is-cardio-fitness/) is **Low** or **Below Average**, it means your estimated VO2 Max sits in roughly the bottom 20% or the 20–40% range for your age and sex. That label is common, and it is not always a true picture of your fitness: Apple Watch estimates VO2 Max only from outdoor walks, runs, and hikes. Enter your number in the checker above to see where it falls and how far away the next level is. Then use the points below to decide whether the reading is reliable.
 
 ## What Below Average Actually Means
 
-Apple compares your estimated VO2 Max against population data for your age and sex, drawn from the Fitness Registry and the Importance of Exercise National Database (FRIEND). "Below Average" means you fall in the lower 20-40% range. "Low" means you are in the bottom 20%. These classifications are based on the same [percentile data](/learn/vo2-max-by-age-and-gender/) used by researchers and clinicians.
+Apple compares your estimated VO2 Max with people of your age and sex and sorts it into four levels. There is no plain "average" level, so a value just under the middle already reads as Below Average.
+
+<div class="table-wrapper">
+    <table class="data-table compact" aria-label="Apple Watch cardio fitness levels">
+        <thead><tr><th>Level</th><th>Where you sit in your group</th></tr></thead>
+        <tbody>
+            <tr><td>Low</td><td>About the bottom 20%</td></tr>
+            <tr><td>Below Average</td><td>About 20–40%</td></tr>
+            <tr><td>Above Average</td><td>About 40–60%</td></tr>
+            <tr><td>High</td><td>Above about 60%</td></tr>
+        </tbody>
+    </table>
+</div>
+
+These bands and our checker are approximations based on the FRIEND registry, the same source as our [VO2 Max tables by age](/learn/vo2-max-by-age-and-gender/). Your exact cutoffs are in the Health app under Cardio Fitness.
+
+The notification is a separate matter. Since iOS 26.2 it goes out when your estimate stays in the lowest fifth for your age and sex, measured against the Apple Heart and Movement Study ([Apple, December 2026](https://www.apple.com/health/pdf/Using_Apple_Watch_and_iPhone_to_estimate_Cardio_Fitness_with_VO2_max.pdf)).
 
 The classification itself is straightforward. But the estimate feeding into it may not be accurate, which is where the confusion starts.
 
 ## Why Your Reading Might Be Wrong
 
-This is the most important section. Several common scenarios produce artificially low VO2 Max readings on Apple Watch:
+This is the most important section. Several common situations push a VO2 Max reading on Apple Watch away from your real fitness, usually downward:
 
 **You mostly exercise indoors.** Apple Watch only estimates VO2 Max during outdoor walk, run, or hike workouts. If you do CrossFit, spin classes, indoor running, swimming, or weight training, none of those sessions contribute to your VO2 Max estimate. Your reading may be based on limited or outdated data.
 
@@ -47,7 +65,7 @@ This is the most important section. Several common scenarios produce artificiall
 
 **Your watch is loose or positioned incorrectly.** Optical heart rate sensors need consistent skin contact. A loose band produces noisy heart rate data that can push the estimate in either direction.
 
-**You take heart rate medications.** Beta blockers and similar medications limit how high your heart rate can go, which affects the submaximal prediction model Apple Watch uses.
+**You take heart rate medications.** Beta blockers and some calcium channel blockers limit how high your heart rate can go. If they are not entered under Health Details, the estimate tends to come out too **high**, not too low. Do not change a medication because of this number.
 
 **You have not done enough qualifying workouts.** If your most recent qualifying outdoor workout was weeks or months ago, the estimate may simply be stale.
 
@@ -60,5 +78,7 @@ The [strategies for improving VO2 Max](/learn/how-to-improve-vo2-max/) are strai
 ## How to Get a More Accurate Reading
 
 Do a dedicated 20+ minute outdoor walk or run at a steady, moderately brisk pace on flat ground. Do this when you are fresh, not after another workout. Wear your watch snugly. Repeat 3-5 times over 2 weeks. This gives Apple Watch the cleanest possible signal for its VO2 Max estimation.
+
+On iPhone 15 Pro, 15 Pro Max, and all iPhone 16 or later models, iOS 27.3 also adds a guided Step Test: you step in place for six minutes while the camera follows your movement and your watch measures your heart rate. That gives you a second estimate without an outdoor workout.
 
 [Luen](/) shows your VO2 Max trend alongside your daily habits, so you can see whether your reading is improving over time and what patterns correlate with the changes.

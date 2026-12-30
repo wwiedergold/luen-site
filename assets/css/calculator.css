@@ -31,3 +31,4 @@
 .whatif-result,.result-cta p{font-size:16px;color:var(--color-text-secondary);line-height:1.6;margin-top:8px}
 .result-cta p{margin:0 0 18px}.whatif-result strong,.result-cta strong{color:var(--color-text);font-weight:600}
 @media(max-width:600px){.calculator,.result-card{padding:24px 20px}.whatif-row{flex-wrap:wrap}.whatif-value{min-width:0}}
+.result-percentile.is-long{font-size:clamp(20px,6.4vw,46px);line-height:1.25}
