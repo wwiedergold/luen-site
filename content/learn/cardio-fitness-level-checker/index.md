@@ -99,7 +99,7 @@ This tool estimates your Apple Watch [cardio fitness](/learn/what-is-cardio-fitn
 
 Apple Watch uses the same underlying population data to classify your cardio fitness. The thresholds vary by age and sex, so a "High" VO2 Max for a 60-year-old is different from a "High" for a 25-year-old. For ages between decades, this tool interpolates the thresholds to give you a smooth classification.
 
-If you want to see your exact percentile ranking within your age group, use our [VO2 Max Percentile Calculator](/tools/vo2-max-percentile-calculator/), which provides finer-grained percentile data based on ACSM norms.
+If you want to see your exact percentile ranking within your age group, use our [VO2 Max Percentile Calculator](/tools/vo2-max-percentile-calculator/), which provides finer-grained percentiles from the same registry.
 
 ## What the Levels Mean
 

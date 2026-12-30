@@ -99,7 +99,7 @@ Dieses Tool schätzt deine Apple Watch [Kardio-Fitness](/learn/what-is-cardio-fi
 
 Die Apple Watch verwendet dieselben zugrunde liegenden Bevölkerungsdaten zur Einstufung deiner Kardio-Fitness. Die Schwellenwerte variieren nach Alter und Geschlecht, sodass eine "Hohe" VO2 Max für einen 60-Jährigen anders ist als für einen 25-Jährigen. Für Alter zwischen Jahrzehnten interpoliert dieses Tool die Schwellenwerte für eine glatte Einstufung.
 
-Wenn du deine genaue Perzentil-Einordnung innerhalb deiner Altersgruppe sehen möchtest, nutze unseren [VO2 Max Perzentil-Rechner](/tools/vo2-max-percentile-calculator/), der feinere Perzentildaten basierend auf ACSM-Normen liefert.
+Wenn du deine genaue Perzentil-Einordnung innerhalb deiner Altersgruppe sehen möchtest, nutze unseren [VO2 Max Perzentil-Rechner](/tools/vo2-max-percentile-calculator/), der feinere Perzentile aus demselben Register liefert.
 
 ## Was die Stufen bedeuten
 

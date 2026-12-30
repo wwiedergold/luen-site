@@ -1,7 +1,7 @@
 ---
 title: "VO2 Max Percentile Calculator"
 seoTitle: "VO2 Max Percentile Calculator — Check Your Fitness Level"
-description: "Find your VO2 Max percentile by age and gender. Enter your score and see how your cardio fitness compares to others. Based on ACSM data."
+description: "Find your VO2 Max percentile by age and gender. Enter your score and see how your cardio fitness compares to others. Based on the FRIEND registry."
 subtitle: "Enter your age, sex, and VO2 Max to see how your cardio fitness compares to others in your age group."
 ogTitle: "VO2 Max Percentile Calculator by Age and Gender"
 jsonLd: true
@@ -81,7 +81,7 @@ faq:
   - question: "Does VO2 Max differ between men and women?"
     answer: "Yes. Men typically have higher VO2 Max values than women of the same age, primarily due to differences in body composition, hemoglobin levels, and heart size. This calculator uses sex-specific percentile tables so your comparison is accurate."
   - question: "What data is this calculator based on?"
-    answer: "The percentile rankings are based on normative data from the American College of Sports Medicine (ACSM) Guidelines for Exercise Testing and Prescription, which categorizes cardiorespiratory fitness by age and sex across population-level data."
+    answer: "The percentiles come from the FRIEND registry (Fitness Registry and the Importance of Exercise National Database), published by Kaminsky et al. in Mayo Clinic Proceedings in 2015. It covers ages 20 to 79. If you are 80 or older, you are compared with the 70 to 79 group. The Luen app uses the same table."
   - question: "Can I improve my VO2 Max after 40 or 50?"
     answer: "Yes. Consistent aerobic exercise produces measurable improvements at any age. Studies show 5-10% gains over 8-12 weeks in adults over 50. Both high-intensity intervals and steady-state cardio are effective. Read our guide on how to improve your VO2 Max."
 related:
@@ -118,8 +118,8 @@ VO2 Max measures the maximum amount of oxygen your body can use during intense e
             <tr><td>95th+</td><td>Superior</td><td>Elite cardio fitness. Typical of trained endurance athletes.</td></tr>
             <tr><td>80th-94th</td><td>Excellent</td><td>Well above average. Strong cardiovascular health.</td></tr>
             <tr><td>60th-79th</td><td>Good</td><td>Above average. Consistent exercise is clearly paying off.</td></tr>
-            <tr><td>40th-59th</td><td>Above Average</td><td>Better than most. Room to improve with more targeted training.</td></tr>
-            <tr><td>20th-39th</td><td>Average</td><td>In the middle of the pack. Regular cardio can move you up.</td></tr>
+            <tr><td>40th-59th</td><td>Average</td><td>Close to the middle of your age group. Room to improve with more targeted training.</td></tr>
+            <tr><td>20th-39th</td><td>Slightly Below Average</td><td>A little below the middle. Regular cardio can move you up.</td></tr>
             <tr><td>5th-19th</td><td>Below Average</td><td>Lower fitness than most peers. A consistent routine will help.</td></tr>
             <tr><td>Below 5th</td><td>Poor</td><td>Consider starting a structured exercise program.</td></tr>
         </tbody>
@@ -138,34 +138,35 @@ VO2 Max measures the maximum amount of oxygen your body can use during intense e
 
 ## VO2 Max Ranges by Age and Gender
 
-The table below shows the ACSM classification ranges for VO2 Max by age group for men. For the full female chart, see our [VO2 Max by age and gender](/learn/vo2-max-by-age-and-gender/) reference page.
+The table below shows VO2 Max percentiles by age group for men. For the full female chart, see our [VO2 Max by age and gender](/learn/vo2-max-by-age-and-gender/) reference page.
 
 <div class="table-wrapper">
-    <table class="data-table" aria-label="VO2 Max classification for males by age group">
-        <caption>VO2 Max Classification - Male (ml/kg/min)</caption>
+    <table class="data-table" aria-label="VO2 Max percentiles for men by age group">
+        <caption>VO2 Max percentiles for men by age group (ml/kg/min)</caption>
         <thead>
             <tr>
                 <th>Age</th>
-                <th>Poor</th>
-                <th>Below Avg</th>
-                <th>Average</th>
-                <th>Good</th>
-                <th>Excellent</th>
-                <th>Superior</th>
+                <th>5th</th>
+                <th>10th</th>
+                <th>25th</th>
+                <th>50th</th>
+                <th>75th</th>
+                <th>90th</th>
+                <th>95th</th>
             </tr>
         </thead>
         <tbody>
-            <tr><td>20-29</td><td>&lt;33</td><td>33-36</td><td>37-42</td><td>47-52</td><td>53-56</td><td>&gt;56</td></tr>
-            <tr><td>30-39</td><td>&lt;32</td><td>32-35</td><td>36-41</td><td>45-49</td><td>50-54</td><td>&gt;54</td></tr>
-            <tr><td>40-49</td><td>&lt;30</td><td>30-34</td><td>34-39</td><td>44-48</td><td>48-52</td><td>&gt;52</td></tr>
-            <tr><td>50-59</td><td>&lt;26</td><td>26-30</td><td>30-36</td><td>41-45</td><td>45-49</td><td>&gt;49</td></tr>
-            <tr><td>60-69</td><td>&lt;21</td><td>21-26</td><td>26-32</td><td>37-41</td><td>41-45</td><td>&gt;45</td></tr>
-            <tr><td>70+</td><td>&lt;18</td><td>18-23</td><td>23-29</td><td>33-37</td><td>37-41</td><td>&gt;41</td></tr>
+            <tr><td>20–29</td><td>29.0</td><td>32.1</td><td>40.1</td><td>48.0</td><td>55.2</td><td>61.8</td><td>66.3</td></tr>
+            <tr><td>30–39</td><td>27.2</td><td>30.2</td><td>35.9</td><td>42.4</td><td>49.2</td><td>56.5</td><td>59.8</td></tr>
+            <tr><td>40–49</td><td>24.2</td><td>26.8</td><td>31.9</td><td>37.8</td><td>45.0</td><td>52.1</td><td>55.6</td></tr>
+            <tr><td>50–59</td><td>20.9</td><td>22.8</td><td>27.1</td><td>32.6</td><td>39.7</td><td>45.6</td><td>50.7</td></tr>
+            <tr><td>60–69</td><td>17.4</td><td>19.8</td><td>23.7</td><td>28.2</td><td>34.5</td><td>40.3</td><td>43.0</td></tr>
+            <tr><td>70–79</td><td>16.3</td><td>17.1</td><td>20.4</td><td>24.4</td><td>30.4</td><td>36.6</td><td>39.7</td></tr>
         </tbody>
     </table>
 </div>
 
-Values in ml/kg/min. Source: ACSM's Guidelines for Exercise Testing and Prescription.
+Values in ml/kg/min. Columns are percentiles: the 50th is the middle of the age group. Source: FRIEND registry, Kaminsky et al., Mayo Clinic Proceedings 2015, treadmill tests in the lab.
 
 ## How to Improve Your VO2 Max
 

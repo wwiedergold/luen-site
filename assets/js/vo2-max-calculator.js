@@ -1,22 +1,24 @@
 (function() {
     'use strict';
 
+    // FRIEND registry, Kaminsky LA et al., Mayo Clin Proc. 2015;90(11):1515-1523. Same table as the Luen app.
+    // Pairs of [VO2 Max, percentile]. The registry covers ages 20 to 79.
     var DATA = {
         male: {
-            '20-29': [[20,1],[33.0,5],[34.7,10],[36.5,20],[39.5,30],[42.5,40],[44.5,50],[46.5,60],[49.5,70],[52.5,80],[54.3,90],[56.0,95],[62,99]],
-            '30-39': [[18,1],[31.5,5],[33.5,10],[35.5,20],[38.2,30],[41.0,40],[43.0,50],[45.0,60],[47.2,70],[49.5,80],[51.8,90],[54.0,95],[60,99]],
-            '40-49': [[16,1],[30.2,5],[31.9,10],[33.6,20],[36.3,30],[39.0,40],[41.4,50],[43.8,60],[45.9,70],[48.1,80],[50.1,90],[52.0,95],[58,99]],
-            '50-59': [[14,1],[26.1,5],[28.2,10],[30.2,20],[33.0,30],[35.8,40],[38.4,50],[41.0,60],[43.2,70],[45.4,80],[47.2,90],[49.0,95],[55,99]],
-            '60-69': [[12,1],[20.5,5],[23.3,10],[26.1,20],[29.2,30],[32.3,40],[34.4,50],[36.5,60],[38.7,70],[41.0,80],[43.0,90],[45.0,95],[52,99]],
-            '70+':   [[10,1],[17.5,5],[20.3,10],[23.1,20],[26.1,30],[29.1,40],[31.1,50],[33.1,60],[35.1,70],[37.1,80],[39.1,90],[41.0,95],[48,99]]
+            '20-29': [[29.0,5],[32.1,10],[40.1,25],[48.0,50],[55.2,75],[61.8,90],[66.3,95]],
+            '30-39': [[27.2,5],[30.2,10],[35.9,25],[42.4,50],[49.2,75],[56.5,90],[59.8,95]],
+            '40-49': [[24.2,5],[26.8,10],[31.9,25],[37.8,50],[45.0,75],[52.1,90],[55.6,95]],
+            '50-59': [[20.9,5],[22.8,10],[27.1,25],[32.6,50],[39.7,75],[45.6,90],[50.7,95]],
+            '60-69': [[17.4,5],[19.8,10],[23.7,25],[28.2,50],[34.5,75],[40.3,90],[43.0,95]],
+            '70+': [[16.3,5],[17.1,10],[20.4,25],[24.4,50],[30.4,75],[36.6,90],[39.7,95]]
         },
         female: {
-            '20-29': [[14,1],[23.6,5],[26.3,10],[29.0,20],[31.0,30],[33.0,40],[35.0,50],[37.0,60],[39.0,70],[41.1,80],[42.7,90],[44.2,95],[50,99]],
-            '30-39': [[12,1],[22.8,5],[24.9,10],[27.0,20],[29.3,30],[31.5,40],[33.6,50],[35.7,60],[37.9,70],[40.1,80],[41.3,90],[42.4,95],[48,99]],
-            '40-49': [[12,1],[21.0,5],[22.8,10],[24.5,20],[26.7,30],[29.0,40],[30.9,50],[32.9,60],[34.9,70],[37.0,80],[38.5,90],[40.0,95],[46,99]],
-            '50-59': [[10,1],[20.2,5],[21.5,10],[22.8,20],[24.9,30],[27.0,40],[29.2,50],[31.5,60],[33.6,70],[35.8,80],[36.9,90],[38.0,95],[44,99]],
-            '60-69': [[10,1],[17.5,5],[18.8,10],[20.2,20],[22.3,30],[24.5,40],[26.3,50],[28.1,60],[30.1,70],[32.1,80],[33.6,90],[35.0,95],[42,99]],
-            '70+':   [[8,1],[15.0,5],[16.2,10],[17.5,20],[19.8,30],[22.1,40],[23.6,50],[25.1,60],[27.1,70],[29.1,80],[30.6,90],[32.0,95],[38,99]]
+            '20-29': [[21.7,5],[23.9,10],[30.5,25],[37.6,50],[44.7,75],[51.3,90],[56.0,95]],
+            '30-39': [[19.0,5],[20.9,10],[25.3,25],[30.2,50],[36.1,75],[41.4,90],[45.8,95]],
+            '40-49': [[17.0,5],[18.8,10],[22.1,25],[26.7,50],[32.4,75],[38.4,90],[41.7,95]],
+            '50-59': [[16.0,5],[17.3,10],[19.9,25],[23.4,50],[27.6,75],[32.0,90],[35.9,95]],
+            '60-69': [[13.4,5],[14.6,10],[17.2,25],[20.0,50],[23.8,75],[27.0,90],[29.4,95]],
+            '70+': [[13.1,5],[13.6,10],[15.6,25],[18.3,50],[20.8,75],[23.1,90],[24.1,95]]
         }
     };
 
@@ -46,7 +48,7 @@
     function getMedian(table) {
         for (var i = 0; i < table.length - 1; i++) {
             if (table[i][1] <= 50 && table[i + 1][1] >= 50) {
-                return table[i + 1][0];
+                return table[i][1] === 50 ? table[i][0] : table[i + 1][0];
             }
         }
         return table[Math.floor(table.length / 2)][0];
@@ -59,16 +61,16 @@
             if (pct >= 95) return { label: 'Hervorragend', bg: '#D4EDED', color: '#2F6F6F' };
             if (pct >= 80) return { label: 'Ausgezeichnet', bg: '#D4EDED', color: '#2F6F6F' };
             if (pct >= 60) return { label: 'Gut', bg: '#DFF0D8', color: '#3C763D' };
-            if (pct >= 40) return { label: 'Überdurchschnittlich', bg: '#DFF0D8', color: '#3C763D' };
-            if (pct >= 20) return { label: 'Durchschnitt', bg: '#FFF3CD', color: '#856404' };
+            if (pct >= 40) return { label: 'Durchschnitt', bg: '#FFF3CD', color: '#856404' };
+            if (pct >= 20) return { label: 'Leicht unter Durchschnitt', bg: '#FFF3CD', color: '#856404' };
             if (pct >= 5)  return { label: 'Unterdurchschnittlich', bg: '#F0DEDE', color: '#8B4A4A' };
             return { label: 'Schlecht', bg: '#F0DEDE', color: '#8B4A4A' };
         }
         if (pct >= 95) return { label: 'Superior', bg: '#D4EDED', color: '#2F6F6F' };
         if (pct >= 80) return { label: 'Excellent', bg: '#D4EDED', color: '#2F6F6F' };
         if (pct >= 60) return { label: 'Good', bg: '#DFF0D8', color: '#3C763D' };
-        if (pct >= 40) return { label: 'Above Average', bg: '#DFF0D8', color: '#3C763D' };
-        if (pct >= 20) return { label: 'Average', bg: '#FFF3CD', color: '#856404' };
+        if (pct >= 40) return { label: 'Average', bg: '#FFF3CD', color: '#856404' };
+        if (pct >= 20) return { label: 'Slightly Below Average', bg: '#FFF3CD', color: '#856404' };
         if (pct >= 5)  return { label: 'Below Average', bg: '#F0DEDE', color: '#8B4A4A' };
         return { label: 'Poor', bg: '#F0DEDE', color: '#8B4A4A' };
     }
@@ -79,8 +81,8 @@
             if (pct >= 95) return 'Deine VO2 Max liegt in den oberen 5 % der ' + groupDe + ' deines Alters. Diese Cardiofitness ist typisch für trainierte Ausdauersportler.';
             if (pct >= 80) return 'Deine VO2 Max spricht für eine ausgezeichnete kardiovaskuläre Fitness. Du bist fitter als etwa ' + pct + ' % der ' + groupDe + ' deines Alters.';
             if (pct >= 60) return 'Deine VO2 Max liegt über dem Durchschnitt. Du bist fitter als etwa ' + pct + ' % der ' + groupDe + ' deines Alters. Regelmäßiges Training kann sie weiter steigern.';
-            if (pct >= 40) return 'Deine VO2 Max liegt über dem Mittelwert für ' + groupDe + ' deines Alters. Hochintensive Intervalle können weitere Verbesserungen bringen.';
-            if (pct >= 20) return 'Deine VO2 Max liegt im Durchschnittsbereich für ' + groupDe + ' deines Alters. Regelmäßiges aerobes Training kann sie in 6–12 Wochen verbessern.';
+            if (pct >= 40) return 'Deine VO2 Max liegt nahe der Mitte für ' + groupDe + ' deines Alters. Hochintensive Intervalle können weitere Verbesserungen bringen.';
+            if (pct >= 20) return 'Deine VO2 Max liegt etwas unter der Mitte für ' + groupDe + ' deines Alters. Regelmäßiges aerobes Training kann sie in 6–12 Wochen verbessern.';
             if (pct >= 5)  return 'Deine VO2 Max ist unterdurchschnittlich für ' + groupDe + ' deines Alters. Eine konstante aerobe Routine 3–5 Mal pro Woche kann einen spürbaren Unterschied machen.';
             return 'Deine VO2 Max ist niedriger als bei den meisten ' + groupDe + ' deines Alters. Erwäge ein strukturiertes Trainingsprogramm und sprich mit deinem Arzt.';
         }
@@ -88,8 +90,8 @@
         if (pct >= 95) return 'Your VO2 Max is in the top 5% of ' + group + ' your age. This level of cardio fitness is typical of trained endurance athletes.';
         if (pct >= 80) return 'Your VO2 Max indicates excellent cardiovascular fitness. You are fitter than roughly ' + pct + '% of ' + group + ' your age.';
         if (pct >= 60) return 'Your VO2 Max is above average. You are fitter than roughly ' + pct + '% of ' + group + ' your age. Consistent training can push this higher.';
-        if (pct >= 40) return 'Your VO2 Max is above the midpoint for ' + group + ' your age. Adding high-intensity intervals to your routine can drive further improvement.';
-        if (pct >= 20) return 'Your VO2 Max is in the average range for ' + group + ' your age. Regular aerobic exercise can improve this over 6-12 weeks.';
+        if (pct >= 40) return 'Your VO2 Max is close to the midpoint for ' + group + ' your age. Adding high-intensity intervals to your routine can drive further improvement.';
+        if (pct >= 20) return 'Your VO2 Max is slightly below the midpoint for ' + group + ' your age. Regular aerobic exercise can improve this over 6-12 weeks.';
         if (pct >= 5)  return 'Your VO2 Max is below average for ' + group + ' your age. A consistent aerobic exercise routine 3-5 times per week can make a meaningful difference.';
         return 'Your VO2 Max is lower than most ' + group + ' your age. Consider starting a structured exercise program and speaking with your doctor.';
     }

@@ -4,15 +4,15 @@ seoTitle: "VO2 Max by Age: Percentile Chart for Men and Women"
 description: "VO2 Max by age and sex, with percentile ranges for men and women from the 20s through the 70s. Compare your Apple Watch number with a free calculator."
 subtitle: "Percentile ranges for men and women, from your 20s through your 70s and beyond."
 date: 2026-02-09
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 ogTitle: "VO2 Max by Age and Gender: Where Do You Stand?"
 sitemap:
   priority: 0.8
   changefreq: monthly
 faq:
   - question: "What is a good VO2 Max for my age?"
-    answer: "A \"good\" VO2 Max is at or above the 50th percentile for your age and sex. For men aged 30-39, that's approximately 40-44 mL/kg/min. For women aged 30-39, approximately 31-35 mL/kg/min. Above the 75th percentile is considered excellent. Use our VO2 Max Percentile Calculator to check your exact ranking."
-  - question: "What are the ACSM VO2 Max percentiles by age?"
+    answer: "A \"good\" VO2 Max is at or above the 50th percentile for your age and sex. For men aged 30-39, that's about 42 mL/kg/min. For women aged 30-39, about 30 mL/kg/min. Above the 75th percentile is considered excellent. Use our VO2 Max Percentile Calculator to check your exact ranking."
+  - question: "Where do VO2 Max percentiles by age come from?"
     answer: "The most widely used VO2 Max percentile data comes from the FRIEND (Fitness Registry and the Importance of Exercise National Database), published in the Mayo Clinic Proceedings. It provides percentile rankings by sex for each decade from 20-79 years. The 50th percentile for men ranges from about 48 mL/kg/min at age 20-29 down to about 24 mL/kg/min at age 70-79."
   - question: "How does VO2 Max change with age?"
     answer: "VO2 Max declines approximately 10% per decade after age 25-30 in sedentary individuals. However, consistent aerobic training can slow this decline significantly. Active 60-year-olds can maintain VO2 Max levels comparable to sedentary 30-year-olds."
@@ -33,67 +33,67 @@ related:
     url: "/tools/vo2-max-percentile-calculator/"
 ---
 
-A good VO2 Max depends on age and sex. For a 40-year-old man, above about 39 ml/kg/min is above average. For a 40-year-old woman, above about 29 ml/kg/min is ahead of the midpoint. The tables below list VO2 Max ranges by age group for men and women, based on ACSM data. For an exact percentile, use the [VO2 Max percentile calculator](/tools/vo2-max-percentile-calculator/). To see Apple Watch's Low to High label, use the [Cardio Fitness Level Checker](/learn/cardio-fitness-level-checker/).
+A good VO2 Max depends on age and sex. For a 40-year-old man, the middle of the age group is about 38 ml/kg/min. For a 40-year-old woman, it is about 27 ml/kg/min. The tables below list VO2 Max percentiles by age group for men and women, based on the FRIEND registry, the same data the Luen app uses. For an exact percentile, use the [VO2 Max percentile calculator](/tools/vo2-max-percentile-calculator/). To see Apple Watch's Low to High label, use the [Cardio Fitness Level Checker](/learn/cardio-fitness-level-checker/).
 
 VO2 Max measures the maximum amount of oxygen your body can use during intense exercise, expressed in milliliters per kilogram of body weight per minute (ml/kg/min). It is one of the strongest markers of [cardiovascular fitness](/why) and is closely linked to all-cause mortality. Higher is better, and it declines naturally with age, roughly 1% per year after 30. But that decline is not fixed. Training can slow it, stop it, or reverse it.
 
 ## VO2 Max Chart: Male
 
 <div class="table-wrapper">
-    <table class="data-table" aria-label="VO2 Max ranges for males by age group">
+    <table class="data-table" aria-label="VO2 Max percentiles for men by age group">
         <thead>
             <tr>
                 <th>Age</th>
-                <th>Poor</th>
-                <th>Below Avg</th>
-                <th>Average</th>
-                <th>Above Avg</th>
-                <th>Good</th>
-                <th>Excellent</th>
-                <th>Superior</th>
+                <th>5th</th>
+                <th>10th</th>
+                <th>25th</th>
+                <th>50th</th>
+                <th>75th</th>
+                <th>90th</th>
+                <th>95th</th>
             </tr>
         </thead>
         <tbody>
-            <tr><td>20–29</td><td>&lt;33.0</td><td>33.0–36.4</td><td>36.5–42.4</td><td>42.5–46.4</td><td>46.5–52.4</td><td>52.5–56.0</td><td>&gt;56.0</td></tr>
-            <tr><td>30–39</td><td>&lt;31.5</td><td>31.5–35.4</td><td>35.5–40.9</td><td>41.0–44.9</td><td>45.0–49.4</td><td>49.5–54.0</td><td>&gt;54.0</td></tr>
-            <tr><td>40–49</td><td>&lt;30.2</td><td>30.2–33.5</td><td>33.6–38.9</td><td>39.0–43.7</td><td>43.8–48.0</td><td>48.1–52.0</td><td>&gt;52.0</td></tr>
-            <tr><td>50–59</td><td>&lt;26.1</td><td>26.1–30.1</td><td>30.2–35.7</td><td>35.8–40.9</td><td>41.0–45.3</td><td>45.4–49.0</td><td>&gt;49.0</td></tr>
-            <tr><td>60–69</td><td>&lt;20.5</td><td>20.5–26.0</td><td>26.1–32.2</td><td>32.3–36.4</td><td>36.5–40.9</td><td>41.0–45.0</td><td>&gt;45.0</td></tr>
-            <tr><td>70+</td><td>&lt;17.5</td><td>17.5–23.0</td><td>23.1–29.0</td><td>29.1–33.0</td><td>33.1–37.0</td><td>37.1–41.0</td><td>&gt;41.0</td></tr>
+            <tr><td>20–29</td><td>29.0</td><td>32.1</td><td>40.1</td><td>48.0</td><td>55.2</td><td>61.8</td><td>66.3</td></tr>
+            <tr><td>30–39</td><td>27.2</td><td>30.2</td><td>35.9</td><td>42.4</td><td>49.2</td><td>56.5</td><td>59.8</td></tr>
+            <tr><td>40–49</td><td>24.2</td><td>26.8</td><td>31.9</td><td>37.8</td><td>45.0</td><td>52.1</td><td>55.6</td></tr>
+            <tr><td>50–59</td><td>20.9</td><td>22.8</td><td>27.1</td><td>32.6</td><td>39.7</td><td>45.6</td><td>50.7</td></tr>
+            <tr><td>60–69</td><td>17.4</td><td>19.8</td><td>23.7</td><td>28.2</td><td>34.5</td><td>40.3</td><td>43.0</td></tr>
+            <tr><td>70–79</td><td>16.3</td><td>17.1</td><td>20.4</td><td>24.4</td><td>30.4</td><td>36.6</td><td>39.7</td></tr>
         </tbody>
     </table>
 </div>
 
-Values in ml/kg/min. Source: ACSM's Guidelines for Exercise Testing and Prescription.
+Values in ml/kg/min. Columns are percentiles: the 50th is the middle of the age group. Source: FRIEND registry, Kaminsky et al., Mayo Clinic Proceedings 2015, treadmill tests in the lab.
 
 ## VO2 Max Chart: Female
 
 <div class="table-wrapper">
-    <table class="data-table" aria-label="VO2 Max ranges for females by age group">
+    <table class="data-table" aria-label="VO2 Max percentiles for women by age group">
         <thead>
             <tr>
                 <th>Age</th>
-                <th>Poor</th>
-                <th>Below Avg</th>
-                <th>Average</th>
-                <th>Above Avg</th>
-                <th>Good</th>
-                <th>Excellent</th>
-                <th>Superior</th>
+                <th>5th</th>
+                <th>10th</th>
+                <th>25th</th>
+                <th>50th</th>
+                <th>75th</th>
+                <th>90th</th>
+                <th>95th</th>
             </tr>
         </thead>
         <tbody>
-            <tr><td>20–29</td><td>&lt;23.6</td><td>23.6–28.9</td><td>29.0–32.9</td><td>33.0–36.9</td><td>37.0–41.0</td><td>41.1–44.2</td><td>&gt;44.2</td></tr>
-            <tr><td>30–39</td><td>&lt;22.8</td><td>22.8–26.9</td><td>27.0–31.4</td><td>31.5–35.6</td><td>35.7–40.0</td><td>40.1–42.4</td><td>&gt;42.4</td></tr>
-            <tr><td>40–49</td><td>&lt;21.0</td><td>21.0–24.4</td><td>24.5–28.9</td><td>29.0–32.8</td><td>32.9–36.9</td><td>37.0–40.0</td><td>&gt;40.0</td></tr>
-            <tr><td>50–59</td><td>&lt;20.2</td><td>20.2–22.7</td><td>22.8–26.9</td><td>27.0–31.4</td><td>31.5–35.7</td><td>35.8–38.0</td><td>&gt;38.0</td></tr>
-            <tr><td>60–69</td><td>&lt;17.5</td><td>17.5–20.1</td><td>20.2–24.4</td><td>24.5–28.0</td><td>28.1–32.0</td><td>32.1–35.0</td><td>&gt;35.0</td></tr>
-            <tr><td>70+</td><td>&lt;15.0</td><td>15.0–17.4</td><td>17.5–22.0</td><td>22.1–25.0</td><td>25.1–29.0</td><td>29.1–32.0</td><td>&gt;32.0</td></tr>
+            <tr><td>20–29</td><td>21.7</td><td>23.9</td><td>30.5</td><td>37.6</td><td>44.7</td><td>51.3</td><td>56.0</td></tr>
+            <tr><td>30–39</td><td>19.0</td><td>20.9</td><td>25.3</td><td>30.2</td><td>36.1</td><td>41.4</td><td>45.8</td></tr>
+            <tr><td>40–49</td><td>17.0</td><td>18.8</td><td>22.1</td><td>26.7</td><td>32.4</td><td>38.4</td><td>41.7</td></tr>
+            <tr><td>50–59</td><td>16.0</td><td>17.3</td><td>19.9</td><td>23.4</td><td>27.6</td><td>32.0</td><td>35.9</td></tr>
+            <tr><td>60–69</td><td>13.4</td><td>14.6</td><td>17.2</td><td>20.0</td><td>23.8</td><td>27.0</td><td>29.4</td></tr>
+            <tr><td>70–79</td><td>13.1</td><td>13.6</td><td>15.6</td><td>18.3</td><td>20.8</td><td>23.1</td><td>24.1</td></tr>
         </tbody>
     </table>
 </div>
 
-Values in ml/kg/min. Source: ACSM's Guidelines for Exercise Testing and Prescription.
+Values in ml/kg/min. Columns are percentiles: the 50th is the middle of the age group. Source: FRIEND registry, Kaminsky et al., Mayo Clinic Proceedings 2015, treadmill tests in the lab.
 
 ## What Apple Watch Tells You
 

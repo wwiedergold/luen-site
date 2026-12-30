@@ -21,6 +21,7 @@ Luen is designed for people who want to understand their cardiovascular fitness 
 ### Output Metrics (Cardiovascular Fitness)
 - VO2 Max with percentile rankings by age and sex
 - Resting Heart Rate with trends over time
+- Sleeping heart rate: the lowest point of the night compared with your own average
 - Heart Rate Variability (HRV)
 
 ### Input Habits (Tracked Automatically via Apple Watch)
