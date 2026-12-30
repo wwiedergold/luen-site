@@ -47,8 +47,6 @@ other = "Alle Rechte vorbehalten."
 other = "Manifest"
 
 # Home page: Hero
-[hero_badge]
-other = "Funktioniert mit Apple Health"
 
 [hero_title_1]
 other = "Dein Körper"
@@ -56,92 +54,11 @@ other = "Dein Körper"
 [hero_title_2]
 other = "führt Buch."
 
-[hero_subtitle]
-other = "Du siehst es nur noch nicht. Luen liest deine Apple-Watch-Daten und verbindet deine VO2 Max und Ruheherzfrequenz mit vier täglichen Gewohnheiten. Kein Protokollieren. Keine manuelle Eingabe. Du lebst dein Leben. Luen zeigt dir, was dein Körper darüber denkt."
-
-[read_why]
-other = "Lies, warum wir Luen entwickelt haben →"
-
-[pill_rhr]
-other = "Ruheherzfrequenz"
-
-[pill_workouts]
-other = "Training"
-
-[pill_sleep]
-other = "Schlaf"
-
-[pill_daylight]
-other = "Tageslicht"
-
-[pill_stress]
-other = "Stress"
-
 # Home page: Screenshots alt text
-[alt_progress]
-other = "Luen Fortschritt-Tab mit VO2 Max und Herzfrequenz-Trends"
-
-[alt_today]
-other = "Luen Heute-Tab mit täglichen Gesundheitsgewohnheiten"
-
-[alt_insights]
-other = "Luen Erkenntnisse-Tab mit personalisierten Fitness-Empfehlungen"
 
 # Home page: Features
-[features_label]
-other = "Funktionen"
-
-[features_title]
-other = "Was du sehen wirst"
-
-[features_subtitle]
-other = "Ein klares, ehrliches Bild deiner kardiovaskulären Fitness – und der Gewohnheiten, die sie formen."
-
-[feature_vo2_title]
-other = "VO2 Max & Ruheherzfrequenz"
-
-[feature_vo2_desc]
-other = "Deine zwei wichtigsten kardiovaskulären Kennzahlen, im Zeitverlauf verfolgt mit Perzentil-Rankings für dein Alter und Geschlecht."
-
-[feature_habits_title]
-other = "4 Gewohnheiten, null Aufwand"
-
-[feature_habits_desc]
-other = "Bewegung, Schlaf, Tageslicht und Stress – alles automatisch von deiner Apple Watch erfasst. Nichts eintragen. Nichts eingeben."
-
-[feature_data_title]
-other = "Deine Daten, ehrlich gezeigt"
-
-[feature_data_desc]
-other = "Luen zeigt dir, wie deine Gewohnheiten und Kennzahlen zusammenhängen – Muster aus deinen eigenen Daten, keine allgemeinen Ratschläge."
-
-[feature_weekly_title]
-other = "Wochenmuster"
-
-[feature_weekly_desc]
-other = "Sieh deine Beständigkeit über die Woche. Keine Streaks. Kein schlechtes Gewissen. Nur ein ehrlicher Blick auf das, was passiert ist."
-
-[feature_privacy_title]
-other = "100 % Privat"
-
-[feature_privacy_desc]
-other = "Alle Analysen finden auf deinem iPhone statt – deine Daten verlassen nie dein Gerät. Kein Konto erforderlich. Keine sozialen Funktionen. Keine Werbung."
-
-[feature_percentile_title]
-other = "Perzentil-Veränderungen"
-
-[feature_percentile_desc]
-other = "Verfolge, wo du im Vergleich zu deiner Altersgruppe stehst, und beobachte, wie sich dein Perzentil im Laufe der Zeit verändert."
 
 # Home page: How It Works
-[how_label]
-other = "So funktioniert's"
-
-[how_title_1]
-other = "Einfache Einrichtung,"
-
-[how_title_2]
-other = "klares Bild"
 
 [step1_title]
 other = "Apple Health verbinden"
@@ -162,14 +79,6 @@ other = "Sieh, was passiert"
 other = "Luen zeigt dir, wie deine Gewohnheiten und Kennzahlen zusammenhängen – Muster, die immer da waren, aber bisher unsichtbar."
 
 # Home page: Stats
-[stat_metrics]
-other = "Gesundheits-Metriken erfasst"
-
-[stat_data]
-other = "Daten an Server gesendet"
-
-[stat_processing]
-other = "Verarbeitung auf dem Gerät"
 
 # Home page: CTA section
 [cta_heading]
@@ -280,8 +189,6 @@ other = "Wie verbindet Luen tägliche Gewohnheiten mit kardiovaskulärer Fitness
 other = "Luen liest deine Apple-Watch-Daten und analysiert, wie vier tägliche Gewohnheiten – Bewegung, Schlaf, Tageslichtexposition und Stress – mit deiner VO2 Max und Ruheherzfrequenz im Zeitverlauf korrelieren. Es zeigt Muster aus deinen persönlichen Daten statt allgemeiner Ratschläge und hilft dir zu erkennen, welche Gewohnheiten den größten Einfluss auf deine kardiovaskuläre Fitness haben."
 
 # Home page: Tools
-[tools_label]
-other = "Rechner"
 
 [tools_title]
 other = "Prüfe deine Werte"
@@ -296,7 +203,7 @@ other = "Gib Alter, Geschlecht und Ruhepuls ein und sieh, wie du im Vergleich zu
 other = "VO2 Max Perzentil-Rechner"
 
 [tool_vo2_desc]
-other = "Gib deine VO2 Max ein und sieh dein Perzentil nach Alter und Geschlecht, basierend auf ACSM-Daten."
+other = "Gib deine VO2 Max ein und sieh dein Perzentil nach Alter und Geschlecht, basierend auf dem FRIEND-Register."
 
 [tool_checker_title]
 other = "Cardiofitness-Checker für die Apple Watch"
@@ -311,8 +218,6 @@ other = "Warum ist mein VO2 Max auf der Apple Watch gesunken?"
 other = "Die häufigsten Gründe für einen Rückgang, von Cooldown-Spaziergängen bis zum Uhrenwechsel, und was du als Nächstes tun kannst."
 
 # Popular Guides (homepage)
-[guides_label]
-other = "Ratgeber"
 
 [guides_title]
 other = "Beliebte Ratgeber"
@@ -365,3 +270,127 @@ other = "Verfolge, wie sich deine Ruheherzfrequenz im Zeitverlauf verändert."
 
 [calc_cta_rhr_desc]
 other = "Luen zeigt deinen RHF-Trend zusammen mit deinen Bewegungs-, Schlaf- und Stressmustern."
+
+# Homepage (Luen 2)
+[home_place_label]
+other = "Position unter 100 Gleichaltrigen"
+
+[home_place_sex]
+other = "Geschlecht"
+
+[home_place_male]
+other = "Mann"
+
+[home_place_female]
+other = "Frau"
+
+[home_place_age]
+other = "Alter"
+
+[home_place_note]
+other = "Zieh die Marke auf deinen Platz. Eine Schätzung nach dem FRIEND-Register (Labortests, 2015), keine Diagnose."
+
+[home_subtitle]
+other = "Du siehst es nur noch nicht. Luen liest deine Apple-Watch-Daten und verbindet VO2 Max und Ruhepuls mit vier täglichen Gewohnheiten. Du trägst nichts ein."
+
+[home_why]
+other = "Warum wir Luen gebaut haben"
+
+[home_sample]
+other = "Beispieldaten"
+
+[alt_luen_today]
+other = "Luen, Heute: VO2 Max, Ruhepuls und Schlafpuls auf einen Blick"
+
+[alt_luen_place]
+other = "Luen, Dein Platz unter 100: 66. Perzentil"
+
+[alt_luen_night]
+other = "Luen, Nacht: Schlafpuls mit Tiefpunkt um 03:40"
+
+[home_c1_title]
+other = "Dein Platz unter 100"
+
+[home_c1_text]
+other = "Ein Perzentil klingt nach Statistik. Hundert Striche sind hundert Menschen in deinem Alter. Du siehst, wo du stehst, und wie sich dein Platz mit der Zeit verschiebt."
+
+[home_c1_of]
+other = "von 100"
+
+[home_c2_title]
+other = "Warum hat sich mein Wert bewegt?"
+
+[home_c2_text]
+other = "Luen legt Training, Schlaf und einen erhöhten Ruhepuls neben deinen Verlauf. Muster aus deinen eigenen Daten, keine allgemeinen Ratschläge. Zeitliche Nähe ist ein Hinweis, kein Beweis."
+
+[home_c2_m1]
+other = "Sechs Tage erhöhter Ruhepuls"
+
+[home_c2_m2]
+other = "Vier Einheiten pro Woche"
+
+[home_c2_m3]
+other = "40 Minuten mehr Schlaf"
+
+[home_c2_alt]
+other = "VO2-Max-Verlauf über 90 Tage mit drei nummerierten Ereignissen"
+
+[home_m1]
+other = "Okt."
+
+[home_m2]
+other = "Nov."
+
+[home_m3]
+other = "Dez."
+
+[home_c3_title]
+other = "So ruhig wird dein Puls nachts"
+
+[home_c3_text]
+other = "Der Verlauf einer Nacht, dein Tiefpunkt und dein eigener Schnitt daneben. Verglichen wirst du hier nur mit dir selbst."
+
+[home_c3_alt]
+other = "Schlafpuls von 23 bis 7 Uhr. Tiefpunkt 47 um 03:40, unter dem eigenen Schnitt."
+
+[home_habits_title]
+other = "Vier Gewohnheiten. Nichts eintragen."
+
+[home_habits_text]
+other = "Deine Apple Watch erfasst alles automatisch. Keine Streaks, kein schlechtes Gewissen. Nur ein ehrlicher Blick auf deine Woche."
+
+[home_h1]
+other = "Training"
+
+[home_h1_text]
+other = "Was am stärksten auf deine Cardiofitness wirkt."
+
+[home_h2]
+other = "Schlaf"
+
+[home_h2_text]
+other = "Ohne Erholung passt sich nichts an."
+
+[home_h3]
+other = "Tageslicht"
+
+[home_h3_text]
+other = "Zeit draußen, gemessen von deiner Watch."
+
+[home_h4]
+other = "Stress"
+
+[home_h4_text]
+other = "Eingeordnet über deine Herzfrequenzvariabilität."
+
+[home_private_title]
+other = "Bleibt auf deinem iPhone."
+
+[home_private_text]
+other = "Alle Analysen finden auf deinem Gerät statt. Luen liest nur aus Apple Health und schreibt nichts hinein. Kein Konto, keine sozialen Funktionen, keine Werbung."
+
+[home_start_title]
+other = "Einfache Einrichtung, klares Bild"
+
+[home_faq_title]
+other = "Häufige Fragen"

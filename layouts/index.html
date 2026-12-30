@@ -123,231 +123,130 @@
 {{ end }}
 
 {{ define "main" }}
-    <!-- Hero Section -->
-    <section class="hero" aria-label="Introduction">
+    <section class="hero" aria-label="Luen">
         <div class="container">
-            <div class="hero-badge">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-                {{ i18n "hero_badge" }}
-            </div>
-            <h1>{{ i18n "hero_title_1" }}<br><span>{{ i18n "hero_title_2" }}</span></h1>
-            <p class="hero-subtitle">{{ i18n "hero_subtitle" }}</p>
+            <h1>{{ i18n "hero_title_1" }} <span>{{ i18n "hero_title_2" }}</span></h1>
+            <p class="hero-subtitle">{{ i18n "home_subtitle" }}</p>
             {{ partial "appstore-link.html" (dict "page" . "class" "hero-cta" "placement" "hero" "icon" true) }}
             <p class="hero-price">{{ i18n "cta_desc_2" }}</p>
-            <p style="margin-top: 16px; font-size: 14px;"><a href="{{ "why/" | relLangURL }}" style="color: var(--color-text-secondary); text-decoration: none; transition: color 0.2s;">{{ i18n "read_why" }}</a></p>
-            <div class="metrics" role="list" aria-label="Tracked health metrics">
-                <span class="pill" role="listitem"><span class="dot dot-vo2" aria-hidden="true"></span>VO2 Max</span>
-                <span class="pill" role="listitem"><span class="dot dot-rhr" aria-hidden="true"></span>{{ i18n "pill_rhr" }}</span>
-                <span class="pill" role="listitem"><span class="dot dot-workouts" aria-hidden="true"></span>{{ i18n "pill_workouts" }}</span>
-                <span class="pill" role="listitem"><span class="dot dot-sleep" aria-hidden="true"></span>{{ i18n "pill_sleep" }}</span>
-                <span class="pill" role="listitem"><span class="dot dot-daylight" aria-hidden="true"></span>{{ i18n "pill_daylight" }}</span>
-                <span class="pill" role="listitem"><span class="dot dot-stress" aria-hidden="true"></span>{{ i18n "pill_stress" }}</span>
-            </div>
-            <div class="screenshots" aria-hidden="true">
-                <div class="screenshot">
-                    <img src="/screenshots/progress.png" alt="{{ i18n "alt_progress" }}" width="1001" height="2088" loading="lazy">
+            <a class="hero-more" href="{{ "why/" | relLangURL }}">{{ i18n "home_why" }}</a>
+            <div class="place" data-place>
+                <div class="place-stage">
+                    <div class="wave" data-wave="line" data-p="66" data-width="1080" data-height="190" data-stroke="2.6"></div>
+                    <input class="place-range" type="range" min="5" max="95" value="66" aria-label="{{ i18n "home_place_label" }}">
                 </div>
-                <div class="screenshot">
-                    <img src="/screenshots/today.png" alt="{{ i18n "alt_today" }}" width="1001" height="2088" loading="lazy">
+                <p class="place-say"></p>
+                <div class="place-opts">
+                    <div class="seg" role="group" aria-label="{{ i18n "home_place_sex" }}"><button type="button" value="male" aria-pressed="true">{{ i18n "home_place_male" }}</button><button type="button" value="female" aria-pressed="false">{{ i18n "home_place_female" }}</button></div>
+                    <select aria-label="{{ i18n "home_place_age" }}">
+                        {{- range slice "20-29" "30-39" "40-49" "50-59" "60-69" "70+" }}
+                        <option value="{{ . }}"{{ if eq . "30-39" }} selected{{ end }}>{{ replace . "-" "–" }}</option>
+                        {{- end }}
+                    </select>
                 </div>
-                <div class="screenshot">
-                    <img src="/screenshots/insights.png" alt="{{ i18n "alt_insights" }}" width="1001" height="2088" loading="lazy">
-                </div>
+                <p class="place-note">{{ i18n "home_place_note" }}</p>
             </div>
         </div>
+        <div class="phones">
+            {{- $lang := .Lang }}
+            {{- range slice (slice "heute" "alt_luen_today") (slice "platz" "alt_luen_place") (slice "nacht" "alt_luen_night") }}
+            <picture class="phone">
+                <source srcset="/screenshots/luen2-{{ index . 0 }}-{{ $lang }}-dark.webp" media="(prefers-color-scheme: dark)">
+                <img src="/screenshots/luen2-{{ index . 0 }}-{{ $lang }}.webp" alt="{{ i18n (index . 1) }}" width="786" height="1704" loading="lazy" decoding="async">
+            </picture>
+            {{- end }}
+        </div>
+        <p class="sample">{{ i18n "home_sample" }}</p>
     </section>
 
-    <!-- Features Section -->
-    <section class="features" id="features" aria-labelledby="features-title">
+    <section class="chapters" id="features">
         <div class="container">
-            <div class="section-header">
-                <span class="section-label">{{ i18n "features_label" }}</span>
-                <h2 class="section-title" id="features-title">{{ i18n "features_title" }}</h2>
-                <p class="section-subtitle">{{ i18n "features_subtitle" }}</p>
+            <div class="chapter">
+                <div><h2>{{ i18n "home_c1_title" }}</h2><p>{{ i18n "home_c1_text" }}</p></div>
+                <div class="graphic"><div class="wave" data-wave="arc" data-p="66"></div><div class="dial-num"><span data-dial-num>66</span><small>{{ i18n "home_c1_of" }}</small></div></div>
             </div>
-            <div class="features-grid">
-                <article class="feature-card">
-                    <div class="feature-icon vo2" aria-hidden="true">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5AA3A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
-                        </svg>
-                    </div>
-                    <h3>{{ i18n "feature_vo2_title" }}</h3>
-                    <p>{{ i18n "feature_vo2_desc" }}</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon rhr" aria-hidden="true">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C27C7C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
-                            <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>
-                        </svg>
-                    </div>
-                    <h3>{{ i18n "feature_habits_title" }}</h3>
-                    <p>{{ i18n "feature_habits_desc" }}</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon insights" aria-hidden="true">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3D8A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/>
-                            <path d="M9 18h6"/>
-                            <path d="M10 22h4"/>
-                        </svg>
-                    </div>
-                    <h3>{{ i18n "feature_data_title" }}</h3>
-                    <p>{{ i18n "feature_data_desc" }}</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon habits" aria-hidden="true">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4A55A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="4"/>
-                            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
-                        </svg>
-                    </div>
-                    <h3>{{ i18n "feature_weekly_title" }}</h3>
-                    <p>{{ i18n "feature_weekly_desc" }}</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon privacy" aria-hidden="true">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7C7CAA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
-                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-                        </svg>
-                    </div>
-                    <h3>{{ i18n "feature_privacy_title" }}</h3>
-                    <p>{{ i18n "feature_privacy_desc" }}</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon progress" aria-hidden="true">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D89575" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>
-                        </svg>
-                    </div>
-                    <h3>{{ i18n "feature_percentile_title" }}</h3>
-                    <p>{{ i18n "feature_percentile_desc" }}</p>
-                </article>
+            <div class="chapter" data-draw>
+                <div><h2>{{ i18n "home_c2_title" }}</h2><p>{{ i18n "home_c2_text" }}</p><ol class="marks"><li><b>1</b>{{ i18n "home_c2_m1" }}</li><li><b>2</b>{{ i18n "home_c2_m2" }}</li><li><b>3</b>{{ i18n "home_c2_m3" }}</li></ol></div>
+                <div class="graphic wave">{{ partial "home/trend.html" . }}</div>
+            </div>
+            <div class="chapter" data-draw>
+                <div><h2>{{ i18n "home_c3_title" }}</h2><p>{{ i18n "home_c3_text" }}</p></div>
+                <div class="graphic wave">{{ partial "home/night.html" . }}</div>
             </div>
         </div>
     </section>
 
-    <!-- How It Works -->
-    <section class="how-it-works" aria-labelledby="how-title">
+    <section class="habits" data-draw>
         <div class="container">
-            <div class="section-header">
-                <span class="section-label">{{ i18n "how_label" }}</span>
-                <h2 class="section-title" id="how-title">{{ i18n "how_title_1" }}<br>{{ i18n "how_title_2" }}</h2>
-            </div>
-            <div class="steps">
-                <div class="step">
-                    <div class="step-number" aria-hidden="true">1</div>
-                    <h3>{{ i18n "step1_title" }}</h3>
-                    <p>{{ i18n "step1_desc" }}</p>
-                </div>
-                <div class="step">
-                    <div class="step-number" aria-hidden="true">2</div>
-                    <h3>{{ i18n "step2_title" }}</h3>
-                    <p>{{ i18n "step2_desc" }}</p>
-                </div>
-                <div class="step">
-                    <div class="step-number" aria-hidden="true">3</div>
-                    <h3>{{ i18n "step3_title" }}</h3>
-                    <p>{{ i18n "step3_desc" }}</p>
-                </div>
+            <h2>{{ i18n "home_habits_title" }}</h2>
+            <p class="lead">{{ i18n "home_habits_text" }}</p>
+            <div class="habit-row">
+            <div class="habit" style="--c:var(--training)"><div class="bars" aria-hidden="true"><i style="height:78%;--i:0"></i><i class=o style="height:26%;--i:1"></i><i style="height:92%;--i:2"></i><i style="height:70%;--i:3"></i><i class=o style="height:18%;--i:4"></i><i style="height:84%;--i:5"></i><i style="height:72%;--i:6"></i></div><h3><span style="color:var(--training)"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><circle cx="14.5" cy="4.6" r="1.7"></circle><path d="M6 10l4-2.4 3.4 1.6-2 4.8 3 2.4-.6 4.4M11 14.4L9 17.6H5M13.4 9.4l2 2.4h3"></path></svg></span>{{ i18n "home_h1" }}</h3><p>{{ i18n "home_h1_text" }}</p></div>
+            <div class="habit" style="--c:var(--sleep)"><div class="bars" aria-hidden="true"><i class=o style="height:56%;--i:0"></i><i style="height:74%;--i:1"></i><i style="height:80%;--i:2"></i><i style="height:96%;--i:3"></i><i style="height:90%;--i:4"></i><i class=o style="height:52%;--i:5"></i><i style="height:78%;--i:6"></i></div><h3><span style="color:var(--sleep)"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"></path></svg></span>{{ i18n "home_h2" }}</h3><p>{{ i18n "home_h2_text" }}</p></div>
+            <div class="habit" style="--c:var(--daylight)"><div class="bars" aria-hidden="true"><i class=o style="height:38%;--i:0"></i><i style="height:72%;--i:1"></i><i class=o style="height:34%;--i:2"></i><i style="height:98%;--i:3"></i><i style="height:92%;--i:4"></i><i class=o style="height:30%;--i:5"></i><i style="height:68%;--i:6"></i></div><h3><span style="color:var(--daylight)"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><circle cx="12" cy="12" r="3.6"></circle><path d="M12 3.2v2.2M12 18.6v2.2M3.2 12h2.2M18.6 12h2.2M5.8 5.8l1.5 1.5M16.7 16.7l1.5 1.5M5.8 18.2l1.5-1.5M16.7 7.3l1.5-1.5"></path></svg></span>{{ i18n "home_h3" }}</h3><p>{{ i18n "home_h3_text" }}</p></div>
+            <div class="habit" style="--c:var(--stress)"><div class="bars" aria-hidden="true"><i style="height:66%;--i:0"></i><i style="height:74%;--i:1"></i><i style="height:64%;--i:2"></i><i style="height:82%;--i:3"></i><i style="height:80%;--i:4"></i><i class=o style="height:38%;--i:5"></i><i style="height:70%;--i:6"></i></div><h3><span style="color:var(--stress)"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><path d="M12 19.5C6 15.5 3.5 12.3 3.5 8.9A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.500 1.900c0 3.400-2.500 6.600-8.500 10.600z"></path></svg></span>{{ i18n "home_h4" }}</h3><p>{{ i18n "home_h4_text" }}</p></div>
             </div>
         </div>
     </section>
 
-    <!-- Calculators -->
-    <section class="guides" id="calculators" aria-labelledby="tools-title">
+    <section class="private"><div class="container"><h2>{{ i18n "home_private_title" }}</h2><p>{{ i18n "home_private_text" }}</p></div></section>
+
+    <section class="start">
         <div class="container">
-            <div class="section-header">
-                <span class="section-label">{{ i18n "tools_label" }}</span>
-                <h2 class="section-title" id="tools-title">{{ i18n "tools_title" }}</h2>
-            </div>
-            <div class="guides-grid">
-                <a href="{{ "/tools/resting-heart-rate-percentile-calculator/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "tool_rhr_title" }}</h3>
-                    <p>{{ i18n "tool_rhr_desc" }}</p>
-                </a>
-                <a href="{{ "/tools/vo2-max-percentile-calculator/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "tool_vo2_title" }}</h3>
-                    <p>{{ i18n "tool_vo2_desc" }}</p>
-                </a>
-                <a href="{{ "/learn/cardio-fitness-level-checker/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "tool_checker_title" }}</h3>
-                    <p>{{ i18n "tool_checker_desc" }}</p>
-                </a>
-            </div>
+            <h2>{{ i18n "home_start_title" }}</h2>
+            <ol class="steps">
+                {{- range seq 3 }}
+                <li><h3>{{ i18n (printf "step%d_title" .) }}</h3>{{ i18n (printf "step%d_desc" .) }}</li>
+                {{- end }}
+            </ol>
         </div>
     </section>
 
-    <!-- Popular Guides -->
-    <section class="guides" aria-labelledby="guides-title">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">{{ i18n "guides_label" }}</span>
-                <h2 class="section-title" id="guides-title">{{ i18n "guides_title" }}</h2>
-            </div>
-            <div class="guides-grid">
-                <a href="{{ "/learn/why-apple-watch-vo2-max-dropped/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "guide_vo2_drop_title" }}</h3>
-                    <p>{{ i18n "guide_vo2_drop_desc" }}</p>
-                </a>
-                <a href="{{ "/learn/vo2-max-by-age-and-gender/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "guide_vo2_age_title" }}</h3>
-                    <p>{{ i18n "guide_vo2_age_desc" }}</p>
-                </a>
-                <a href="{{ "/learn/resting-heart-rate-while-sleeping/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "guide_rhr_sleep_title" }}</h3>
-                    <p>{{ i18n "guide_rhr_sleep_desc" }}</p>
-                </a>
-                <a href="{{ "/learn/what-is-cardio-fitness/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "guide_cardio_title" }}</h3>
-                    <p>{{ i18n "guide_cardio_desc" }}</p>
-                </a>
-                <a href="{{ "/learn/vo2-max-and-longevity/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "guide_longevity_title" }}</h3>
-                    <p>{{ i18n "guide_longevity_desc" }}</p>
-                </a>
-                <a href="{{ "/learn/how-to-improve-vo2-max/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "guide_improve_title" }}</h3>
-                    <p>{{ i18n "guide_improve_desc" }}</p>
-                </a>
-                <a href="{{ "/learn/resting-heart-rate-by-age/" | relLangURL }}" class="guide-card">
-                    <h3>{{ i18n "guide_rhr_age_title" }}</h3>
-                    <p>{{ i18n "guide_rhr_age_desc" }}</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Social Proof -->
-    <section class="social-proof" aria-label="App statistics">
-        <div class="container">
-            <div class="stats">
-                <div class="stat">
-                    <div class="stat-value">6</div>
-                    <div class="stat-label">{{ i18n "stat_metrics" }}</div>
+    <section class="links" id="calculators">
+        <div class="container links-grid">
+            <div>
+                <h2>{{ i18n "tools_title" }}</h2>
+                <div class="links-list">
+                    <a href="{{ "/tools/resting-heart-rate-percentile-calculator/" | relLangURL }}"><h3>{{ i18n "tool_rhr_title" }}</h3><p>{{ i18n "tool_rhr_desc" }}</p></a>
+                    <a href="{{ "/tools/vo2-max-percentile-calculator/" | relLangURL }}"><h3>{{ i18n "tool_vo2_title" }}</h3><p>{{ i18n "tool_vo2_desc" }}</p></a>
+                    <a href="{{ "/learn/cardio-fitness-level-checker/" | relLangURL }}"><h3>{{ i18n "tool_checker_title" }}</h3><p>{{ i18n "tool_checker_desc" }}</p></a>
                 </div>
-                <div class="stat">
-                    <div class="stat-value">0</div>
-                    <div class="stat-label">{{ i18n "stat_data" }}</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-value">100%</div>
-                    <div class="stat-label">{{ i18n "stat_processing" }}</div>
+            </div>
+            <div>
+                <h2>{{ i18n "guides_title" }}</h2>
+                <div class="links-list">
+                    <a href="{{ "/learn/why-apple-watch-vo2-max-dropped/" | relLangURL }}"><h3>{{ i18n "guide_vo2_drop_title" }}</h3><p>{{ i18n "guide_vo2_drop_desc" }}</p></a>
+                    <a href="{{ "/learn/vo2-max-by-age-and-gender/" | relLangURL }}"><h3>{{ i18n "guide_vo2_age_title" }}</h3><p>{{ i18n "guide_vo2_age_desc" }}</p></a>
+                    <a href="{{ "/learn/resting-heart-rate-while-sleeping/" | relLangURL }}"><h3>{{ i18n "guide_rhr_sleep_title" }}</h3><p>{{ i18n "guide_rhr_sleep_desc" }}</p></a>
+                    <a href="{{ "/learn/what-is-cardio-fitness/" | relLangURL }}"><h3>{{ i18n "guide_cardio_title" }}</h3><p>{{ i18n "guide_cardio_desc" }}</p></a>
+                    <a href="{{ "/learn/vo2-max-and-longevity/" | relLangURL }}"><h3>{{ i18n "guide_longevity_title" }}</h3><p>{{ i18n "guide_longevity_desc" }}</p></a>
+                    <a href="{{ "/learn/how-to-improve-vo2-max/" | relLangURL }}"><h3>{{ i18n "guide_improve_title" }}</h3><p>{{ i18n "guide_improve_desc" }}</p></a>
+                    <a href="{{ "/learn/resting-heart-rate-by-age/" | relLangURL }}"><h3>{{ i18n "guide_rhr_age_title" }}</h3><p>{{ i18n "guide_rhr_age_desc" }}</p></a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="cta-section" aria-label="Download call to action">
+    <section class="home-faq">
+        <div class="container-narrow">
+            <h2>{{ i18n "home_faq_title" }}</h2>
+            {{- range seq 8 }}
+            <details><summary>{{ i18n (printf "jsonld_faq%d_q" .) }}</summary><p>{{ i18n (printf "jsonld_faq%d_a" .) }}</p></details>
+            {{- end }}
+        </div>
+    </section>
+
+    <section class="cta-section">
         <div class="container">
             <h2>{{ i18n "cta_heading" }}</h2>
-            <p style="margin-bottom: 8px;">{{ i18n "cta_desc_1" }}</p>
-            <p style="font-size: 15px; color: var(--color-text-muted); margin-bottom: 32px;">{{ i18n "cta_desc_2" }}</p>
+            <p>{{ i18n "cta_desc_1" }}</p>
             {{ partial "appstore-link.html" (dict "page" . "class" "hero-cta" "placement" "home_cta" "icon" true) }}
+            <p class="hero-price">{{ i18n "cta_desc_2" }}</p>
         </div>
     </section>
+{{ end }}
 
+{{ define "scripts" }}
+    {{ $homeJS := resources.Get "js/home.js" | minify | fingerprint }}
+    <script defer src="{{ $homeJS.RelPermalink }}"></script>
 {{ end }}

@@ -47,8 +47,6 @@ other = "All rights reserved."
 other = "Manifesto"
 
 # Home page: Hero
-[hero_badge]
-other = "Works with Apple Health"
 
 [hero_title_1]
 other = "Your body is"
@@ -56,92 +54,11 @@ other = "Your body is"
 [hero_title_2]
 other = "keeping score."
 
-[hero_subtitle]
-other = "You just can't see it - yet. Luen reads your Apple Watch data and connects your VO2 Max and Resting Heart Rate to four daily habits. No logging. No manual input. You live your life. Luen shows you what your body thinks about it."
-
-[read_why]
-other = "Read why we built Luen →"
-
-[pill_rhr]
-other = "Resting Heart Rate"
-
-[pill_workouts]
-other = "Workouts"
-
-[pill_sleep]
-other = "Sleep"
-
-[pill_daylight]
-other = "Daylight"
-
-[pill_stress]
-other = "Stress"
-
 # Home page: Screenshots alt text
-[alt_progress]
-other = "Luen Progress tab showing VO2 Max and Heart Rate trends"
-
-[alt_today]
-other = "Luen Today tab showing daily health habits"
-
-[alt_insights]
-other = "Luen Insights tab showing personalized fitness recommendations"
 
 # Home page: Features
-[features_label]
-other = "Features"
-
-[features_title]
-other = "What you'll see"
-
-[features_subtitle]
-other = "A clear, honest picture of your cardiovascular fitness - and the habits that shape it."
-
-[feature_vo2_title]
-other = "VO2 Max & Resting Heart Rate"
-
-[feature_vo2_desc]
-other = "Your two key cardiovascular metrics, tracked over time with percentile rankings for your age and sex."
-
-[feature_habits_title]
-other = "4 Habits, Zero Logging"
-
-[feature_habits_desc]
-other = "Exercise, sleep, daylight, and stress - all tracked automatically from your Apple Watch. Nothing to log. Nothing to enter."
-
-[feature_data_title]
-other = "Your Data, Shown Honestly"
-
-[feature_data_desc]
-other = "Luen shows you how your habits and metrics relate - patterns from your own data, not generic advice."
-
-[feature_weekly_title]
-other = "Weekly Patterns"
-
-[feature_weekly_desc]
-other = "See your consistency across the week. No streaks. No guilt. Just an honest view of what happened."
-
-[feature_privacy_title]
-other = "100% Private"
-
-[feature_privacy_desc]
-other = "All analysis happens on your iPhone - your data never leaves your device. No account required. No social features. No ads."
-
-[feature_percentile_title]
-other = "Percentile Changes"
-
-[feature_percentile_desc]
-other = "Track where you stand relative to your age group and watch how your percentile shifts over time."
 
 # Home page: How It Works
-[how_label]
-other = "How It Works"
-
-[how_title_1]
-other = "Simple setup,"
-
-[how_title_2]
-other = "clear picture"
 
 [step1_title]
 other = "Connect Apple Health"
@@ -162,14 +79,6 @@ other = "See What's Happening"
 other = "Luen shows you how your habits and metrics connect - patterns that were always there but invisible until now."
 
 # Home page: Stats
-[stat_metrics]
-other = "Health metrics tracked"
-
-[stat_data]
-other = "Data sent to servers"
-
-[stat_processing]
-other = "On-device processing"
 
 # Home page: CTA section
 [cta_heading]
@@ -280,8 +189,6 @@ other = "How does Luen connect daily habits to cardiovascular fitness?"
 other = "Luen reads your Apple Watch data and analyzes how four daily habits — exercise, sleep, daylight exposure, and stress — correlate with your VO2 Max and Resting Heart Rate over time. It shows patterns from your own personal data rather than generic advice, helping you see which habits have the most impact on your cardiovascular fitness."
 
 # Home page: Tools
-[tools_label]
-other = "Calculators"
 
 [tools_title]
 other = "Check your numbers"
@@ -296,7 +203,7 @@ other = "Enter your age, sex, and resting heart rate to see how you compare with
 other = "VO2 Max Percentile Calculator"
 
 [tool_vo2_desc]
-other = "Enter your VO2 Max to see your percentile by age and sex, based on ACSM data."
+other = "Enter your VO2 Max to see your percentile by age and sex, based on the FRIEND registry."
 
 [tool_checker_title]
 other = "Cardio Fitness Level Checker"
@@ -311,8 +218,6 @@ other = "Why Did My Apple Watch VO2 Max Drop?"
 other = "The most common reasons a reading falls, including cooldown walks and watch changes, and what to do next."
 
 # Popular Guides (homepage)
-[guides_label]
-other = "Guides"
 
 [guides_title]
 other = "Popular Guides"
@@ -365,3 +270,127 @@ other = "Track how your resting heart rate changes over time."
 
 [calc_cta_rhr_desc]
 other = "Luen shows your RHR trend alongside your exercise, sleep, and stress patterns."
+
+# Homepage (Luen 2)
+[home_place_label]
+other = "Place among 100 people your age"
+
+[home_place_sex]
+other = "Sex"
+
+[home_place_male]
+other = "Male"
+
+[home_place_female]
+other = "Female"
+
+[home_place_age]
+other = "Age"
+
+[home_place_note]
+other = "Drag the marker to your place. An estimate based on the FRIEND registry (lab tests, 2015), not a diagnosis."
+
+[home_subtitle]
+other = "You just can’t see it yet. Luen reads your Apple Watch data and connects your VO2 Max and Resting Heart Rate to four daily habits. Nothing to log."
+
+[home_why]
+other = "Why we built Luen"
+
+[home_sample]
+other = "Sample data"
+
+[alt_luen_today]
+other = "Luen, Today: VO2 Max, resting and sleeping heart rate at a glance"
+
+[alt_luen_place]
+other = "Luen, Your place among 100: 66th percentile"
+
+[alt_luen_night]
+other = "Luen, Night: sleeping heart rate, lowest at 3:40 am"
+
+[home_c1_title]
+other = "Your place among 100"
+
+[home_c1_text]
+other = "A percentile sounds like statistics. A hundred lines are a hundred people your age. You see where you stand, and how your place shifts over time."
+
+[home_c1_of]
+other = "of 100"
+
+[home_c2_title]
+other = "Why did my value move?"
+
+[home_c2_text]
+other = "Luen puts exercise, sleep and a raised resting heart rate next to your trend. Patterns from your own data, not generic advice. Close in time is a hint, not proof."
+
+[home_c2_m1]
+other = "Resting heart rate raised for six days"
+
+[home_c2_m2]
+other = "Four sessions a week"
+
+[home_c2_m3]
+other = "40 minutes more sleep"
+
+[home_c2_alt]
+other = "VO2 Max trend over 90 days with three numbered events"
+
+[home_m1]
+other = "Oct"
+
+[home_m2]
+other = "Nov"
+
+[home_m3]
+other = "Dec"
+
+[home_c3_title]
+other = "How calm your pulse gets at night"
+
+[home_c3_text]
+other = "The course of one night, your lowest point, and your own average beside it. Here you are compared only with yourself."
+
+[home_c3_alt]
+other = "Sleeping heart rate from 11 pm to 7 am. Lowest point 47 at 3:40 am, below the personal average."
+
+[home_habits_title]
+other = "Four habits. Nothing to log."
+
+[home_habits_text]
+other = "Your Apple Watch captures all of it automatically. No streaks. No guilt. Just an honest view of your week."
+
+[home_h1]
+other = "Exercise"
+
+[home_h1_text]
+other = "The strongest lever on your cardio fitness."
+
+[home_h2]
+other = "Sleep"
+
+[home_h2_text]
+other = "Without recovery, nothing adapts."
+
+[home_h3]
+other = "Daylight"
+
+[home_h3_text]
+other = "Time outdoors, measured by your watch."
+
+[home_h4]
+other = "Stress"
+
+[home_h4_text]
+other = "Read from your heart rate variability."
+
+[home_private_title]
+other = "Stays on your iPhone."
+
+[home_private_text]
+other = "All analysis happens on your device. Luen only reads from Apple Health and never writes to it. No account, no social features, no ads."
+
+[home_start_title]
+other = "Simple setup, clear picture"
+
+[home_faq_title]
+other = "Common questions"

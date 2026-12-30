@@ -1,7 +1,7 @@
 ---
 title: "VO2 Max Perzentil-Rechner"
 seoTitle: "VO2 Max Perzentil-Rechner — Prüfe dein Fitnesslevel"
-description: "Finde dein VO2-Max-Perzentil nach Alter und Geschlecht. Gib deinen Wert ein und sieh, wie deine Kardio-Fitness im Vergleich zu anderen abschneidet. Basierend auf ACSM-Daten."
+description: "Finde dein VO2-Max-Perzentil nach Alter und Geschlecht. Gib deinen Wert ein und sieh, wie deine Kardio-Fitness im Vergleich zu anderen abschneidet. Basierend auf dem FRIEND-Register."
 subtitle: "Gib dein Alter, Geschlecht und deine VO2 Max ein, um zu sehen, wie deine Kardio-Fitness im Vergleich zu Gleichaltrigen abschneidet."
 ogTitle: "VO2 Max Perzentil-Rechner nach Alter und Geschlecht"
 jsonLd: true
@@ -81,7 +81,7 @@ faq:
   - question: "Unterscheidet sich die VO2 Max zwischen Männern und Frauen?"
     answer: "Ja. Männer haben typischerweise höhere VO2-Max-Werte als Frauen gleichen Alters, hauptsächlich aufgrund von Unterschieden in Körperzusammensetzung, Hämoglobinwerten und Herzgröße. Dieser Rechner verwendet geschlechtsspezifische Perzentil-Tabellen, damit dein Vergleich genau ist."
   - question: "Auf welchen Daten basiert dieser Rechner?"
-    answer: "Die Perzentil-Rankings basieren auf normativen Daten der American College of Sports Medicine (ACSM) Guidelines for Exercise Testing and Prescription, die die kardiorespiratorische Fitness nach Alter und Geschlecht über Bevölkerungsdaten kategorisiert."
+    answer: "Die Perzentile stammen aus dem FRIEND-Register (Fitness Registry and the Importance of Exercise National Database), veröffentlicht von Kaminsky et al. in Mayo Clinic Proceedings 2015. Es deckt das Alter von 20 bis 79 ab. Ab 80 wirst du mit der Gruppe 70 bis 79 verglichen. Die Luen-App nutzt dieselbe Tabelle."
   - question: "Kann ich meine VO2 Max nach 40 oder 50 verbessern?"
     answer: "Ja. Konsequentes aerobes Training erzeugt messbare Verbesserungen in jedem Alter. Studien zeigen 5-10 % Verbesserungen über 8-12 Wochen bei Erwachsenen über 50. Sowohl hochintensive Intervalle als auch Steady-State-Kardio sind effektiv. Lies unseren Leitfaden zur Verbesserung deiner VO2 Max."
 related:
@@ -118,8 +118,8 @@ VO2 Max misst die maximale Menge an Sauerstoff, die dein Körper bei intensiver 
             <tr><td>95.+</td><td>Hervorragend</td><td>Elite-Kardio-Fitness. Typisch für trainierte Ausdauersportler.</td></tr>
             <tr><td>80.–94.</td><td>Ausgezeichnet</td><td>Weit über dem Durchschnitt. Starke kardiovaskuläre Gesundheit.</td></tr>
             <tr><td>60.–79.</td><td>Gut</td><td>Überdurchschnittlich. Regelmäßiges Training zahlt sich deutlich aus.</td></tr>
-            <tr><td>40.–59.</td><td>Überdurchschnittlich</td><td>Besser als die meisten. Spielraum für Verbesserung mit gezielterem Training.</td></tr>
-            <tr><td>20.–39.</td><td>Durchschnitt</td><td>Im Mittelfeld. Regelmäßiges Kardio-Training kann dich nach oben bringen.</td></tr>
+            <tr><td>40.–59.</td><td>Durchschnitt</td><td>Nahe der Mitte deiner Altersgruppe. Spielraum für Verbesserung mit gezielterem Training.</td></tr>
+            <tr><td>20.–39.</td><td>Leicht unter Durchschnitt</td><td>Etwas unter der Mitte. Regelmäßiges Kardio-Training kann dich nach oben bringen.</td></tr>
             <tr><td>5.–19.</td><td>Unterdurchschnittlich</td><td>Niedrigere Fitness als die meisten Gleichaltrigen. Eine konstante Routine wird helfen.</td></tr>
             <tr><td>Unter 5.</td><td>Schlecht</td><td>Erwäge den Beginn eines strukturierten Trainingsprogramms.</td></tr>
         </tbody>
@@ -138,34 +138,35 @@ VO2 Max misst die maximale Menge an Sauerstoff, die dein Körper bei intensiver 
 
 ## VO2 Max Bereiche nach Alter und Geschlecht
 
-Die folgende Tabelle zeigt die ACSM-Klassifikationsbereiche für VO2 Max nach Altersgruppe für Männer. Die vollständige Frauentabelle findest du auf unserer [VO2 Max nach Alter und Geschlecht](/learn/vo2-max-by-age-and-gender/) Referenzseite.
+Die folgende Tabelle zeigt VO2-Max-Perzentile nach Altersgruppe für Männer. Die vollständige Frauentabelle findest du auf unserer [VO2 Max nach Alter und Geschlecht](/learn/vo2-max-by-age-and-gender/) Referenzseite.
 
 <div class="table-wrapper">
-    <table class="data-table" aria-label="VO2 Max Klassifikation für Männer nach Altersgruppe">
-        <caption>VO2 Max Klassifikation – Männer (ml/kg/min)</caption>
+    <table class="data-table" aria-label="VO2-Max-Perzentile für Männer nach Altersgruppe">
+        <caption>VO2-Max-Perzentile für Männer nach Altersgruppe (ml/kg/min)</caption>
         <thead>
             <tr>
                 <th>Alter</th>
-                <th>Schlecht</th>
-                <th>Unterdurchschn.</th>
-                <th>Durchschnitt</th>
-                <th>Gut</th>
-                <th>Ausgezeichnet</th>
-                <th>Hervorragend</th>
+                <th>5.</th>
+                <th>10.</th>
+                <th>25.</th>
+                <th>50.</th>
+                <th>75.</th>
+                <th>90.</th>
+                <th>95.</th>
             </tr>
         </thead>
         <tbody>
-            <tr><td>20-29</td><td>&lt;33</td><td>33-36</td><td>37-42</td><td>47-52</td><td>53-56</td><td>&gt;56</td></tr>
-            <tr><td>30-39</td><td>&lt;32</td><td>32-35</td><td>36-41</td><td>45-49</td><td>50-54</td><td>&gt;54</td></tr>
-            <tr><td>40-49</td><td>&lt;30</td><td>30-34</td><td>34-39</td><td>44-48</td><td>48-52</td><td>&gt;52</td></tr>
-            <tr><td>50-59</td><td>&lt;26</td><td>26-30</td><td>30-36</td><td>41-45</td><td>45-49</td><td>&gt;49</td></tr>
-            <tr><td>60-69</td><td>&lt;21</td><td>21-26</td><td>26-32</td><td>37-41</td><td>41-45</td><td>&gt;45</td></tr>
-            <tr><td>70+</td><td>&lt;18</td><td>18-23</td><td>23-29</td><td>33-37</td><td>37-41</td><td>&gt;41</td></tr>
+            <tr><td>20–29</td><td>29,0</td><td>32,1</td><td>40,1</td><td>48,0</td><td>55,2</td><td>61,8</td><td>66,3</td></tr>
+            <tr><td>30–39</td><td>27,2</td><td>30,2</td><td>35,9</td><td>42,4</td><td>49,2</td><td>56,5</td><td>59,8</td></tr>
+            <tr><td>40–49</td><td>24,2</td><td>26,8</td><td>31,9</td><td>37,8</td><td>45,0</td><td>52,1</td><td>55,6</td></tr>
+            <tr><td>50–59</td><td>20,9</td><td>22,8</td><td>27,1</td><td>32,6</td><td>39,7</td><td>45,6</td><td>50,7</td></tr>
+            <tr><td>60–69</td><td>17,4</td><td>19,8</td><td>23,7</td><td>28,2</td><td>34,5</td><td>40,3</td><td>43,0</td></tr>
+            <tr><td>70–79</td><td>16,3</td><td>17,1</td><td>20,4</td><td>24,4</td><td>30,4</td><td>36,6</td><td>39,7</td></tr>
         </tbody>
     </table>
 </div>
 
-Werte in ml/kg/min. Quelle: ACSM's Guidelines for Exercise Testing and Prescription.
+Werte in ml/kg/min. Die Spalten sind Perzentile: Das 50. ist die Mitte der Altersgruppe. Quelle: FRIEND-Register, Kaminsky et al., Mayo Clinic Proceedings 2015, Laufbandtests im Labor.
 
 ## Wie du deine VO2 Max verbesserst
 
