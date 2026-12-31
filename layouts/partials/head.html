@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#0F1213" media="(prefers-color-scheme: dark)">
 
 <!-- Apple Smart Banner -->
-{{- $campaign := partial "campaign-token.html" (dict "page" .) | strings.TrimSpace -}}
+{{- $campaign := partial "campaign-token.html" (dict "page" . "placement" "smart_banner") | strings.TrimSpace -}}
 {{- $pt := site.Params.appStoreProviderToken | default "" -}}
 {{- if $pt }}
 <meta name="apple-itunes-app" content="app-id={{ site.Params.appID }}, affiliate-data=pt={{ $pt }}&ct={{ $campaign }}">

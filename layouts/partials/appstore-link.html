@@ -1,5 +1,5 @@
 {{- $page := .page -}}
-{{- $ct := partial "campaign-token.html" (dict "page" $page) -}}
+{{- $ct := partial "campaign-token.html" (dict "page" $page "placement" (.placement | default "unknown")) -}}
 {{- $url := partial "app-store-campaign-url.html" $ct | strings.TrimSpace | htmlUnescape -}}
 {{- $class := .class | default "cta-button" -}}
 {{- $placement := .placement | default "unknown" -}}
