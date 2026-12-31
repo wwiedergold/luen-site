@@ -1,0 +1,30 @@
+name: Check App Store links
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.173.2'
+          extended: true
+
+      - name: Build
+        run: hugo --minify
+
+      - name: Check App Store provider token
+        run: python3 scripts/check_app_store_links.py public
+
+      - name: Test App Store link checker
+        run: python3 scripts/test_check_app_store_links.py

@@ -4,6 +4,10 @@
 {{ end }}
 
 {{ define "structured-data" }}
+{{- $downloadCt := partial "campaign-token.html" (dict "page" . "placement" "jsonld") | strings.TrimSpace -}}
+{{- $downloadUrl := partial "app-store-campaign-url.html" $downloadCt | strings.TrimSpace | htmlUnescape -}}
+{{- $sameAsCt := partial "campaign-token.html" (dict "page" . "placement" "sameas") | strings.TrimSpace -}}
+{{- $sameAsUrl := partial "app-store-campaign-url.html" $sameAsCt | strings.TrimSpace | htmlUnescape -}}
 <!-- Structured Data: SoftwareApplication -->
 <script type="application/ld+json">
 {
@@ -19,7 +23,7 @@
         "priceCurrency": "USD"
     },
     "url": "{{ site.BaseURL }}",
-    "downloadUrl": "{{ site.Params.appStoreURL }}",
+    "downloadUrl": "{{ $downloadUrl }}",
     "author": {
         "@type": "Person",
         "name": "{{ site.Params.author }}"
@@ -37,7 +41,7 @@
     "logo": "{{ site.BaseURL }}apple-touch-icon.png",
     "description": "{{ i18n "jsonld_org_desc" }}",
     "sameAs": [
-        "{{ site.Params.appStoreURL }}"
+        "{{ $sameAsUrl }}"
     ],
     "contactPoint": {
         "@type": "ContactPoint",

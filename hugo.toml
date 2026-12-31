@@ -32,8 +32,7 @@ disableHugoGeneratorInject = true
   appStoreURL = "https://apps.apple.com/app/luen/id6758587026"
   appID = "6758587026"
   # Provider token from App Store Connect → Analytics → Campaigns.
-  # Leave empty until the owner pastes the real token; links still include ct.
-  appStoreProviderToken = ""
+  appStoreProviderToken = "128504759"
   ogImage = "/og-image.png"
 
 # Languages

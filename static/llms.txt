@@ -11,7 +11,7 @@
 - Privacy: 100% on-device processing, no data leaves the device, no account required
 - Developer: Willi Wiedergold
 - Website: https://luen.app
-- App Store: https://apps.apple.com/app/luen/id6758587026
+- App Store: https://apps.apple.com/app/apple-store/id6758587026?pt=128504759&ct=llms&mt=8
 - Detailed info: https://luen.app/llms-full.txt
 
 ## What Luen Does
