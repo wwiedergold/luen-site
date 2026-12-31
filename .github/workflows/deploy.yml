@@ -29,6 +29,9 @@ jobs:
       - name: Build
         run: hugo --minify
 
+      - name: Check App Store provider token
+        run: python3 scripts/check_app_store_links.py public
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

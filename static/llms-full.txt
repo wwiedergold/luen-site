@@ -13,7 +13,7 @@
 - Privacy: 100% on-device processing. No data leaves the device. No account required. No cloud sync.
 - Developer: Willi Wiedergold
 - Website: https://luen.app
-- App Store: https://apps.apple.com/app/luen/id6758587026
+- App Store: https://apps.apple.com/app/apple-store/id6758587026?pt=128504759&ct=llms-full&mt=8
 - Support: support@luen.app
 
 ---
@@ -225,4 +225,4 @@ A normal resting heart rate for adults ranges from 60 to 100 bpm, but athletes a
 - Website: https://luen.app
 - Support email: support@luen.app
 - Privacy policy: https://luen.app/privacy/
-- App Store: https://apps.apple.com/app/luen/id6758587026
+- App Store: https://apps.apple.com/app/apple-store/id6758587026?pt=128504759&ct=llms-full-contact&mt=8

@@ -1,8 +1,10 @@
 {{- $id := site.Params.appID -}}
-{{- $ct := . -}}
-{{- $pt := site.Params.appStoreProviderToken | default "" -}}
-{{- if $pt -}}
-https://apps.apple.com/app/apple-store/id{{ $id }}?pt={{ $pt }}&ct={{ $ct }}&mt=8
-{{- else -}}
-https://apps.apple.com/app/apple-store/id{{ $id }}?ct={{ $ct }}&mt=8
+{{- $ct := . | strings.TrimSpace -}}
+{{- $pt := site.Params.appStoreProviderToken | default "" | strings.TrimSpace -}}
+{{- if not $pt -}}
+  {{- errorf "appStoreProviderToken is required to build App Store campaign URLs" -}}
 {{- end -}}
+{{- if not $ct -}}
+  {{- errorf "campaign token ct is required to build App Store campaign URLs" -}}
+{{- end -}}
+https://apps.apple.com/app/apple-store/id{{ $id }}?pt={{ $pt }}&ct={{ $ct }}&mt=8
