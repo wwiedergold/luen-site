@@ -5,7 +5,7 @@
   {{- if not $src -}}{{- errorf "calculatorFrom: page %q not found" . -}}{{- end -}}
 {{- end -}}
 {{- $html := $src.Params.calculatorHTML | default "" -}}
-{{- $ct := partial "campaign-token.html" (dict "page" .) -}}
+{{- $ct := partial "campaign-token.html" (dict "page" . "placement" "calc_result") -}}
 {{- $url := partial "app-store-campaign-url.html" $ct | strings.TrimSpace | htmlUnescape | string -}}
 {{- $url = replace $url "&" "&amp;" -}}
 {{- $html = replace $html "https://apps.apple.com/app/luen/id6758587026" $url -}}

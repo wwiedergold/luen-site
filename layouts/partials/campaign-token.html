@@ -1,14 +1,33 @@
+{{- /* App Store campaign token (ct) for one button: <lang>-<page>-<placement>.
+      Page: the page's appStoreCampaign, otherwise its slug (home page: home).
+      Apple allows at most 30 characters in ct. Longer tokens keep a readable
+      start, add a 4-character hash of the page token, and keep the placement. */ -}}
 {{- $page := .page -}}
+{{- $pl := dict "header" "hdr" "hero" "hero" "home_cta" "cta" "inline" "mid" "article_end" "end" "calc_result" "result" "tools_hub" "cta" "smart_banner" "banner" -}}
+{{- $p := .placement | default "" | string -}}
+{{- $placement := index $pl $p | default ($p | replaceRE "[^A-Za-z0-9]+" "-" | lower) -}}
+{{- $base := "" -}}
 {{- if $page.Params.appStoreCampaign -}}
-{{- $page.Params.appStoreCampaign -}}
+  {{- $base = $page.Params.appStoreCampaign | string -}}
+{{- else if $page.IsHome -}}
+  {{- $base = printf "%s-home" $page.Lang -}}
 {{- else -}}
-{{- $group := "home" -}}
-{{- if $page.Params.calculatorJS -}}
-  {{- $group = "calc" -}}
-{{- else if eq $page.Section "tools" -}}
-  {{- $group = "calc" -}}
-{{- else if eq $page.Section "learn" -}}
-  {{- $group = "learn" -}}
+  {{- $slug := "" -}}
+  {{- with $page.File }}{{ $slug = path.Base (strings.TrimRight "/" .Dir) }}{{ end -}}
+  {{- if or (eq $slug "") (eq $slug ".") }}{{ $slug = $page.Section | default "page" }}{{ end -}}
+  {{- $slug = strings.TrimPrefix "apple-watch-" $slug -}}
+  {{- $base = printf "%s-%s" $page.Lang $slug -}}
 {{- end -}}
-{{- printf "web_%s_%s" $page.Lang $group -}}
+{{- $base = $base | replaceRE "[^A-Za-z0-9]+" "-" | lower -}}
+{{- $ct := $base -}}
+{{- if $placement }}{{ $ct = printf "%s-%s" $base $placement }}{{ end -}}
+{{- if gt (len $ct) 30 -}}
+  {{- $h := substr (md5 $base) 0 4 -}}
+  {{- $keep := sub 24 (len $placement) -}}
+  {{- if $placement -}}
+    {{- $ct = printf "%s-%s-%s" (substr $base 0 $keep | strings.TrimRight "-") $h $placement -}}
+  {{- else -}}
+    {{- $ct = printf "%s-%s" (substr $base 0 25 | strings.TrimRight "-") $h -}}
+  {{- end -}}
 {{- end -}}
+{{- $ct -}}
