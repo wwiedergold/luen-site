@@ -1,8 +1,9 @@
 ---
 title: "VO2 Max Perzentil-Rechner"
-seoTitle: "VO2 Max Perzentil-Rechner — Prüfe dein Fitnesslevel"
-description: "Finde dein VO2-Max-Perzentil nach Alter und Geschlecht. Gib deinen Wert ein und sieh, wie deine Kardio-Fitness im Vergleich zu anderen abschneidet. Basierend auf dem FRIEND-Register."
+seoTitle: "VO2 Max Perzentil-Rechner nach Alter und Geschlecht"
+description: "Gib VO2 Max, Alter und Geschlecht ein und sieh dein Perzentil im Vergleich zu anderen in deinem Alter. Kostenlos, nach dem FRIEND-Register."
 subtitle: "Gib dein Alter, Geschlecht und deine VO2 Max ein, um zu sehen, wie deine Kardio-Fitness im Vergleich zu Gleichaltrigen abschneidet."
+answer: "Dein VO2-Max-Perzentil zeigt, wie deine Kardiofitness im Vergleich zu anderen in deinem Alter und Geschlecht liegt. Das 50. Perzentil ist die Mitte deiner Altersgruppe. Gib VO2 Max, Alter und Geschlecht unten ein."
 ogTitle: "VO2 Max Perzentil-Rechner nach Alter und Geschlecht"
 jsonLd: true
 calculatorJS: "js/vo2-max-calculator.js"
@@ -33,6 +34,13 @@ calculatorHTML: |
       <div class="result-card">
           <div class="result-percentile" id="result-percentile">--</div>
           <div class="result-percentile-label">Fitness-Perzentil</div>
+          <div class="result-cta">
+              <p>Sieh, wie sich deine VO2 Max im Zeitverlauf verändert. Luen kostenlos laden</p>
+              <a href="https://apps.apple.com/app/luen/id6758587026" class="cta-button">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                  Für iOS laden
+              </a>
+          </div>
           <div class="result-bar-container">
               <div class="result-bar-labels">
                   <span>Niedrigere Fitness</span>
@@ -63,13 +71,6 @@ calculatorHTML: |
                   <span class="whatif-value" id="whatif-value">--</span>
               </div>
               <p class="whatif-result" id="whatif-result"></p>
-          </div>
-          <div class="result-cta">
-              <p><strong>Verfolge, wie sich deine VO2 Max im Zeitverlauf verändert.</strong> Luen zeigt deinen Trend zusammen mit deinen Bewegungs-, Schlaf- und Stressmustern, damit du siehst, was die Zahl wirklich bewegt.</p>
-              <a href="https://apps.apple.com/app/luen/id6758587026" class="cta-button">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                  Für iOS laden
-              </a>
           </div>
       </div>
   </div>

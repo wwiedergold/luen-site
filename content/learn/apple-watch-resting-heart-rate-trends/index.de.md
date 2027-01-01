@@ -35,7 +35,7 @@ related:
     url: "/learn/does-sleep-affect-heart-rate/"
 ---
 
-Der Ruhepuls (Ruheherzfrequenz) auf der Apple Watch ist die niedrigste Herzfrequenz, die sie misst, während du wach und ruhig bist. Für die meisten Erwachsenen gilt etwa 60–100 bpm als üblicher Bereich; viele fitte Erwachsene liegen bei 50–70 bpm. In der Health-App findest du den Wert unter Entdecken → Herz → Ruheherzfrequenz. Ein [Wert von 65 bpm](/learn/normal-resting-heart-rate/) bedeutet etwas anderes, wenn er letzten Monat bei 60 oder 72 lag. Mit dem [Ruhepuls-Rechner](/tools/resting-heart-rate-percentile-calculator/) vergleichst du deinen Wert nach Alter und Geschlecht.
+Der Ruhepuls (Ruheherzfrequenz) auf der Apple Watch ist die niedrigste Herzfrequenz, die sie misst, während du wach und ruhig bist. Die Erholung von Tag zu Tag zeigt sich auch in der [HRV nach Alter](/learn/hrv-by-age/) und in der [Cardioerholung nach dem Training](/learn/apple-watch-cardio-recovery/). Für die meisten Erwachsenen gilt etwa 60–100 bpm als üblicher Bereich; viele fitte Erwachsene liegen bei 50–70 bpm. In der Health-App findest du den Wert unter Entdecken → Herz → Ruheherzfrequenz. Ein [Wert von 65 bpm](/learn/normal-resting-heart-rate/) bedeutet etwas anderes, wenn er letzten Monat bei 60 oder 72 lag. Mit dem [Ruhepuls-Rechner](/tools/resting-heart-rate-percentile-calculator/) vergleichst du deinen Wert nach Alter und Geschlecht.
 
 ## Was die Apple Watch tatsächlich misst
 

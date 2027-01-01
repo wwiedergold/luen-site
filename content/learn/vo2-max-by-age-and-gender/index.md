@@ -66,7 +66,7 @@ VO2 Max measures the maximum amount of oxygen your body can use during intense e
 
 Values in ml/kg/min. Columns are percentiles: the 50th is the middle of the age group. Source: FRIEND registry, Kaminsky et al., Mayo Clinic Proceedings 2015, treadmill tests in the lab.
 
-## VO2 Max Chart: Female
+## VO2 Max by age for women
 
 <div class="table-wrapper">
     <table class="data-table" aria-label="VO2 Max percentiles for women by age group">

@@ -1,7 +1,7 @@
 ---
 title: "Apple Watch Cardiofitness Checker"
-seoTitle: "Apple Watch Cardiofitness Checker: Niedrig bis Hoch nach Alter"
-description: "Gib VO2 Max, Alter und Geschlecht ein und sieh, ob die Apple Watch deine Cardiofitness als Niedrig, Unterdurchschnittlich, Überdurchschnittlich oder Hoch einstufen würde."
+seoTitle: "Apple Watch Cardiofitness: Stufen nach Alter"
+description: "Gib VO2 Max, Alter und Geschlecht ein und erfahre, wie die Apple Watch deine Cardiofitness von Niedrig bis Hoch einstuft und was das bedeutet."
 subtitle: "Sieh deine wahrscheinliche Apple-Watch-Cardiofitness nach Alter und Geschlecht und was die Stufen bedeuten."
 date: 2026-02-20
 lastmod: 2026-12-29
@@ -81,6 +81,8 @@ faq:
   - question: "Warum sagt die Apple Watch, meine Kardio-Fitness ist unterdurchschnittlich?"
     answer: "Es gibt zwei Möglichkeiten. Deine Kardio-Fitness könnte tatsächlich unterdurchschnittlich für dein Alter und Geschlecht sein, was häufig vorkommt und durch regelmäßiges Training verbesserbar ist. Alternativ könnte der Wert ungenau sein — die Apple Watch schätzt die VO2 Max nur bei Spaziergängen, Läufen und Wanderungen im Freien. Wenn du hauptsächlich drinnen trainierst, spiegelt dein Wert möglicherweise nicht deine wahre Fitness wider."
 related:
+  - title: "Wie die Apple Watch den VO2 Max schätzt"
+    url: "/learn/how-apple-watch-estimates-vo2-max/"
   - title: "VO2 Max nach Alter und Geschlecht: Wo stehst du?"
     url: "/learn/vo2-max-by-age-and-gender/"
   - title: "Was ist Kardio-Fitness? Eine einfache Erklärung"
@@ -125,7 +127,7 @@ Die konkreten VO2 Max Werte für jede Stufe variieren nach Alter und Geschlecht.
 
 ## Wie die Apple Watch deine Kardio-Fitness einstuft
 
-Die Apple Watch schätzt deine VO2 Max anhand von Daten aus Spaziergängen, Läufen und Wanderungen im Freien. Sie kombiniert Herzfrequenz, Tempo, Höhenmeter und persönliche Daten (Alter, Geschlecht, Gewicht, Größe) zu einer Kardio-Fitness-Schätzung. Diese Schätzung wird dann mit Bevölkerungs-Perzentildaten verglichen, um eine Einstufung zuzuweisen.
+Die Apple Watch schätzt deine VO2 Max anhand von Daten aus Spaziergängen, Läufen und Wanderungen im Freien. Sie kombiniert Herzfrequenz, Tempo, Höhenmeter und persönliche Daten (Alter, Geschlecht, Gewicht, Größe) zu einer Kardio-Fitness-Schätzung. Diese Schätzung wird dann mit Bevölkerungs-Perzentildaten verglichen, um eine Einstufung zuzuweisen. Die ganze Methode steht unter [wie die Apple Watch die Kardiofitness berechnet](/learn/how-apple-watch-estimates-vo2-max/).
 
 Die [Genauigkeit der Apple Watch VO2 Max](/learn/apple-watch-vo2-max-accuracy/)-Schätzungen liegt bei den meisten Menschen innerhalb von etwa 1 ml/kg/min des Laborergebnisses. Die Einstufung kann jedoch durch Faktoren wie Spaziergänge nach intensivem Training, ein lockeres Uhrenarmband oder wenige Workout-Daten aus dem Freien beeinflusst werden.
 

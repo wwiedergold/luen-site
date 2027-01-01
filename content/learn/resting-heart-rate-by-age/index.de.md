@@ -1,7 +1,7 @@
 ---
 title: "Ruhepuls nach Alter"
-seoTitle: "Ruhepuls nach Alter: Normalwerte für Männer und Frauen"
-description: "Normaler Ruhepuls nach Alter für Männer, Frauen und Sportler. Was die Ruheherzfrequenz beeinflusst und wie du sie mit der Apple Watch verfolgst."
+seoTitle: "Ruhepuls nach Alter: Tabelle für Männer und Frauen"
+description: "Normaler Ruhepuls nach Alter: Tabelle für Männer, Frauen und Sportler. Sieh, wo dein Wert liegt, und vergleiche ihn mit dem Ruhepuls-Rechner."
 subtitle: "Normalbereiche für Männer, Frauen und Sportler, und die Gewohnheiten, die deinen Ruhepuls formen."
 date: 2026-02-09
 lastmod: 2026-02-15
@@ -31,9 +31,7 @@ related:
     url: "/tools/resting-heart-rate-percentile-calculator/"
 ---
 
-Eine normale Ruheherzfrequenz für Erwachsene liegt zwischen 60 und 100 bpm, doch dieser Bereich ist breit gefasst. Fitte Personen liegen typischerweise zwischen 40 und 60 bpm. Sportler ruhen oft unter 50 bpm. Deine Ruheherzfrequenz spiegelt wider, wie effizient dein Herz Blut pumpt. Ein niedrigerer Wert bedeutet in der Regel ein stärkeres, effizienteres Herz.
-
-Die folgende Tabelle schlüsselt die Ruheherzfrequenz-Bereiche nach Alter und Fitnessniveau auf, damit du sehen kannst, wo du stehst. Diese Bereiche gelten sowohl für Männer als auch für Frauen, da sich die Normwerte der Ruheherzfrequenz bei gleichem Fitnessniveau nicht wesentlich nach Geschlecht unterscheiden.
+Eine normale Ruheherzfrequenz für Erwachsene liegt zwischen 60 und 100 bpm, doch dieser Bereich ist breit. Fitte Personen liegen typischerweise zwischen 40 und 60 bpm. Sportler ruhen oft unter 50 bpm. Die Tabelle unten zeigt den Ruhepuls nach Alter und Fitnessniveau.
 
 ## Ruheherzfrequenz-Tabelle nach Alter
 

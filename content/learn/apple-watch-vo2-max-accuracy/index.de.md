@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch VO2 Max Genauigkeit"
-description: "Wie genau ist die VO2 Max der Apple Watch? Was die Forschung zeigt, wie sie im Vergleich zu Labortests und Garmin abschneidet, und warum Werte falsch sein können."
+description: "Wie genau ist die VO2 Max der Apple Watch? Was Studien zu Labortests und Garmin zeigen, und warum ein einzelner Wert danebenliegen kann."
 subtitle: "Was die Forschung sagt, wie sie im Vergleich zu Labortests und Garmin abschneidet, und warum dein Wert daneben liegen könnte."
 date: 2026-02-20
 lastmod: 2026-02-20
@@ -16,6 +16,10 @@ faq:
   - question: "Misst die Apple Watch die VO2 Max beim Radfahren oder Schwimmen?"
     answer: "Nein. Die Apple Watch schätzt die VO2 Max nur bei Outdoor-Geh-, Lauf- oder Wanderworkouts. Radfahren und Schwimmen erzeugen derzeit keine VO2-Max-Werte. Wenn du hauptsächlich diese Aktivitäten machst, erwäge einen gelegentlichen Outdoor-Spaziergang oder -Lauf für eine aktualisierte Schätzung."
 related:
+  - title: "Wie die Apple Watch den VO2 Max schätzt"
+    url: "/learn/how-apple-watch-estimates-vo2-max/"
+  - title: "Warum sich der Apple Watch VO2 Max nicht aktualisiert"
+    url: "/learn/apple-watch-vo2-max-not-updating/"
   - title: "VO2 Max nach Alter und Geschlecht: Wo stehst du?"
     url: "/learn/vo2-max-by-age-and-gender/"
   - title: "Wie du deine VO2 Max verbesserst: Was wirklich funktioniert"
@@ -34,7 +38,7 @@ Hier erfährst du, was die Forschung über die Genauigkeit der Apple Watch tats�
 
 ## Wie die Apple Watch die VO2 Max berechnet
 
-Die Apple Watch misst die VO2 Max nicht direkt. Sie schätzt sie anhand eines **submaximalem Modells**, das deine Herzfrequenz und Bewegung während Outdoor-Workouts analysiert.
+Die Apple Watch misst die VO2 Max nicht direkt. Sie schätzt sie anhand eines **submaximalem Modells**, das deine Herzfrequenz und Bewegung während Outdoor-Workouts analysiert. Die ganze Methode steht unter [wie die Apple Watch die Kardiofitness berechnet](/learn/how-apple-watch-estimates-vo2-max/). Wenn der Wert stehen bleibt, lies [warum sich die VO2 Max nicht aktualisiert](/learn/apple-watch-vo2-max-not-updating/).
 
 So funktioniert es im Kern:
 

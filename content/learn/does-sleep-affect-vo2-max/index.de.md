@@ -1,6 +1,7 @@
 ---
 title: "Beeinflusst Schlaf wirklich deinen VO2 Max? Was die Daten zeigen"
-description: "Studien zeigen, dass Schlafqualität bis zu 20% der VO2-Max-Varianz ausmacht. So senkt schlechter Schlaf deine Kardio-Fitness — und was du dagegen tun kannst."
+seoTitle: "Beeinflusst Schlaf den VO2 Max? Was die Daten zeigen"
+description: "Studien zeigen, dass Schlafqualität einen Teil der VO2-Max-Unterschiede erklärt. Wie schlechter Schlaf die Kardiofitness senken kann und was hilft."
 subtitle: "Deine Apple Watch verfolgt beides. Hier erfährst du, was passiert, wenn eines davon nicht stimmt."
 date: 2026-02-21
 lastmod: 2026-02-21

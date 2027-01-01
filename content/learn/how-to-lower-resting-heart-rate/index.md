@@ -1,6 +1,6 @@
 ---
 title: "How to Lower Resting Heart Rate"
-seoTitle: "How to Lower Your Resting Heart Rate — Methods That Actually Work | Luen"
+seoTitle: "How to Lower Resting Heart Rate: Methods That Work"
 description: "The most effective ways to lower your resting heart rate, how long each method takes, and how to track your progress on Apple Watch."
 subtitle: "The most effective methods, realistic timelines, and the daily habits that make the biggest difference."
 date: 2026-02-20
@@ -33,7 +33,7 @@ related:
     url: "/tools/resting-heart-rate-percentile-calculator/"
 ---
 
-The most effective way to lower your resting heart rate is consistent aerobic exercise. Most people see a drop of 5-10 bpm within 4-8 weeks of regular cardio training. Beyond exercise, [sleep quality](/learn/does-sleep-affect-heart-rate/), stress management, and hydration all play a role. The good news is that these factors are all within your control.
+The most effective way to lower your resting heart rate is consistent aerobic exercise, often in [Zone 2](/learn/zone-2-heart-rate/). Most people see a drop of 5-10 bpm within 4-8 weeks of regular cardio training. Beyond exercise, [sleep quality](/learn/does-sleep-affect-heart-rate/), stress management, and hydration all play a role. The good news is that these factors are all within your control.
 
 ## Exercise: The Primary Driver
 
@@ -49,7 +49,7 @@ Your body adapts to exercise during recovery, not during the workout itself. Ski
 
 ## Stress and Your Nervous System
 
-Chronic stress keeps your sympathetic nervous system activated, holding your heart rate higher than it needs to be. The most proven interventions are regular exercise (which also reduces stress), consistent sleep, and reducing caffeine if you are sensitive to it. These are not novel suggestions, but they are the ones with the strongest evidence.
+Chronic stress keeps your sympathetic nervous system activated, holding your heart rate higher than it needs to be. [HRV by age](/learn/hrv-by-age/) often moves with that same recovery load. The most proven interventions are regular exercise (which also reduces stress), consistent sleep, and reducing caffeine if you are sensitive to it. These are not novel suggestions, but they are the ones with the strongest evidence.
 
 ## Realistic Timeline
 

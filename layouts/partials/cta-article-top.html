@@ -1,0 +1,7 @@
+{{- $page := .page -}}
+{{- $placement := .placement | default "article_top" -}}
+{{- $text := .text | default (i18n "cta_article_top") -}}
+<aside class="cta-article-top" aria-label="{{ i18n "cta_inline_label" }}">
+    <p>{{ $text }}</p>
+    {{ partial "appstore-link.html" (dict "page" $page "class" "cta-button cta-button-compact" "placement" $placement "icon" false) }}
+</aside>

@@ -1,6 +1,6 @@
 ---
 title: "VO2 Max and Longevity"
-seoTitle: "VO2 Max and Longevity — Why It's the #1 Predictor of Lifespan | Luen"
+seoTitle: "VO2 Max and Longevity: What the Research Shows"
 description: "VO2 Max is the strongest predictor of all-cause mortality. Here's what the research says, what score to aim for, and how to track it on Apple Watch."
 subtitle: "The research behind cardio fitness and mortality, what it means practically, and why the age-related decline is not fixed."
 date: 2026-02-20

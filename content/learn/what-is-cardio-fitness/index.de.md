@@ -1,7 +1,7 @@
 ---
 title: "Was ist Cardiofitness?"
 seoTitle: "Was ist Cardiofitness? Werte und VO2 Max der Apple Watch"
-description: "Cardiofitness beschreibt, wie gut dein Körper Sauerstoff bei Belastung nutzt. Was die Apple-Watch-Werte bedeuten und wie sie mit der VO2 Max zusammenhängen."
+description: "Cardiofitness beschreibt, wie gut dein Körper Sauerstoff bei Belastung nutzt. Was die Apple-Watch-Werte bedeuten und wie sie zur VO2 Max stehen."
 subtitle: "Was Cardiofitness misst, warum sie zählt und wie du deinen Wert auf der Apple Watch prüfst."
 date: 2026-02-20
 lastmod: 2026-12-29
@@ -17,6 +17,8 @@ faq:
   - question: "Kann man die Kardio-Fitness in jedem Alter verbessern?"
     answer: "Ja. Forschungsergebnisse zeigen, dass bedeutende Verbesserungen in jedem Alter durch regelmäßiges aerobes Training möglich sind. Anfänger sehen die schnellsten Fortschritte, aber auch fitte Personen in ihren 60ern und 70ern können mit regelmäßigem Training Fortschritte erzielen."
 related:
+  - title: "Wie die Apple Watch den VO2 Max schätzt"
+    url: "/learn/how-apple-watch-estimates-vo2-max/"
   - title: "Cardioerholung auf der Apple Watch"
     url: "/learn/apple-watch-cardio-recovery/"
   - title: "VO2 Max nach Alter und Geschlecht: Wo stehst du?"
@@ -35,7 +37,7 @@ Cardiofitness (auch Kardio-Fitness) ist die Fähigkeit deines Körpers, bei län
 
 Es handelt sich um dasselbe, nur unterschiedlich ausgedrückt. Apple nennt es "Kardio-Fitness" in der Health-App. Die zugrunde liegende Messung ist die VO2 Max. Fitbit nennt es "Cardio Fitness Score". Garmin sagt einfach "VO2 Max". Alle beziehen sich auf dasselbe Konzept: deine aerobe Kapazität, also wie viel Sauerstoff dein Körper bei maximaler Anstrengung nutzen kann.
 
-Die Begriffe variieren je nach Plattform, aber die Wissenschaft ist identisch. Wenn deine Apple Watch ein [Kardio-Fitness-Level](/learn/apple-watch-vo2-max-accuracy/) anzeigt, schätzt sie deine VO2 Max anhand von Herzfrequenz- und Bewegungsdaten aus Outdoor-Workouts.
+Die Begriffe variieren je nach Plattform, aber die Wissenschaft ist identisch. Wenn deine Apple Watch ein [Kardio-Fitness-Level](/learn/apple-watch-vo2-max-accuracy/) anzeigt, schätzt sie deine VO2 Max anhand von Herzfrequenz- und Bewegungsdaten aus Outdoor-Workouts. Welche Sensoren und Profildaten dahinterstecken, steht unter [wie die Apple Watch die Kardiofitness berechnet](/learn/how-apple-watch-estimates-vo2-max/).
 
 ## Warum es wichtiger ist, als du denkst
 

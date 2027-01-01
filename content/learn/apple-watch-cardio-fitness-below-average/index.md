@@ -1,13 +1,14 @@
 ---
 title: "Low Cardio Fitness on Apple Watch: What It Means"
-seoTitle: "Low Cardio Fitness on Apple Watch: Meaning & Next Steps"
+seoTitle: "Low Cardio Fitness on Apple Watch: What It Means"
 description: "Apple Watch says your cardio fitness is low? See what Low and Below Average mean for your age and sex, when a reading is off, and how to improve it."
 subtitle: "What Low and Below Average mean, why a reading can be off, and what to do next."
+answer: "If your Apple Watch says your cardio fitness is Low or Below Average, your estimated VO2 Max is in roughly the bottom 20 %, or the 20–40 % range, for your age and sex. That label is common and not always accurate, because Apple Watch estimates VO2 Max only from outdoor walks, runs and hikes. Enter your number in the checker below to see where it falls."
 date: 2026-02-20
 lastmod: 2026-12-30
 calculatorFrom: "/learn/cardio-fitness-level-checker"
 calculatorTitle: "Check your number"
-ogTitle: "Low Cardio Fitness on Apple Watch: Meaning & Next Steps"
+ogTitle: "Low Cardio Fitness on Apple Watch: What It Means"
 sitemap:
   priority: 0.8
   changefreq: monthly

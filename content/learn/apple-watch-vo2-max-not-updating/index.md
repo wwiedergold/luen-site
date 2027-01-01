@@ -1,6 +1,6 @@
 ---
 title: "Why Isn’t My Apple Watch VO2 Max Updating?"
-seoTitle: "Why Is My VO2 Max Not Updating on Apple Watch? How to Fix It | Luen"
+seoTitle: "Apple Watch VO2 Max Not Updating: What to Check"
 description: "Apple Watch VO2 max not updating? Check outdoor workout type, terrain, heart-rate signal, Health profile, and Low Power Mode — then use a simple fix list."
 subtitle: "A stuck Cardio Fitness number usually means the Watch did not get a qualifying outdoor sample. Work through the checks below in order."
 date: 2026-12-29

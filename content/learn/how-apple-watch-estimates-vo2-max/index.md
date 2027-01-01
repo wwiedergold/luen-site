@@ -1,7 +1,7 @@
 ---
 title: "How Apple Watch Estimates VO2 Max"
-seoTitle: "How Does Apple Watch Calculate Cardio Fitness and VO2 Max? | Luen"
-description: "How Apple Watch estimates Cardio Fitness (VO2 max) from outdoor walks, runs, and hikes — which sensors it uses, what Health profile data matters, and what the number is not."
+seoTitle: "How Apple Watch Calculates Cardio Fitness and VO2 Max"
+description: "How Apple Watch estimates Cardio Fitness (VO2 max) from outdoor walks, runs, and hikes, which sensors it uses, and what the number is not."
 subtitle: "Cardio Fitness on Apple Watch is a VO2 max estimate, not a lab test. Here is how the Watch builds that number from heart rate, motion, and your Health profile."
 date: 2026-12-29
 lastmod: 2026-12-29

@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch VO2 Max Accuracy"
-seoTitle: "How Accurate Is Apple Watch VO2 Max? What the Research Says (2026) | Luen"
+seoTitle: "How Accurate Is Apple Watch VO2 Max? Research Findings"
 description: "A 2024 PLOS One study tested Apple Watch VO2 Max accuracy against lab results. Here's what they found — and why the trend matters more than the number."
 subtitle: "What the research says, how it compares to lab testing and Garmin, and why your reading might be off."
 date: 2026-02-20
@@ -17,6 +17,10 @@ faq:
   - question: "Why does my Apple Watch VO2 Max seem wrong?"
     answer: "Common reasons include: walking right after intense exercise (inflates heart rate relative to pace), inaccurate Health profile data (wrong weight or age), recent software update that changed the algorithm, loose Watch fit causing noisy heart rate readings, or hilly terrain. Verify your Health profile and do 20+ minute outdoor workouts on flat ground for the most reliable readings."
 related:
+  - title: "How Apple Watch Estimates VO2 Max"
+    url: "/learn/how-apple-watch-estimates-vo2-max/"
+  - title: "Why VO2 Max Is Not Updating on Apple Watch"
+    url: "/learn/apple-watch-vo2-max-not-updating/"
   - title: "VO2 Max by Age and Gender: Where Do You Stand?"
     url: "/learn/vo2-max-by-age-and-gender/"
   - title: "How to Improve Your VO2 Max: What Actually Works"
@@ -33,7 +37,7 @@ Apple Watch VO2 Max estimates are generally within 1-2 ml/kg/min of lab results 
 
 ## How Apple Watch Calculates VO2 Max
 
-Apple Watch uses heart rate and motion sensors during outdoor walks, runs, and hikes to estimate your VO2 Max. The algorithm combines your heart rate response with pace, elevation, and personal data (age, sex, weight, height) to produce a submaximal prediction. It does not measure your peak oxygen uptake directly. Instead, it estimates what your maximum would be based on how your heart responds to moderate exertion.
+Apple Watch uses heart rate and motion sensors during outdoor walks, runs, and hikes to estimate your VO2 Max. The full method is in [how Apple Watch calculates cardio fitness](/learn/how-apple-watch-estimates-vo2-max/). If the number has gone stale, see [why VO2 Max is not updating](/learn/apple-watch-vo2-max-not-updating/). The algorithm combines your heart rate response with pace, elevation, and personal data (age, sex, weight, height) to produce a submaximal prediction. It does not measure your peak oxygen uptake directly. Instead, it estimates what your maximum would be based on how your heart responds to moderate exertion.
 
 The validated range is 14-65 ml/kg/min for users aged 20 and older. The estimate requires flat or moderate terrain (under 5% grade), adequate GPS signal, and sufficient exertion during the workout. A casual stroll may not provide enough data for a reliable reading.
 

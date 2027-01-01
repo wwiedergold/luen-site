@@ -1,7 +1,7 @@
 ---
 title: "Normale Ruheherzfrequenz"
 seoTitle: "Normale Ruheherzfrequenz: Bereiche & Wann zum Arzt"
-description: "Eine normale Ruheherzfrequenz für Erwachsene liegt bei 60–100 bpm, aber niedriger ist meist besser. Was sie beeinflusst, wie du sie misst, und wann du zum Arzt solltest."
+description: "Eine normale Ruheherzfrequenz für Erwachsene liegt bei 60–100 bpm. Was sie beeinflusst, wie du sie misst und wann ein Arztgespräch sinnvoll ist."
 subtitle: "Der gesunde Bereich, was deine Zahl beeinflusst, wie du sie misst, und warum der Trend mehr zählt als jede einzelne Messung."
 date: 2026-02-20
 lastmod: 2026-02-20

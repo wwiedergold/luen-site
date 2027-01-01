@@ -1,7 +1,7 @@
 ---
 title: "Apple Watch Resting Heart Rate: Normal Ranges and Changes"
 seoTitle: "Apple Watch Resting Heart Rate: Normal Ranges & Changes"
-description: "See what your Apple Watch resting heart rate means, where to find it, and why it rises or falls. Compare yours by age and sex with a free calculator."
+description: "Your Apple Watch resting heart rate is the lowest rate while you are awake and still. Where to find it, what is typical, and why it rises, falls or spikes."
 subtitle: "Where to find the number, what is typical, and how to read a rise, drop, or noisy trend."
 date: 2026-02-21
 lastmod: 2026-12-29
@@ -41,7 +41,7 @@ Your Apple Watch resting heart rate is the lowest heart rate it records while yo
 
 Apple Watch measures your heart rate throughout the day using the optical sensor on the back of the Watch. Your resting heart rate is the lowest rate measured while you're awake and relatively still — not sleeping, not exercising, not actively stressed. The Watch determines this value from multiple quiet readings and reports it in the Health app.
 
-Your [sleeping heart rate](/learn/resting-heart-rate-while-sleeping/) is different and typically lower. The resting heart rate shown in Apple Health is your daytime resting rate — the baseline when you're calm and sedentary.
+Your [sleeping heart rate](/learn/resting-heart-rate-while-sleeping/) is different and typically lower. The resting heart rate shown in Apple Health is your daytime resting rate — the baseline when you're calm and sedentary. Day-to-day recovery also shows up in [HRV by age](/learn/hrv-by-age/) and in [Cardio Recovery after a workout](/learn/apple-watch-cardio-recovery/).
 
 Important: a single day's reading can be affected by caffeine, hydration, stress, or how still you actually were. The trend over days and weeks smooths out this noise and reveals the real signal.
 

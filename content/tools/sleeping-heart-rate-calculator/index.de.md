@@ -1,7 +1,7 @@
 ---
 title: "Schlafherzfrequenz-Rechner"
-seoTitle: "Schlafherzfrequenz-Rechner — Nächtliche BPM nach Alter vergleichen | Luen"
-description: "Prüfe deine Schlafherzfrequenz nach Alter und Geschlecht. Gib nächtliche BPM von der Apple Watch ein und vergleiche sie mit veröffentlichten Studiendurchschnitten."
+seoTitle: "Schlafherzfrequenz-Rechner: BPM nach Alter"
+description: "Prüfe deine Schlafherzfrequenz nach Alter und Geschlecht. Gib nächtliche BPM von der Apple Watch ein und vergleiche sie mit Studiendurchschnitten."
 subtitle: "Gib Alter, Geschlecht und Schlafherzfrequenz ein und sieh, wie dein Nachtwert zu Apple-Watch-Studiendurchschnitten deiner Altersgruppe steht."
 ogTitle: "Schlafherzfrequenz-Rechner nach Alter und Geschlecht"
 jsonLd: true

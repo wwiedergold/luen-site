@@ -1,7 +1,7 @@
 ---
 title: "Resting Heart Rate by Age"
-seoTitle: "Resting Heart Rate by Age — Normal Ranges and What Affects Yours | Luen"
-description: "Normal resting heart rate ranges by age and fitness level. What affects your RHR, why athletes trend lower, and how to track it on Apple Watch."
+seoTitle: "Resting Heart Rate by Age: Normal Ranges Chart"
+description: "Normal resting heart rate by age for men, women and athletes, in one chart. See what affects your resting heart rate and compare yours by age and sex."
 subtitle: "Normal ranges for men, women, and athletes, and the habits that shape your number."
 date: 2026-02-09
 lastmod: 2026-02-15
@@ -31,9 +31,7 @@ related:
     url: "/tools/resting-heart-rate-percentile-calculator/"
 ---
 
-A normal resting heart rate for adults falls between 60 and 100 bpm, but that range is broad. Fit individuals typically sit between 40 and 60 bpm. Athletes often rest below 50 bpm. Your resting heart rate reflects how efficiently your heart pumps blood. A lower rate generally means a stronger, more efficient heart.
-
-The chart below breaks down resting heart rate ranges by age and fitness level, so you can see where you fall. These ranges apply to both men and women, as resting heart rate norms do not differ significantly by sex at the same fitness level.
+A normal resting heart rate for adults falls between 60 and 100 bpm, but that range is broad. Fit individuals typically sit between 40 and 60 bpm. Athletes often rest below 50 bpm. The chart below breaks down resting heart rate by age and fitness level.
 
 ## Resting Heart Rate Chart by Age
 
