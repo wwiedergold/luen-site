@@ -4,7 +4,7 @@ seoTitle: "Does Sleep Affect Heart Rate? Normal Sleeping Rates"
 description: "Poor sleep can raise your resting heart rate the next day. See what the research shows, what a normal sleeping heart rate is, and how to spot it."
 subtitle: "The direct connection between sleep quality, resting heart rate, and your ability to build cardiovascular fitness."
 date: 2026-02-20
-lastmod: 2026-02-20
+lastmod: 2027-01-01
 ogTitle: "How Sleep Affects Your Heart Rate (and Your Fitness)"
 sitemap:
   priority: 0.8
@@ -23,6 +23,8 @@ related:
     url: "/learn/apple-watch-time-in-daylight/"
   - title: "Sleeping Heart Rate: What Is Normal?"
     url: "/learn/resting-heart-rate-while-sleeping/"
+  - title: "Restorative Sleep Heart Rate: What Your Night Pulse Shows"
+    url: "/learn/restorative-sleep-heart-rate/"
   - title: "Sleeping Heart Rate Calculator"
     url: "/tools/sleeping-heart-rate-calculator/"
   - title: "How to Lower Your Resting Heart Rate"
@@ -37,7 +39,7 @@ Sleep is one of the strongest short-term influences on your [resting heart rate]
 
 ## The Direct Connection
 
-During quality sleep, your heart rate drops as the parasympathetic nervous system activates. Deep sleep produces the [lowest heart rates](/learn/resting-heart-rate-while-sleeping/) of your entire day. For typical overnight values, see [sleeping heart rate by age](/learn/resting-heart-rate-while-sleeping/) and the [sleeping heart rate calculator](/tools/sleeping-heart-rate-calculator/). Daylight in the morning also supports sleep timing; see [time in daylight on Apple Watch](/learn/apple-watch-time-in-daylight/). This period of reduced cardiovascular demand is when your heart and vascular system recover and adapt.
+During quality sleep, your heart rate drops as the parasympathetic nervous system activates. Deep sleep produces the [lowest heart rates](/learn/resting-heart-rate-while-sleeping/) of your entire day. For typical overnight values, see [sleeping heart rate by age](/learn/resting-heart-rate-while-sleeping/) and the [sleeping heart rate calculator](/tools/sleeping-heart-rate-calculator/). What that night pulse can say about restorative sleep is in [restorative sleep heart rate](/learn/restorative-sleep-heart-rate/). Daylight in the morning also supports sleep timing; see [time in daylight on Apple Watch](/learn/apple-watch-time-in-daylight/). This period of reduced cardiovascular demand is when your heart and vascular system recover and adapt.
 
 When sleep is disrupted or shortened, you spend less time in this recovery state. Your sympathetic nervous system stays more active through the night, keeping heart rate elevated. The result is a measurably higher resting heart rate the following day and reduced recovery from exercise.
 

@@ -92,6 +92,10 @@ disableHugoGeneratorInject = true
       name = "Support"
       url = "/support/"
       weight = 7
+    [[languages.en.menus.footer]]
+      name = "Press"
+      url = "/press/"
+      weight = 8
 
   [languages.de]
     label = "Deutsch"
@@ -152,3 +156,7 @@ disableHugoGeneratorInject = true
       name = "Support"
       url = "/de/support/"
       weight = 7
+    [[languages.de.menus.footer]]
+      name = "Presse"
+      url = "/de/press/"
+      weight = 8
