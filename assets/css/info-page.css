@@ -5,3 +5,11 @@
 .page-content h3{font-size:19px;font-weight:600;letter-spacing:-.01em;margin:34px 0 10px}.page-content h3:first-of-type{margin-top:0}
 .page-content p,.page-content li{font-size:17px;color:var(--color-text-secondary);margin-bottom:14px;line-height:1.65}
 .page-content ul{padding-left:20px;margin-bottom:14px}.page-content li{margin-bottom:6px}
+.press-page h2{margin-top:48px}
+.press-page .cta-button{margin:8px 0 18px}
+.press-icons,.press-shots{display:grid;gap:16px;margin:18px 0 8px}
+.press-icons{grid-template-columns:repeat(2,minmax(0,180px))}
+.press-shots{grid-template-columns:repeat(3,minmax(0,1fr))}
+.press-icons img,.press-shots img{width:100%;height:auto;border:1px solid var(--color-border);border-radius:18px;background:var(--color-surface)}
+.press-page a.press-download{display:inline-block;margin:0 12px 10px 0}
+@media(max-width:640px){.press-shots{grid-template-columns:1fr}.press-icons{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,0 +1,3 @@
+{{- $placement := .Get "placement" | default "press" -}}
+{{- $label := .Get "label" | default (i18n "download_for_ios") -}}
+{{ partial "appstore-link.html" (dict "page" .Page "placement" $placement "class" "cta-button" "icon" false "label" $label) }}

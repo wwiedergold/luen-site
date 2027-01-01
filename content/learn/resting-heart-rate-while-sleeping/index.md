@@ -5,7 +5,7 @@ description: "Average sleeping heart rate on Apple Watch is about 55–64 bpm, b
 subtitle: "What a normal sleeping heart rate looks like, how it differs from daytime resting rate, and what disrupts it."
 answer: "Average sleeping heart rate on Apple Watch is about 55–64 bpm, depending on age and sex. That figure is an overnight average. A lowest reading can sit lower, often in the 40s for fit adults."
 date: 2026-02-20
-lastmod: 2026-12-30
+lastmod: 2027-01-01
 ogTitle: "Resting Heart Rate While Sleeping: What Is Normal?"
 sitemap:
   priority: 0.8
@@ -32,11 +32,19 @@ related:
     url: "/learn/how-to-lower-resting-heart-rate/"
   - title: "How Sleep Affects Your Heart Rate (and Your Fitness)"
     url: "/learn/does-sleep-affect-heart-rate/"
+  - title: "Restorative Sleep Heart Rate: What Your Night Pulse Shows"
+    url: "/learn/restorative-sleep-heart-rate/"
+  - title: "Sleeping vs Resting Heart Rate: What's the Difference?"
+    url: "/learn/sleeping-vs-resting-heart-rate/"
+  - title: "Low Sleeping Heart Rate: When Is It Too Low?"
+    url: "/learn/low-sleeping-heart-rate/"
+  - title: "Sleeping Heart Rate Over 70: What Does It Mean?"
+    url: "/learn/sleeping-heart-rate-over-70/"
   - title: "Resting Heart Rate Percentile Calculator"
     url: "/tools/resting-heart-rate-percentile-calculator/"
 ---
 
-Sleeping heart rate is your overnight pulse. In the Apple Heart and Movement Study, average sleeping heart rate on Apple Watch sat between **55.4 and 64.1 bpm**, depending on age and sex. That is an all-night average, not a lowest-minute reading. Sleeping heart rate is still typically 10–20% lower than daytime [resting heart rate](/learn/normal-resting-heart-rate/). If your daytime resting rate is 65 bpm, expect roughly 50–58 bpm at night. That dip is healthy: during sleep the parasympathetic nervous system takes over, the heart slows, and the body can recover.
+Sleeping heart rate is your overnight pulse. In the Apple Heart and Movement Study, average sleeping heart rate on Apple Watch sat between **55.4 and 64.1 bpm**, depending on age and sex. That is an all-night average, not a lowest-minute reading. According to the [Cleveland Clinic](https://health.clevelandclinic.org/sleeping-heart-rate), sleeping heart rate is about 20 to 30 percent lower than daytime [resting heart rate](/learn/normal-resting-heart-rate/). If your daytime resting rate is 65 bpm, a sleeping heart rate of roughly 45 to 52 bpm fits that range. That dip is healthy: during sleep the parasympathetic nervous system takes over, the heart slows, and the body can recover.
 
 Source: Apple Heart and Movement Study, Heart Health Trends 2026, Table 7. The same averages power the [sleeping heart rate calculator](/tools/sleeping-heart-rate-calculator/).
 
@@ -57,11 +65,11 @@ Find your **average for the whole night** in the first column. The other columns
             <tr><td>62 bpm</td><td>+2 to 7</td><td>average</td></tr>
             <tr><td>65 bpm</td><td>+5 to 10</td><td>+1 to 6</td></tr>
             <tr><td>68 bpm</td><td>+8 to 13</td><td>+4 to 9</td></tr>
-            <tr><td>70 bpm</td><td>+10 to 15</td><td>+6 to 11</td></tr>
-            <tr><td>72 bpm</td><td>+12 to 17</td><td>+8 to 13</td></tr>
-            <tr><td>75 bpm</td><td>+15 to 20</td><td>+11 to 16</td></tr>
-            <tr><td>78 bpm</td><td>+18 to 23</td><td>+14 to 19</td></tr>
-            <tr><td>80 bpm</td><td>+20 to 25</td><td>+16 to 21</td></tr>
+            <tr><td><a href="/learn/sleeping-heart-rate-over-70/">70 bpm</a></td><td>+10 to 15</td><td>+6 to 11</td></tr>
+            <tr><td><a href="/learn/sleeping-heart-rate-over-70/">72 bpm</a></td><td>+12 to 17</td><td>+8 to 13</td></tr>
+            <tr><td><a href="/learn/sleeping-heart-rate-over-70/">75 bpm</a></td><td>+15 to 20</td><td>+11 to 16</td></tr>
+            <tr><td><a href="/learn/sleeping-heart-rate-over-70/">78 bpm</a></td><td>+18 to 23</td><td>+14 to 19</td></tr>
+            <tr><td><a href="/learn/sleeping-heart-rate-over-70/">80 bpm</a></td><td>+20 to 25</td><td>+16 to 21</td></tr>
         </tbody>
     </table>
 </div>
@@ -72,17 +80,17 @@ Find your **average for the whole night** in the first column. The other columns
 
 **65 to 72 bpm** is a little above average for most women and clearly above it for most men. On its own that is not a warning sign. What matters is whether it is usual for you.
 
-**75 to 80 bpm** is well above average for a whole night. After alcohol, a late meal, a fever, or a hot room, that can happen. If it stays there for a week or more without an obvious reason, or you also have symptoms such as chest pain, breathlessness, or fainting, talk to a doctor.
+**75 to 80 bpm** is well above average for a whole night. After alcohol, a late meal, a fever, or a hot room, that can happen. If it stays there for a week or more without an obvious reason, or you also have symptoms such as chest pain, breathlessness, or fainting, talk to a doctor. See [sleeping heart rate over 70](/learn/sleeping-heart-rate-over-70/).
 
 A single spike says little: heart rate rises briefly during REM sleep and when you wake or turn over.
 
 ## Sleeping heart rate in the 30s and 40s
 
-A lowest overnight reading in the 40s is common, especially in fit adults. Some people drop into the high 30s for a short stretch of deep sleep. That is a lowest-minute value, not the all-night average in the tables above. If you feel dizzy, faint, or unusually exhausted alongside a very low sleeping heart rate, have it checked.
+A lowest overnight reading in the 40s is common, especially in fit adults. Some people drop into the high 30s for a short stretch of deep sleep. That is a lowest-minute value, not the all-night average in the tables above. If you feel dizzy, faint, or unusually exhausted alongside a very low sleeping heart rate, have it checked. See [low sleeping heart rate](/learn/low-sleeping-heart-rate/).
 
 ## Sleeping vs Resting Heart Rate
 
-"Resting heart rate" as measured by Apple Watch is typically your lowest heart rate during waking hours of inactivity. Your sleeping heart rate goes even lower. Apple Watch tracks both. The lowest point usually occurs during deep sleep in the first half of the night, when parasympathetic activity peaks.
+"Resting heart rate" as measured by Apple Watch is typically your lowest heart rate during waking hours of inactivity. Your sleeping heart rate goes even lower. Apple Watch tracks both. The lowest point usually occurs during deep sleep in the first half of the night, when parasympathetic activity peaks. See [sleeping vs resting heart rate](/learn/sleeping-vs-resting-heart-rate/) and [restorative sleep heart rate](/learn/restorative-sleep-heart-rate/).
 
 During REM sleep, heart rate can increase and become more variable, sometimes approaching waking levels. This is normal. The overall pattern across the night, a gradual decline followed by a slight rise toward morning, is what a healthy sleep looks like from a heart rate perspective.
 
