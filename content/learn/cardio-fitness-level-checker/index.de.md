@@ -1,7 +1,7 @@
 ---
 title: "Apple Watch Cardiofitness Checker"
 seoTitle: "Apple Watch Cardiofitness: Stufen nach Alter"
-description: "Gib VO2 Max, Alter und Geschlecht ein und sieh, ob die Apple Watch deine Cardiofitness als Niedrig, Unterdurchschnittlich, Überdurchschnittlich oder Hoch einstuft."
+description: "Gib VO2 Max, Alter und Geschlecht ein und erfahre, wie die Apple Watch deine Cardiofitness von Niedrig bis Hoch einstuft und was das bedeutet."
 subtitle: "Sieh deine wahrscheinliche Apple-Watch-Cardiofitness nach Alter und Geschlecht und was die Stufen bedeuten."
 date: 2026-02-20
 lastmod: 2026-12-29
