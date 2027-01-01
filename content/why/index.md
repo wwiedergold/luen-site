@@ -1,8 +1,8 @@
 ---
 title: "Your body already knows. Start listening."
-seoTitle: "Why Luen — VO2 Max & Heart Rate Tracking That Works Passively"
+seoTitle: "Why Luen: Passive VO2 Max and Heart Rate Tracking"
 description: "Luen makes the invisible visible. Track VO2 Max, Resting Heart Rate, and the four daily habits that shape your cardiovascular health — automatically."
-ogTitle: "Why Luen — VO2 Max & Heart Rate Tracking That Works Passively"
+ogTitle: "Why Luen: Passive VO2 Max and Heart Rate Tracking"
 type: "why"
 date: 2026-02-09
 lastmod: 2026-02-15

@@ -1,7 +1,7 @@
 ---
 title: "HRV nach Alter: Was ist auf der Apple Watch normal?"
 seoTitle: "HRV-Tabelle nach Alter: Normalwerte für die Apple Watch"
-description: "HRV-Normalwerte nach Alter für Männer und Frauen, gemessen als SDNN wie auf der Apple Watch. Mit Tabelle, Gründen für Schwankungen und dem Blick auf den Trend."
+description: "HRV-Normalwerte nach Alter für Männer und Frauen, gemessen als SDNN wie auf der Apple Watch. Mit Tabelle und Gründen für Schwankungen."
 subtitle: "Typische Werte für Männer und Frauen, und warum dein eigener Schnitt mehr sagt als jede Tabelle."
 date: 2026-12-30
 lastmod: 2026-12-30

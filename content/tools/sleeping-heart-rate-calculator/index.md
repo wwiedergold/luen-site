@@ -1,6 +1,6 @@
 ---
 title: "Sleeping Heart Rate Calculator"
-seoTitle: "Sleeping Heart Rate Calculator — Overnight BPM Percentile by Age | Luen"
+seoTitle: "Sleeping Heart Rate Calculator by Age"
 description: "Check your sleeping heart rate by age and sex. Enter overnight BPM from Apple Watch and see how it compares with published study averages. Free calculator."
 subtitle: "Enter your age, sex, and sleeping heart rate to see how your overnight number compares with Apple Watch study averages for your age group."
 ogTitle: "Sleeping Heart Rate Calculator by Age and Gender"

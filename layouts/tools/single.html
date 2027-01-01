@@ -43,7 +43,11 @@
 
         <div class="article-header">
             <h1>{{ .Title }}</h1>
+            {{ with .Params.answer }}
+            <p class="article-answer">{{ . }}</p>
+            {{ else }}
             {{ with .Params.subtitle }}<p class="article-subtitle">{{ . }}</p>{{ end }}
+            {{ end }}
         </div>
 
         <div class="rule"></div>

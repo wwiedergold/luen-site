@@ -1,8 +1,11 @@
 ---
 title: "Warum ist mein VO2 Max auf der Apple Watch gesunken? 7 Gründe (und was du tun kannst)"
-seoTitle: "Warum ist mein VO2 Max auf der Apple Watch gesunken? 7 Gründe | Luen"
-description: "Dein VO2 Max ist gesunken und du hast nichts verändert. Hier sind die 7 echten Gründe — von Cooldown-Spaziergängen bis Software-Updates — und was du tun kannst."
+seoTitle: "VO2 Max sinkt trotz Training? 7 Gründe (Apple Watch)"
+description: "Dein VO2 Max sinkt, obwohl du trainierst? Oft liegt es an Spaziergängen nach dem Training, Updates oder dem Profil. Die 7 Gründe und was du tun kannst."
 subtitle: "Dein VO2 Max ist gesunken und du hast nichts verändert. Hier erfährst du, was wirklich dahintersteckt — und wann du dir Sorgen machen solltest."
+answer: "Wenn deine Apple Watch VO2 Max gesunken ist, ist die häufigste Ursache ein Outdoor-Spaziergang, während die Herzfrequenz nach einem früheren Workout noch hoch war. Die Uhr wertet ein langsames Tempo bei hoher Herzfrequenz dann als geringere Fitness. Software-Updates, eine neue Watch, ein falsches Health-Profil, Hitze und Krankheit können den Wert ebenfalls verschieben."
+topCtaPlacement: "answer"
+topCtaText: "Sieh, was deine VO2 Max im Zeitverlauf bewegt."
 date: 2026-02-20
 lastmod: 2026-12-29
 ogTitle: "Warum ist mein VO2 Max auf der Apple Watch gesunken? 7 Gründe (und was du tun kannst)"
@@ -21,6 +24,10 @@ faq:
   - question: "Können Schlaf und Stress meine VO2 Max auf der Apple Watch senken?"
     answer: "Ja. Schlechter Schlaf, chronischer Stress, Krankheit und Übertraining können die kardiovaskuläre Effizienz tatsächlich messbar reduzieren, was deine Apple Watch als VO2-Max-Rückgang erkennen kann. Wenn dein Wert über mehrere Wochen neben Lebensstiländerungen schrittweise gesunken ist, spiegelt die Watch möglicherweise eine echte Veränderung deiner Fitness wider."
 related:
+  - title: "Warum sich der Apple Watch VO2 Max nicht aktualisiert"
+    url: "/learn/apple-watch-vo2-max-not-updating/"
+  - title: "Wie die Apple Watch den VO2 Max schätzt"
+    url: "/learn/how-apple-watch-estimates-vo2-max/"
   - title: "Cardioerholung auf der Apple Watch"
     url: "/learn/apple-watch-cardio-recovery/"
   - title: "Wie genau ist die VO2 Max der Apple Watch?"
@@ -35,7 +42,7 @@ related:
     url: "/learn/does-sleep-affect-heart-rate/"
 ---
 
-Wenn deine VO2 Max auf der Apple Watch gesunken ist, ist die häufigste Ursache ein Outdoor-Spaziergang, während die Herzfrequenz nach einem früheren Workout noch hoch war. Die Uhr sieht dann ein langsames Tempo bei hoher Herzfrequenz und wertet das als geringere Fitness. Software-Updates, eine neue Uhr, ein ungenaues Health-Profil, Hitze und Krankheit können den Wert ebenfalls verschieben. Die folgenden Abschnitte gehen die üblichen Gründe durch.
+Die folgenden Abschnitte gehen die üblichen Gründe durch. Wenn sich der Wert gar nicht bewegt, lies [warum sich die VO2 Max nicht aktualisiert](/learn/apple-watch-vo2-max-not-updating/). Wie die Uhr die Zahl bildet, steht unter [wie die Apple Watch die Kardiofitness berechnet](/learn/how-apple-watch-estimates-vo2-max/).
 
 Gehen wir sie durch.
 

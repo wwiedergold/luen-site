@@ -1,6 +1,6 @@
 ---
 title: "Datenschutzerklärung"
-description: "Datenschutzerklärung für Luen, Daylight und luen.app. Gesundheitsdaten der Apps verlassen nie dein Gerät. Die Website nutzt die datenschutzfreundliche Umami-Analyse ohne Cookies."
+description: "Datenschutzerklärung für Luen, Daylight und luen.app. Gesundheitsdaten der Apps bleiben auf dem Gerät. Die Website nutzt Umami ohne Cookies."
 ogTitle: "Datenschutzerklärung – luen apps"
 jsonLdType: "WebPage"
 ---

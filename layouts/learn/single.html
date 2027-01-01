@@ -23,8 +23,18 @@
 
         <div class="article-header">
             <h1>{{ .Title }}</h1>
+            {{ with .Params.answer }}
+            <p class="article-answer">{{ . }}</p>
+            {{ else }}
             {{ with .Params.subtitle }}<p class="article-subtitle">{{ . }}</p>{{ end }}
+            {{ end }}
         </div>
+
+        {{ if not .Params.calculatorFrom }}
+        {{ $topPlacement := .Params.topCtaPlacement | default "article_top" }}
+        {{ $topText := .Params.topCtaText | default (i18n "cta_article_top") }}
+        {{ partial "cta-article-top.html" (dict "page" . "placement" $topPlacement "text" $topText) }}
+        {{ end }}
 
         <div class="rule"></div>
 

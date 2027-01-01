@@ -1,7 +1,7 @@
 ---
 title: "Wie Schlaf deine Herzfrequenz beeinflusst"
 seoTitle: "Beeinflusst Schlaf die Herzfrequenz? Was deine Daten zeigen"
-description: "Schlafqualität beeinflusst direkt deine Herzfrequenz. Sieh, wie Schlafdauer, Alkohol, Stress und Fitnesslevel deine nächtlichen Herzfrequenzmuster verändern."
+description: "Schlechter Schlaf kann die Ruheherzfrequenz am nächsten Tag erhöhen. Was die Forschung zeigt und wie du das Muster in Apple-Watch-Daten erkennst."
 subtitle: "Der direkte Zusammenhang zwischen Schlafqualität, Ruheherzfrequenz und deiner Fähigkeit, kardiovaskuläre Fitness aufzubauen."
 date: 2026-02-20
 lastmod: 2026-02-20
@@ -21,8 +21,10 @@ related:
     url: "/learn/hrv-by-age/"
   - title: "Zeit im Tageslicht auf der Apple Watch"
     url: "/learn/apple-watch-time-in-daylight/"
-  - title: "Ruheherzfrequenz im Schlaf: Was ist normal?"
+  - title: "Schlafherzfrequenz: Was ist normal?"
     url: "/learn/resting-heart-rate-while-sleeping/"
+  - title: "Schlafherzfrequenz-Rechner"
+    url: "/tools/sleeping-heart-rate-calculator/"
   - title: "Wie du deine Ruheherzfrequenz senkst"
     url: "/learn/how-to-lower-resting-heart-rate/"
   - title: "Was ist eine normale Ruheherzfrequenz?"
@@ -35,13 +37,13 @@ Schlaf ist einer der stärksten kurzfristigen Einflussfaktoren auf deine [Ruhehe
 
 ## Der direkte Zusammenhang
 
-Während qualitativ hochwertigem Schlaf sinkt deine Herzfrequenz, da das parasympathische Nervensystem aktiviert wird. Der Tiefschlaf erzeugt die [niedrigsten Herzfrequenzen](/learn/resting-heart-rate-while-sleeping/) deines gesamten Tages. Diese Phase reduzierter kardiovaskulärer Beanspruchung ist der Zeitpunkt, an dem sich dein Herz und dein Gefäßsystem erholen und anpassen.
+Während qualitativ hochwertigem Schlaf sinkt deine Herzfrequenz, da das parasympathische Nervensystem aktiviert wird. Der Tiefschlaf erzeugt die [niedrigsten Herzfrequenzen](/learn/resting-heart-rate-while-sleeping/) deines gesamten Tages. Typische Nachtwerte stehen unter [Schlafherzfrequenz nach Alter](/learn/resting-heart-rate-while-sleeping/) und im [Schlafherzfrequenz-Rechner](/tools/sleeping-heart-rate-calculator/). Tageslicht am Morgen stützt den Schlafrhythmus; siehe [Zeit im Tageslicht auf der Apple Watch](/learn/apple-watch-time-in-daylight/). Diese Phase reduzierter kardiovaskulärer Beanspruchung ist der Zeitpunkt, an dem sich dein Herz und dein Gefäßsystem erholen und anpassen.
 
 Wenn der Schlaf gestört oder verkürzt wird, verbringst du weniger Zeit in diesem Erholungszustand. Dein sympathisches Nervensystem bleibt die Nacht über aktiver und hält die Herzfrequenz erhöht. Das Ergebnis ist eine messbar höhere Ruheherzfrequenz am folgenden Tag und eine eingeschränkte Erholung vom Training.
 
 ## Was die Daten zeigen
 
-Menschen, die konsequent 7–9 Stunden schlafen, haben tendenziell eine um 5–10 bpm niedrigere Ruheherzfrequenz als diejenigen, die unter 6 Stunden schlafen – selbst bei gleichem Fitnessniveau. Der Effekt ist nicht subtil. Schlafdauer und -qualität gehören zu den stärksten Prädiktoren für die tägliche Herzfrequenzvariabilität.
+Menschen, die konsequent 7–9 Stunden schlafen, haben tendenziell eine um 5–10 bpm niedrigere Ruheherzfrequenz als diejenigen, die unter 6 Stunden schlafen – selbst bei gleichem Fitnessniveau. Der Effekt ist nicht subtil. Schlafdauer und -qualität gehören zu den stärksten Prädiktoren für die tägliche [HRV nach Alter](/learn/hrv-by-age/).
 
 **Alkohol vor dem Schlafengehen** stört den Tiefschlaf, selbst wenn die Gesamtschlafzeit normal erscheint. Studien zeigen konsistent, dass bereits moderater Alkoholkonsum (1–2 Getränke) innerhalb von 3 Stunden vor dem Schlafengehen die nächtliche Herzfrequenz um 5–10+ bpm im Vergleich zu alkoholfreien Nächten erhöht. Der Effekt ist dosisabhängig: Mehr Alkohol bedeutet schlechtere Schlafqualität und höhere nächtliche Herzfrequenz.
 

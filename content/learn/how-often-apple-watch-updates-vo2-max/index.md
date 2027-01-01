@@ -1,8 +1,11 @@
 ---
 title: "Apple Watch VO2 Max: How Often It Updates and Why It Stops"
-seoTitle: "Apple Watch VO2 Max: How Often It Updates & Why It Stops"
-description: "Apple Watch updates VO2 Max after qualifying outdoor walks, runs, or hikes — not on a timer. See what triggers a reading and why yours may have stopped."
+seoTitle: "VO2 Max Not Updating on Apple Watch? How Often It Updates"
+description: "Apple Watch updates VO2 Max after outdoor walks, runs or hikes of about 20 minutes, not on a timer. Why yours stopped and how to get a new reading."
 subtitle: "Updates come after qualifying outdoor workouts. If the number has not moved, the Watch is usually missing the data it needs."
+answer: "Apple Watch does not update VO2 Max on a schedule. It saves a new estimate after a qualifying outdoor walk, run or hike, typically at least 20 minutes on fairly flat ground with a usable heart-rate signal. If your VO2 Max is not updating, the usual cause is indoor workouts, short sessions, hills, a loose fit or Power Saving Mode."
+topCtaPlacement: "answer"
+topCtaText: "See your VO2 Max trend and what lines up with it."
 date: 2026-02-21
 lastmod: 2026-12-29
 ogTitle: "How Often Does Apple Watch Update VO2 Max?"
@@ -19,6 +22,10 @@ faq:
   - question: "How long does it take to get a VO2 Max reading on a new Apple Watch?"
     answer: "Apple Watch requires at least 24 hours of wear plus several qualifying outdoor workouts before generating your first VO2 Max estimate. The Watch needs baseline heart rate data and multiple workout samples. Expect 3-7 days of regular outdoor exercise before seeing your initial reading."
 related:
+  - title: "Why VO2 Max Is Not Updating on Apple Watch"
+    url: "/learn/apple-watch-vo2-max-not-updating/"
+  - title: "How Apple Watch Estimates VO2 Max"
+    url: "/learn/how-apple-watch-estimates-vo2-max/"
   - title: "How Accurate Is Apple Watch VO2 Max?"
     url: "/learn/apple-watch-vo2-max-accuracy/"
   - title: "How to Improve Your VO2 Max: What Actually Works"
@@ -31,7 +38,7 @@ related:
     url: "/learn/what-is-cardio-fitness/"
 ---
 
-Apple Watch does not update [VO2 Max](/learn/vo2-max-by-age-and-gender/) on a daily or weekly schedule. It writes a new estimate after a qualifying outdoor walk, run, or hike — typically at least 20 minutes on fairly flat ground, with a usable heart-rate signal. If your VO2 Max is not updating, the usual cause is indoor workouts, short sessions, hills, a loose fit, or Power Saving Mode, not a frozen Watch.
+Apple Watch does not update [VO2 Max](/learn/vo2-max-by-age-and-gender/) on a daily or weekly schedule. It writes a new estimate after a qualifying outdoor walk, run, or hike — typically at least 20 minutes on fairly flat ground, with a usable heart-rate signal. If your VO2 Max is not updating, the usual cause is indoor workouts, short sessions, hills, a loose fit, or Power Saving Mode, not a frozen Watch. For a step-by-step checklist, see [why your VO2 Max is not updating](/learn/apple-watch-vo2-max-not-updating/). For how the Watch builds the estimate, see [how Apple Watch calculates cardio fitness](/learn/how-apple-watch-estimates-vo2-max/).
 
 ## What triggers a VO2 Max update
 

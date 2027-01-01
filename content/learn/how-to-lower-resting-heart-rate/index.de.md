@@ -33,7 +33,7 @@ related:
     url: "/tools/resting-heart-rate-percentile-calculator/"
 ---
 
-Der effektivste Weg, deine Ruheherzfrequenz zu senken, ist konsequentes aerobes Training. Die meisten sehen innerhalb von 4–8 Wochen regelmäßigen Ausdauertrainings einen Rückgang von 5–10 bpm. Neben Bewegung spielen auch [Schlafqualität](/learn/does-sleep-affect-heart-rate/), Stressmanagement und Flüssigkeitszufuhr eine Rolle. Die gute Nachricht: All diese Faktoren liegen in deiner Hand.
+Der effektivste Weg, deine Ruheherzfrequenz zu senken, ist konsequentes aerobes Training, oft in [Zone 2](/learn/zone-2-heart-rate/). Die meisten sehen innerhalb von 4–8 Wochen regelmäßigen Ausdauertrainings einen Rückgang von 5–10 bpm. Neben Bewegung spielen auch [Schlafqualität](/learn/does-sleep-affect-heart-rate/), Stressmanagement und Flüssigkeitszufuhr eine Rolle. Die gute Nachricht: All diese Faktoren liegen in deiner Hand.
 
 ## Bewegung: Der primäre Treiber
 
@@ -49,7 +49,7 @@ Dein Körper passt sich an Training während der Erholung an, nicht während des
 
 ## Stress und dein Nervensystem
 
-Chronischer Stress hält dein sympathisches Nervensystem aktiviert und hält deine Herzfrequenz höher als nötig. Die bewährtesten Gegenmaßnahmen sind regelmäßige Bewegung (die gleichzeitig Stress reduziert), konsequenter Schlaf und die Reduzierung von Koffein bei Empfindlichkeit. Das sind keine neuartigen Empfehlungen, aber es sind diejenigen mit der stärksten Evidenz.
+Chronischer Stress hält dein sympathisches Nervensystem aktiviert und hält deine Herzfrequenz höher als nötig. Die [HRV nach Alter](/learn/hrv-by-age/) bewegt sich oft mit derselben Erholungslast. Die bewährtesten Gegenmaßnahmen sind regelmäßige Bewegung (die gleichzeitig Stress reduziert), konsequenter Schlaf und die Reduzierung von Koffein bei Empfindlichkeit. Das sind keine neuartigen Empfehlungen, aber es sind diejenigen mit der stärksten Evidenz.
 
 ## Realistischer Zeitrahmen
 

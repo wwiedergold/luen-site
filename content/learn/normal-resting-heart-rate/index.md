@@ -1,6 +1,6 @@
 ---
 title: "Normal Resting Heart Rate"
-seoTitle: "What Is a Normal Resting Heart Rate? Ranges by Age and Fitness | Luen"
+seoTitle: "Normal Resting Heart Rate: Ranges by Age and Fitness"
 description: "Normal resting heart rate is 60-100 bpm, but fit adults often sit at 50-70 bpm. Here's what affects your number and when to be concerned."
 subtitle: "The healthy range, what affects your number, how to measure it, and why the trend matters more than any single reading."
 date: 2026-02-20

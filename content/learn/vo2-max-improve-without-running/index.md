@@ -1,6 +1,6 @@
 ---
 title: "Improve VO2 Max Without Running"
-seoTitle: "How to Improve VO2 Max Without Running — 8 Alternatives Ranked | Luen"
+seoTitle: "Improve VO2 Max Without Running: 8 Alternatives"
 description: "You don't have to run to improve VO2 Max. Here are the best non-running activities ranked by effectiveness, from cycling to rowing to swimming."
 subtitle: "The best non-running activities for cardio fitness, ranked by effectiveness, with the minimum dose that works."
 date: 2026-02-20
@@ -31,7 +31,7 @@ related:
     url: "/tools/vo2-max-percentile-calculator/"
 ---
 
-Running is effective for [VO2 Max improvement](/learn/how-to-improve-vo2-max/) but it is not the only way. Cycling, swimming, rowing, and even brisk walking can produce meaningful gains in [cardio fitness](/learn/what-is-cardio-fitness/). The key variables are intensity, duration, and consistency, not the specific activity. If you cannot run, do not like running, or want to protect your joints, you have plenty of options.
+Running is effective for [VO2 Max improvement](/learn/how-to-improve-vo2-max/) but it is not the only way. Cycling, swimming, rowing, and even brisk walking can produce meaningful gains in [cardio fitness](/learn/what-is-cardio-fitness/), including easy work in [Zone 2](/learn/zone-2-heart-rate/). The key variables are intensity, duration, and consistency, not the specific activity. If you cannot run, do not like running, or want to protect your joints, you have plenty of options.
 
 ## Why Running Gets All the Credit
 

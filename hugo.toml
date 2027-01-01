@@ -97,7 +97,7 @@ disableHugoGeneratorInject = true
     label = "Deutsch"
     locale = "de"
     weight = 2
-    title = "Luen — VO2 Max & Ruheherzfrequenz von der Apple Watch verfolgen"
+    title = "Luen — VO2 Max und Ruhepuls von der Apple Watch"
 
     [languages.de.params]
       ogImage = "/og-image-de.png"

@@ -3,6 +3,7 @@ title: "Niedrige Cardiofitness auf der Apple Watch"
 seoTitle: "Niedrige Cardiofitness auf der Apple Watch: Bedeutung"
 description: "Apple Watch zeigt niedrige oder unterdurchschnittliche Cardiofitness? Was die Stufen bedeuten, wann der Wert ungenau ist und wie du ihn verbesserst."
 subtitle: "Was Niedrig und Unterdurchschnittlich bedeuten, warum ein Wert danebenliegen kann und was du als Nächstes tun kannst."
+answer: "Wenn die Apple Watch deine Cardiofitness als Niedrig oder Unterdurchschnittlich anzeigt, liegt deine geschätzte VO2 Max etwa in den unteren 20 % oder im Bereich von 20–40 % für dein Alter und Geschlecht. Diese Einstufung kommt häufig vor und ist nicht immer genau, weil die Apple Watch die VO2 Max nur aus Gehen, Laufen und Wandern im Freien schätzt. Gib deinen Wert unten im Checker ein."
 date: 2026-02-20
 lastmod: 2026-12-30
 calculatorFrom: "/learn/cardio-fitness-level-checker"

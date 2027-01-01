@@ -35,7 +35,7 @@ Regelmäßiges aerobes Training in der richtigen Intensität ist der wichtigste 
 
 ## Die zwei Trainingsansätze, die zählen
 
-**Zone 2 Grundlagentraining** bedeutet lange, lockere Einheiten bei 60–70 % deiner maximalen Herzfrequenz. Du solltest bequem eine Unterhaltung führen können. Diese Einheiten bauen mitochondriale Dichte auf, verbessern die Fettoxidation und stärken deinen aeroben Motor. Sie bilden das Fundament jedes Kardio-Fitness-Programms. Strebe 30–60 Minuten an, 3–4 Mal pro Woche.
+**[Zone-2-Grundlagentraining](/learn/zone-2-heart-rate/)** bedeutet lange, lockere Einheiten bei 60–70 % deiner maximalen Herzfrequenz. Du solltest bequem eine Unterhaltung führen können. Diese Einheiten bauen mitochondriale Dichte auf, verbessern die Fettoxidation und stärken deinen aeroben Motor. Sie bilden das Fundament jedes Kardio-Fitness-Programms. Strebe 30–60 Minuten an, 3–4 Mal pro Woche.
 
 **Hochintensive Intervalle** treiben deine Herzfrequenz für kurze Belastungsphasen auf 85–95 % des Maximums, gefolgt von Erholungsphasen. Eine typische Einheit könnte 4–6 Intervalle von 3–4 Minuten bei hoher Anstrengung mit 2–3 Minuten lockerer Erholung dazwischen beinhalten. Diese Einheiten bewirken die größten akuten Verbesserungen der VO2 Max, weil sie dein Herz-Kreislauf-System zwingen, nahe der maximalen Kapazität zu arbeiten.
 

@@ -1,7 +1,7 @@
 ---
 title: "How Sleep Affects Your Heart Rate"
-seoTitle: "How Sleep Affects Your Heart Rate — The Science Behind the Connection | Luen"
-description: "Poor sleep raises your resting heart rate. Here's why, what the research shows, and how to see the pattern in your Apple Watch data."
+seoTitle: "Does Sleep Affect Heart Rate? Normal Sleeping Rates"
+description: "Poor sleep can raise your resting heart rate the next day. See what the research shows, what a normal sleeping heart rate is, and how to spot it."
 subtitle: "The direct connection between sleep quality, resting heart rate, and your ability to build cardiovascular fitness."
 date: 2026-02-20
 lastmod: 2026-02-20
@@ -21,8 +21,10 @@ related:
     url: "/learn/hrv-by-age/"
   - title: "Time in Daylight on Apple Watch"
     url: "/learn/apple-watch-time-in-daylight/"
-  - title: "Resting Heart Rate While Sleeping: What Is Normal?"
+  - title: "Sleeping Heart Rate: What Is Normal?"
     url: "/learn/resting-heart-rate-while-sleeping/"
+  - title: "Sleeping Heart Rate Calculator"
+    url: "/tools/sleeping-heart-rate-calculator/"
   - title: "How to Lower Your Resting Heart Rate"
     url: "/learn/how-to-lower-resting-heart-rate/"
   - title: "What Is a Normal Resting Heart Rate?"
@@ -35,13 +37,13 @@ Sleep is one of the strongest short-term influences on your [resting heart rate]
 
 ## The Direct Connection
 
-During quality sleep, your heart rate drops as the parasympathetic nervous system activates. Deep sleep produces the [lowest heart rates](/learn/resting-heart-rate-while-sleeping/) of your entire day. This period of reduced cardiovascular demand is when your heart and vascular system recover and adapt.
+During quality sleep, your heart rate drops as the parasympathetic nervous system activates. Deep sleep produces the [lowest heart rates](/learn/resting-heart-rate-while-sleeping/) of your entire day. For typical overnight values, see [sleeping heart rate by age](/learn/resting-heart-rate-while-sleeping/) and the [sleeping heart rate calculator](/tools/sleeping-heart-rate-calculator/). Daylight in the morning also supports sleep timing; see [time in daylight on Apple Watch](/learn/apple-watch-time-in-daylight/). This period of reduced cardiovascular demand is when your heart and vascular system recover and adapt.
 
 When sleep is disrupted or shortened, you spend less time in this recovery state. Your sympathetic nervous system stays more active through the night, keeping heart rate elevated. The result is a measurably higher resting heart rate the following day and reduced recovery from exercise.
 
 ## What the Data Shows
 
-People who consistently sleep 7-9 hours tend to have resting heart rates 5-10 bpm lower than those who sleep under 6 hours, even when controlling for fitness level. The effect is not subtle. Sleep duration and quality are among the strongest predictors of day-to-day heart rate variability.
+People who consistently sleep 7-9 hours tend to have resting heart rates 5-10 bpm lower than those who sleep under 6 hours, even when controlling for fitness level. The effect is not subtle. Sleep duration and quality are among the strongest predictors of day-to-day [HRV by age](/learn/hrv-by-age/).
 
 **Alcohol before bed** disrupts deep sleep even if total sleep time seems normal. Studies consistently show that even moderate alcohol consumption (1-2 drinks) within 3 hours of bedtime elevates overnight heart rate by 5-10+ bpm compared to alcohol-free nights. The effect is dose-dependent: more alcohol means worse sleep quality and higher overnight heart rate.
 

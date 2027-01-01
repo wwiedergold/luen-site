@@ -1,7 +1,7 @@
 ---
 title: "Warum aktualisiert sich mein Apple Watch VO2 Max nicht?"
-seoTitle: "VO2 Max aktualisiert sich nicht auf der Apple Watch? So behebst du es | Luen"
-description: "Apple Watch VO2 Max aktualisiert sich nicht? Prüfe Workout im Freien, Gelände, Herzfrequenzsignal, Health-Profil und Stromsparmodus — danach die kurze Checkliste."
+seoTitle: "VO2 Max aktualisiert sich nicht? Apple Watch prüfen"
+description: "Apple Watch VO2 Max aktualisiert sich nicht? Prüfe Outdoor-Workout, Gelände, Herzfrequenz, Health-Profil und Stromsparmodus."
 subtitle: "Bleibt die Kardiofitness stehen, hat die Uhr meist keine passende Messung im Freien bekommen. Arbeite die Prüfungen der Reihe nach ab."
 date: 2026-12-29
 lastmod: 2026-12-29

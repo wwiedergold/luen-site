@@ -1,8 +1,8 @@
 ---
 title: "Tools"
-seoTitle: "Free Health Calculators — VO2 Max & Heart Rate Percentile Tools"
+seoTitle: "Free Calculators: VO2 Max and Heart Rate Percentiles"
 description: "Check your VO2 Max percentile and resting heart rate percentile by age and gender. Free calculators based on clinical reference data."
-ogTitle: "Free Health Calculators — VO2 Max & Heart Rate Percentile Tools"
+ogTitle: "Free Calculators: VO2 Max and Heart Rate Percentiles"
 headline: "Where do you stand?"
 lead: "Four free calculators for the numbers on your Apple Watch. Enter a value and see your place in seconds."
 trust: "Calculated in your browser. No account."

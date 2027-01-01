@@ -1,7 +1,7 @@
 ---
 title: "Zone 2 Heart Rate on Apple Watch: How to Find Yours"
 seoTitle: "Zone 2 Heart Rate by Age: Find Yours on Apple Watch"
-description: "What is your Zone 2 heart rate? See a table by age, why two common formulas differ by about 20 beats, where Apple Watch shows it, and how much it helps VO2 Max."
+description: "What is your Zone 2 heart rate? See a table by age, why two common formulas differ by about 20 beats, and where Apple Watch shows it."
 subtitle: "A table by age, the reason calculators disagree, and what easy training can and cannot do."
 date: 2026-12-30
 lastmod: 2026-12-30

@@ -17,6 +17,8 @@ faq:
   - question: "How can I improve my cardio fitness level on Apple Watch?"
     answer: "The most effective approach is consistent aerobic exercise — aim for 150+ minutes per week of moderate activity like brisk walking, cycling, or swimming. Adding 1-2 interval sessions per week accelerates improvement. Most people see their cardio fitness level improve within 8-12 weeks of consistent training."
 related:
+  - title: "How Apple Watch Estimates VO2 Max"
+    url: "/learn/how-apple-watch-estimates-vo2-max/"
   - title: "Cardio Recovery on Apple Watch"
     url: "/learn/apple-watch-cardio-recovery/"
   - title: "VO2 Max by Age and Gender: Where Do You Stand?"
@@ -35,7 +37,7 @@ Cardio fitness is your body's ability to deliver and use oxygen during sustained
 
 They are the same thing expressed differently. Apple calls it "Cardio Fitness" in the Health app. The underlying measurement is VO2 Max. Fitbit calls it "Cardio Fitness Score." Garmin just says "VO2 Max." All refer to the same concept: your aerobic capacity, how much oxygen your body can use at peak effort.
 
-The terminology varies by platform, but the science is identical. When your Apple Watch shows a [cardio fitness level](/learn/apple-watch-vo2-max-accuracy/), it is estimating your VO2 Max using heart rate and motion data from outdoor workouts.
+The terminology varies by platform, but the science is identical. When your Apple Watch shows a [cardio fitness level](/learn/apple-watch-vo2-max-accuracy/), it is estimating your VO2 Max using heart rate and motion data from outdoor workouts. For the sensors and profile data behind that estimate, see [how Apple Watch calculates cardio fitness](/learn/how-apple-watch-estimates-vo2-max/).
 
 ## Why It Matters More Than You Think
 

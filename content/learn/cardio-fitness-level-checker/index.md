@@ -1,7 +1,7 @@
 ---
 title: "Apple Watch Cardio Fitness Checker"
-seoTitle: "Apple Watch Cardio Fitness Checker: Low to High by Age"
-description: "Enter VO2 Max, age, and sex to see if Apple Watch would rate your cardio fitness Low, Below Average, Above Average, or High."
+seoTitle: "Apple Watch Cardio Fitness Levels: Low to High by Age"
+description: "Enter VO2 Max, age and sex to see whether Apple Watch would rate your cardio fitness Low, Below Average, Above Average or High, and what it means."
 subtitle: "See your likely Apple Watch cardio fitness level by age and sex, and what Low to High means."
 date: 2026-02-20
 lastmod: 2026-12-29
@@ -81,6 +81,8 @@ faq:
   - question: "Why does Apple Watch say my cardio fitness is below average?"
     answer: "There are two possibilities. Your cardio fitness may genuinely be below average for your age and sex, which is common and improvable with regular exercise. Alternatively, the reading may be inaccurate — Apple Watch only estimates VO2 Max from outdoor walks, runs, and hikes. If you primarily exercise indoors, your reading may not reflect your true fitness. Try dedicated outdoor walks when fresh for a more accurate estimate."
 related:
+  - title: "How Apple Watch Estimates VO2 Max"
+    url: "/learn/how-apple-watch-estimates-vo2-max/"
   - title: "VO2 Max by Age and Gender: Where Do You Stand?"
     url: "/learn/vo2-max-by-age-and-gender/"
   - title: "What Is Cardio Fitness? A Simple Explanation"
@@ -125,7 +127,7 @@ The specific VO2 Max numbers for each level vary by age and sex. See the full [V
 
 ## How Apple Watch Classifies Your Cardio Fitness
 
-Apple Watch estimates your VO2 Max using data from outdoor walks, runs, and hikes. It combines heart rate, pace, elevation, and personal data (age, sex, weight, height) to produce a cardio fitness estimate. This estimate is then compared against population-level percentile data to assign a classification.
+Apple Watch estimates your VO2 Max using data from outdoor walks, runs, and hikes. It combines heart rate, pace, elevation, and personal data (age, sex, weight, height) to produce a cardio fitness estimate. This estimate is then compared against population-level percentile data to assign a classification. For the full method, see [how Apple Watch calculates cardio fitness](/learn/how-apple-watch-estimates-vo2-max/).
 
 The [accuracy of Apple Watch VO2 Max](/learn/apple-watch-vo2-max-accuracy/) estimates is within roughly 1 ml/kg/min of laboratory testing for most people. However, the classification can be affected by factors like walking after intense exercise, a loose watch band, or limited outdoor workout data.
 

@@ -1,8 +1,8 @@
 ---
 title: "Dein Körper weiß es bereits. Fang an zuzuhören."
-seoTitle: "Warum Luen — VO2 Max & Herzfrequenz-Tracking, das passiv funktioniert"
-description: "Luen macht das Unsichtbare sichtbar. Verfolge VO2 Max, Ruheherzfrequenz und die vier täglichen Gewohnheiten, die deine kardiovaskuläre Gesundheit formen — automatisch."
-ogTitle: "Warum Luen — VO2 Max & Herzfrequenz-Tracking, das passiv funktioniert"
+seoTitle: "Warum Luen: VO2 Max und Herzfrequenz passiv"
+description: "Luen macht das Unsichtbare sichtbar. Verfolge VO2 Max, Ruheherzfrequenz und die vier täglichen Gewohnheiten, die deine Fitness formen."
+ogTitle: "Warum Luen: VO2 Max und Herzfrequenz passiv"
 type: "why"
 date: 2026-02-09
 lastmod: 2026-02-15

@@ -1,7 +1,7 @@
 ---
 title: "Cardio Recovery on Apple Watch: What Is a Good Number?"
 seoTitle: "Cardio Recovery on Apple Watch: What Is a Good Number?"
-description: "Cardio Recovery shows how far your heart rate falls one minute after a workout. Learn what is normal, why the value is often missing, and how to measure it well."
+description: "Cardio Recovery is how far heart rate falls one minute after a workout. See what is normal, why it is often missing, and how to measure it."
 subtitle: "How far your heart rate falls in the first minute after exercise, and how to get a fair reading."
 date: 2026-12-30
 lastmod: 2026-12-30

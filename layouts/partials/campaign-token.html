@@ -3,7 +3,7 @@
       Apple allows at most 30 characters in ct. Longer tokens keep a readable
       start, add a 4-character hash of the page token, and keep the placement. */ -}}
 {{- $page := .page -}}
-{{- $pl := dict "header" "hdr" "hero" "hero" "home_cta" "cta" "inline" "mid" "article_end" "end" "calc_result" "result" "tools_hub" "cta" "smart_banner" "banner" -}}
+{{- $pl := dict "header" "hdr" "hero" "hero" "home_cta" "cta" "inline" "mid" "article_end" "end" "calc_result" "result" "tools_hub" "cta" "smart_banner" "banner" "article_top" "top" "answer" "ans" -}}
 {{- $p := .placement | default "" | string -}}
 {{- $placement := index $pl $p | default ($p | replaceRE "[^A-Za-z0-9]+" "-" | lower) -}}
 {{- $base := "" -}}

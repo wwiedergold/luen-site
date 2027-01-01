@@ -1,7 +1,7 @@
 ---
 title: "Wie die Apple Watch den VO2 Max schätzt"
-seoTitle: "Wie berechnet die Apple Watch Kardiofitness und VO2 Max? | Luen"
-description: "Wie die Apple Watch die Kardiofitness (VO2 max) aus Gehen, Laufen und Wandern im Freien schätzt — welche Sensoren zählen, welche Profildaten wichtig sind und was die Zahl nicht ist."
+seoTitle: "Wie berechnet die Apple Watch Kardiofitness?"
+description: "Wie die Apple Watch Kardiofitness (VO2 Max) aus Gehen, Laufen und Wandern im Freien schätzt, welche Sensoren zählen und was die Zahl nicht ist."
 subtitle: "Kardiofitness auf der Apple Watch ist eine VO2-max-Schätzung, kein Labortest. So entsteht die Zahl aus Herzfrequenz, Bewegung und deinem Health-Profil."
 date: 2026-12-29
 lastmod: 2026-12-29

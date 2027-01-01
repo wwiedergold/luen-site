@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy"
-description: "Privacy Policy for Luen, Daylight, and luen.app. App health data never leaves your device. The website uses privacy-friendly Umami analytics without cookies."
+description: "Privacy Policy for Luen, Daylight, and luen.app. App health data stays on your device. The website uses Umami analytics without cookies."
 ogTitle: "Privacy Policy – luen apps"
 jsonLdType: "WebPage"
 ---

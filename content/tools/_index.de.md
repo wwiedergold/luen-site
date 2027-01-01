@@ -1,6 +1,6 @@
 ---
 title: "Rechner"
-seoTitle: "Kostenlose Gesundheitsrechner — VO2 Max und Ruhepuls Perzentil"
+seoTitle: "Kostenlose Rechner: VO2 Max und Ruhepuls"
 description: "Prüfe dein VO2-Max-Perzentil und dein Ruhepuls-Perzentil nach Alter und Geschlecht. Kostenlose Rechner auf Basis klinischer Referenzdaten."
 ogTitle: "Kostenlose Gesundheitsrechner — VO2 Max und Ruhepuls"
 headline: "Wo stehst du?"

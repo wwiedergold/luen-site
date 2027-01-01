@@ -32,7 +32,7 @@ related:
 
 Laufen gilt als der Königsweg zur Verbesserung der VO2 Max – und das aus gutem Grund. Aber nicht jeder kann oder will laufen. Knieprobleme, Gelenkschmerzen, persönliche Vorlieben oder einfach die Abneigung gegen Laufen – es gibt viele gute Gründe, nach Alternativen zu suchen.
 
-Die gute Nachricht: Du brauchst keinen einzigen Kilometer zu laufen, um deine VO2 Max deutlich zu verbessern. Mehrere Aktivitäten sind fast genauso effektiv – und manche bieten sogar Vorteile, die Laufen nicht hat.
+Die gute Nachricht: Du brauchst keinen einzigen Kilometer zu laufen, um deine VO2 Max deutlich zu verbessern. Lockere Einheiten in [Zone 2](/learn/zone-2-heart-rate/) gehören dazu. Mehrere Aktivitäten sind fast genauso effektiv – und manche bieten sogar Vorteile, die Laufen nicht hat.
 
 ## Warum Laufen den ganzen Ruhm bekommt
 

@@ -1,6 +1,6 @@
 ---
 title: "How to Improve Your VO2 Max"
-seoTitle: "How to Improve Your VO2 Max — Training Plans That Work | Luen"
+seoTitle: "How to Improve Your VO2 Max: Training That Works"
 description: "The training methods, realistic timelines, and daily habits that drive real VO2 Max gains. Most people improve 5-15% in 8-12 weeks."
 subtitle: "The training methods, timelines, and daily habits that drive real cardio fitness gains."
 date: 2026-02-20
@@ -35,7 +35,7 @@ Consistent aerobic exercise at the right intensity is the primary driver of [VO2
 
 ## The Two Training Approaches That Matter
 
-**Zone 2 base training** means long, easy efforts at 60-70% of your maximum heart rate. You should be able to hold a conversation comfortably. These sessions build mitochondrial density, improve fat oxidation, and strengthen your aerobic engine. They form the foundation of any cardio fitness program. Aim for 30-60 minutes, 3-4 times per week.
+**[Zone 2 base training](/learn/zone-2-heart-rate/)** means long, easy efforts at 60-70% of your maximum heart rate. You should be able to hold a conversation comfortably. These sessions build mitochondrial density, improve fat oxidation, and strengthen your aerobic engine. They form the foundation of any cardio fitness program. Aim for 30-60 minutes, 3-4 times per week.
 
 **High-intensity intervals** push your heart rate to 85-95% of maximum for short bursts, followed by recovery periods. A typical session might include 4-6 intervals of 3-4 minutes at high effort with 2-3 minutes of easy recovery between them. These sessions drive the largest acute improvements in VO2 Max because they force your cardiovascular system to work at near-maximum capacity.
 
